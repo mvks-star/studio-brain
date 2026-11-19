@@ -40,3 +40,14 @@ updated: 2026-11-19
 - **Связка с ProfileStore** (так задумано автором): `Data = profile.Data`, тогда сеттеры Replica меняют и сохранение, и клиента одним вызовом.
 - Ограничения: без «дырявых» массивов и ключей не-строк/чисел (как у RemoteEvent). Готовой документации API нет, только заголовки файлов.
 - **Выводы:** заменяет атрибуты игрока (`Pass_*`, валюты, `DailyDay`…) и `SyncInventory`. UI подписывается на путь и обновляется сам.
+
+## ReplicatedStorage (Cheese) — что берём
+- **RemoteBank + TypedRemote** — `TypedRemote` лежит *внутри* `RemoteBank`, поэтому не зависит от папки (`require(script.TypedRemote)`), никаких `Utilities`. `RemoteBank` = один список `Name = TypedRemote.event("Name")` / `.func` / `.unreliable`. Сервер создаёт ремоуты внутри модуля, клиент ждёт их (`WaitForChild`, 30 с). Стандарт кита.
+- **CameraShake** — тряска камеры (удар, рык, взрыв), каждый кадр после камеры, работает и в катсценах. ✅
+- **Cutscene** (Director + ScreenFX + Scenes) — модуль для скилла [[roblox-cutscenes]]. ✅
+- **ExpressivePrompts** — красивые ProximityPrompt; нужен в ~70–80% игр. ✅ обязательный
+- **QuickZone** — зоны, быстрее ZonePlus. ✅ стандарт; ZonePlus только как запасной.
+- **TopbarPlus** — кнопки в топбаре, ~80–90% игр. ✅ обязательный
+- **Iris** — дебаг/админ-панель (уже в [[Starter Kit]]). ✅
+- **EffectUtility** — `SetHighlight`, `BounceScale` и мелочь. ⚙️ разобрать по модулям (Highlight → HighlightController), целиком не брать.
+- Остальное (Tween-либа, Notifications, UIManager Чиза) — сверить с UIKit/UIMotion при сборке, дубли не тащить.

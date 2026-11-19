@@ -85,3 +85,10 @@ updated: 2026-11-19
 - Код `ZLOROC666 = 9 999 999 монет` в живом `CodesConfig` ❓.
 
 **Не берём:** Rat/Troll/Cheese/Halloween/Mode/Collectables/Hint/Puzzle/Lever/Valve/Elevator и тулы (фичи игры), `ScriptBackups`.
+
+## Решения владельца по Cheese (19.11)
+- **UIShine** — рантайма нет → пишем свой модуль, параметры из `ShineConfig` (Preset, Angle, Width, LoopDuration, Delay…), заменяет шайн в UIKit.
+- **Marketplace** — структура Чиза (`RegisterProduct`, `Owns`, кэш пассов) + защита CTA (`PurchaseIds` в профиле, ждать загрузку данных, неизвестный продукт не «донат»). CTA и Cheese не трогаем.
+- **Replica** — стандарт передачи данных клиенту, но код должен оставаться читабельным для владельца (простые обёртки, понятные имена).
+- **Daily** — серия НЕ сбрасывается за пропуск (как в Чизе): награда ощущается щедрее, игрока не наказываем.
+- **Libs** — RemoteBank/TypedRemote, ExpressivePrompts, TopbarPlus, QuickZone, CameraShake, Cutscene, Iris → [[Kit Libraries]].
