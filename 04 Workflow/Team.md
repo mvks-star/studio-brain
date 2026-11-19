@@ -1,0 +1,30 @@
+---
+type: workflow
+tags: [workflow, team, roles]
+status: active
+updated: 2026-11-19
+---
+# Team (роли → скиллы)
+
+Не 10 параллельных агентов (на Pro не хватит лимита), а **один продюсер** (главная сессия Claude) + **роли = скиллы**, которые включаются по очереди по [[Game in 3 Days Pipeline]]. Субагенты из `claude-setup` — только для тяжёлого: `builder` (код по готовой спеке), `reviewer` (свежий взгляд, визуал → Gemini), `explore-haiku` (поиск).
+
+| Роль | Чем работает | Статус |
+|---|---|---|
+| Продюсер / планировщик | [[Game in 3 Days Pipeline]], [[Prompting Claude for Games]], [[V1 Build Order]] | ✅ |
+| Аналитик рынка и роста | [[roblox-game-growth]] (Tizzy + creator playbook 2026) | ✅ |
+| Геймдизайнер (цикл, первая минута, удержание) | [[First Minute Checklist]], [[Retention Hooks]], [[Monetization Models]] | ✅ заметки |
+| Программист | Claude Code + Studio MCP, `builder` | ✅ |
+| UI/UX-дизайнер | [[roblox-ui-designer]] + ui-resources.com | ✅ |
+| Аниматор UI | [[roblox-ui-motion]] | ✅ |
+| VFX | [[roblox-vfx]], [[roblox-build-fx]] | ✅ |
+| Левел-дизайнер / карты | [[roblox-map-builder]] | ✅ |
+| Режиссёр катсцен | [[roblox-cutscenes]] | ✅ |
+| Концепт-артист (картинки) | [[roblox-image-gen]], опц. [[Figma MCP Route]] | ⚠️ нет скрипта API |
+| 3D-моделлер | [[blender-image-to-3d]], [[image-to-sculpt]], [[lowpoly-style]] | ⚠️ |
+| **Свет и атмосфера** (Lighting, Atmosphere, Sky, пост-эффекты) | — | ❌ нет скилла |
+| **Звукорежиссёр** (SFX, музыка, «до-ре-ми», микс) | [[Game Feel]] (заметка) | ❌ нет скилла |
+| **Аниматор персонажей** (рига, анимации) | частично Blender | ❌ нет скилла |
+| **QA / плейтестер** (секундомер, баги, телефон) | [[First Minute Checklist]], `reviewer` | ⚠️ |
+| Маркетолог (тамбнейлы, видео, реклама) | [[Thumbnail Testing]], [[Launch Checklist]] | ⚠️ без скилла |
+
+**Дыры (❌)** закрываем по ходу игр: когда роль впервые понадобится в реальной игре — делаем для неё скилл из готовых практик, а не заранее.
