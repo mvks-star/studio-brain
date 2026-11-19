@@ -11,3 +11,5 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[Roblox Discovery Algorithm 2026]]
 
 ## Заметки по улучшению
+- Основа — выжимка Tizzy (3 игры подряд хитнули, $10k+/мес каждая) — главный приоритет по росту.
+- Трекеры: RoTerminal, RoWatcher, CCUCheck, RoMonitor Stats, RoLearn (rolearn.dev — уже есть, `market-research/rolearn.md`).

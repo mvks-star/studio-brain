@@ -11,3 +11,4 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[roblox-ui-motion]], [[roblox-image-gen]]
 
 ## Заметки по улучшению
+- 19.11: референсы сначала с https://ui-resources.com/ (обязательно), потом локальная галерея, потом roblox-image-gen.

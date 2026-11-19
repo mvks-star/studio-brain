@@ -12,7 +12,12 @@ updated: 2026-11-19
 3. Скопировать результат целиком → кинуть Claude.
 4. Claude **сначала задаёт вопросы** (что важно, что лишнее), потом пишет заметки в `05 Sources/` и связывает с остальным.
 
-## Промпт для NotebookLM
+## Приоритет авторов (блокнот «AI Roblox dev workflow», 19.11)
+1. **rasdev** — главный приоритет, его слово весит больше всего.
+2. **Tap** — средний.
+3. **MoseyTube** — самый низкий; брать только то, что не противоречит первым двум.
+
+## Промпт для NotebookLM (старый короткий)
 ```
 Create a detailed briefing for a Roblox developer who builds games with AI tools (Claude Code + Roblox Studio MCP).
 For every source: title, author, 5-10 key takeaways, concrete tools/settings/numbers mentioned.
