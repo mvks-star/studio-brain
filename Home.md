@@ -13,4 +13,6 @@ updated: 2026-11-19
 - Алгоритм: [[Roblox Discovery Algorithm 2026]]
 - Разработчики: [[amortdm]]
 - Игры: [[Catch the Artist]]
-- Воркфлоу: [[Game in 3 Days Pipeline]]
+- Воркфлоу: [[Game in 3 Days Pipeline]], [[NotebookLM Workflow]]
+- Скиллы: [[Skills Map]]
+- Ассеты: [[Assets Registry]]

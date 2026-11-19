@@ -1,0 +1,13 @@
+---
+type: skill
+tags: [skill, rstudio-skills]
+status: active
+updated: 2026-11-19
+---
+# roblox-ui-designer
+
+- Где: `rstudio-skills/roblox-ui-designer/SKILL.md` (сам скилл живёт в репо, здесь только карточка)
+- Что делает: UI/UX в Studio через UIKit: окна, HUD, магазины, инвентари, гача, награды, сезонный пасс.
+- Связано: [[Skills Map]], [[roblox-ui-motion]], [[roblox-image-gen]]
+
+## Заметки по улучшению
