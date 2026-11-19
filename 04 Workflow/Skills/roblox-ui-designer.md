@@ -13,3 +13,4 @@ updated: 2026-11-19
 ## Заметки по улучшению
 - 19.11: правила mobile-first (Scale, ~4 кнопки, главная справа внизу) и «сок» на каждое действие.
 - 19.11: референсы сначала с https://ui-resources.com/ (обязательно), потом локальная галерея, потом roblox-image-gen.
+- 19.11: разобраны Tips/Docs с ui-resources.com (5 скринов) → `reference/ui-resources-tips.md`: контраст, теория цвета, тёмная палитра (near-black), сетка «текст на фоне», UIAspectRatioConstraint без спама. Ждём ещё скрины.
