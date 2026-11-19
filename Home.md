@@ -5,6 +5,8 @@ updated: 2026-11-19
 # 🧠 Studio Brain
 
 ## Сейчас в работе
+- [[Gamedev Priorities]] — ТОП-1 чек-лист · [[Gamedev Goals]] — цели и контекст
+- [[Inbox Ritual]] — разбор сохранённого по воскресеньям
 - [[Owner Report — AI Games on Roblox]] — дедлайн ≈26.11 (возвращение владельца)
 - [[YouTube Queue for NotebookLM]] — видео на выжимку
 
