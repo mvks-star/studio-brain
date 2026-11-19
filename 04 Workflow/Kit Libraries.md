@@ -1,0 +1,42 @@
+---
+type: workflow
+tags: [workflow, starter-kit, libraries]
+status: draft
+updated: 2026-11-19
+---
+# Kit Libraries (тулбокс из Cheese ReplicatedFirst)
+
+Часть [[Starter Kit]]. Источник: Cheese [Horror] 135288861776181, `ReplicatedFirst`, прочитано через Studio MCP 19.11. Описание назначения — от владельца.
+
+| Модуль | Что делает | Вердикт | Чтобы подходил под любую игру |
+|---|---|---|---|
+| ObjectShine | клиентский блик по Model/BasePart (`NormalShine`, `DoubleShine`, `:Destroy()`, `ActivationDistance`) | ✅ берём | `Wobble` — демо-скрипт под «Bee» → сделать опцией модуля; запуск по тегу `Shine` + атрибуты |
+| UIShine | `CanvasGroup` ShineOverlay + `ShineConfig` (атрибуты: Preset, Angle, Width, LoopDuration…) | ✅ заменить шайн в UIKit | рантайм-скрипта нет, есть только плагин `UIShineEffect` ❓ |
+| Scratch Module V1 | `UIEffects`: Burn (сгорание UI) и Scratch (скретч-карта), `effect:Wait()` | ✅ берём | положить в `ReplicatedStorage`, демо-GUI убрать |
+| TutorialSystem | стадии (`Order`), 3D-стрелка над игроком, GUI-стрелка к краю экрана, подсветка фрейма, typewriter-текст | ✅ берём, переписать обвязку | см. ниже |
+| SatchelLoader | замена стандартного бэкпака | ✅ берём | **2 копии** (`ReplicatedFirst` и `Workspace`) — оставить одну; в Config `Backpack = "Satchel" \| "Default" \| "None"` |
+| Fireworks | салют | ✅ слить 2 версии в одну | у RF-версии баг: сервер вызывает `FireClient(object)` без игрока; версия из Tutorial лучше (дуга, звуки, цвет без повтора) |
+| NoobPath | быстрый pathfinding для NPC (MIT, v1.811) | ✅ как есть | — |
+| SimplePath | тяжелее, но проверенный pathfinding | ✅ как есть (альтернатива) | — |
+| ProfileStore | сохранение (loleris), золотой стандарт | ✅ только `ServerStorage` | **копия лежит в `ReplicatedFirst`** — клиент её видит; удалить |
+| Replica | репликация данных сервер → клиент (MAD Studio) | ➕ добавить | см. ниже |
+| SmartBone | физика костей: хвосты, волосы, ткань, антенны | ✅ как есть | внутри своя копия Iris — не путать с основной |
+| WindShake | ветер для листвы/частей по тегу `WindShake` | ✅ как есть | **2 копии** (RF и `ReplicatedStorage.Modules`) — оставить одну |
+| DistanceFade | «силовое поле» границы зоны, проявляется при приближении | ⚙️ опционально | `Hexagon` — демо под грани «1»…«7»; сделать по тегу + Config; `Step()` каждый кадр → выключать вне зоны |
+
+## TutorialSystem — что мешает переносу
+- Ждёт то, чего в Cheese нет: `ReplicatedStorage.Shared.Data` (реактивные данные `Data.TutorialStage()` + `.Changed`), `Data.Template`, `Types`, `Packages.Trove/Signal/Zone`, `PlayerGui.GameUI` (Highlight/Arrow/Information), `ReplicatedStorage.Stages`, ремоут `AdvanceStage`, `workspace.Visuals`.
+- Клиент сам шлёт `AdvanceStage(±1)` → сервер верит. В ките сервер двигает стадию только вперёд и по проверке (зона, покупка, открытие фрейма).
+- Стадии-примеры (`EquipTool`…`CloseUpgrade`) завязаны на демо-мир (`workspace.Follow`, `GameUI.Frames.Upgrade`).
+- План: `TutorialStage` в профиле → клиенту через Replica; UI строит кит; стадии — шаблоны в Config.
+
+## Replica — как работает (из исходников, репо MadStudioRoblox/Replica)
+Сервер владеет состоянием, клиент только читает. Ставится: `ReplicaServer` в `ServerScriptService`, `ReplicaClient` + `ReplicaShared` в `ReplicatedStorage`.
+- **Сервер:** `Token("PlayerData")` (один раз на имя) → `Replica.New({ Token, Tags = { UserId = … }, Data = profile.Data })`.
+  - Видимость: `:Subscribe(player)` (только этому игроку), `:Replicate()` (всем), `:Unsubscribe`, `:DestroyFor`.
+  - Изменения только через сеттеры: `:Set({"Coins"}, 100)`, `:SetValues(path, {…})`, `:TableInsert`, `:TableRemove`, `:Write("Fn", …)` (WriteLib).
+  - Ещё: `:FireClient`, `:BindToInstance`, `:SetParent`, `:Destroy`.
+- **Клиент:** `ReplicaClient.RequestData()` один раз; `ReplicaClient.OnNew("PlayerData", function(replica) … end)`; `replica.Data.Coins`; `replica:OnSet({"Coins"}, fn(new, old))`; `replica:OnChange(fn(action, path, …))`; `replica:FireServer(...)`.
+- **Связка с ProfileStore** (так задумано автором): `Data = profile.Data`, тогда сеттеры Replica меняют и сохранение, и клиента одним вызовом.
+- Ограничения: без «дырявых» массивов и ключей не-строк/чисел (как у RemoteEvent). Готовой документации API нет, только заголовки файлов.
+- **Выводы:** заменяет атрибуты игрока (`Pass_*`, валюты, `DailyDay`…) и `SyncInventory`. UI подписывается на путь и обновляется сам.

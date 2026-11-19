@@ -64,3 +64,24 @@ updated: 2026-11-19
 **Заметка:** WispPack (не наш код) — идея по маркетингу хорошая, реализация слабая. Не удалять.
 
 **Выкинуть из кита:** `Modules/Unused` (ByteNet, Janitor…), бэкапы, Admin/Report (кроме того, что пойдёт в Iris), Practice/Obby, EasyRagdoll, AnimationManager, ImposterOdds.
+
+## Аудит: Cheese [Horror] (135288861776181, 19.11)
+Тулбокс из `ReplicatedFirst` и Replica → [[Kit Libraries]]. Клиентские UI-модули прочитаны только по списку.
+
+**Лучше, чем в Catch the Artist → основа кита**
+- `PlayerController`: `AddCurrency`/`SpendCurrency` (белый список валют + аналитика), хуки `OnProfileLoaded`/`OnBeforeRelease`, Playtime коммитится каждые 30 с, `BindToClose` ждёт до 25 с, защита от двойного релиза.
+- `MarketplaceController`: реестр `RegisterProduct(key, fn)`, `Owns(player, key)` с кэшем, атрибуты `Pass_<Key>`, `OnGamepassChanged`, несколько ID на один пасс.
+- `RewardsConfig`/`MarketplaceConfig`/`EconomyConfig`/`OffersConfig` — правильная раскладка конфигов.
+- Daily (UTC-день, из конфига), Playtime-награды (сервер проверяет время), `CodesService` (коды только на сервере, срок «2026-11-05», кулдаун), `OfferService` (оффер только тот, что сервер показал; StayGift на Esc), `AdRewardService` (реклама за награду через dev product), `Analytics`, `ToolSaverService`, `GroupVipService`.
+- Клиент: `SettingsClient` + `SettingsConfig` (закрывает «Settings» из спеки), UIKit + UIMotion, Cutscene (Director/ScreenFX), CameraShake, HighlightController, `QA.PrepublishCheck` ❓ не читал.
+
+**Проблемы (чинить в ките, в игре не трогать)**
+- `Init` запускает все модули параллельно (`task.spawn`) → `ProcessReceipt` может прийти раньше, чем `CurrencyShopService` зарегистрирует пак; неизвестный продукт = «донат» → **покупка засчитана, монет нет**. В ките: последовательный старт (как в CTA `Initialize`).
+- Квитанции помнятся только в памяти сервера → в ките добавить `PurchaseIds` в профиль (как в CTA).
+- `GamepassService`: VIP по `player.Name` → по UserId.
+- `TeleportService` = тач-телепорт внутри плейса, имя совпадает с Roblox-сервисом → переименовать (`TouchTeleport`).
+- leaderstats `Cheese` нет в шаблоне (всегда 0); бонус друзей — тот же `IsFriendsWith` на каждый вызов.
+- Дубли: 2× ProfileStore, 2× Satchel, 2× WindShake, 2× Fireworks, ZonePlus + QuickZone, `Tween` + `UIMotion.Tween`, Iris внутри SmartBone.
+- Код `ZLOROC666 = 9 999 999 монет` в живом `CodesConfig` ❓.
+
+**Не берём:** Rat/Troll/Cheese/Halloween/Mode/Collectables/Hint/Puzzle/Lever/Valve/Elevator и тулы (фичи игры), `ScriptBackups`.
