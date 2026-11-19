@@ -11,7 +11,7 @@ updated: 2026-11-19
 ## Разделы
 - Рынок: [[AI Games on Roblox 2026]]
 - Алгоритм: [[Roblox Discovery Algorithm 2026]]
-- Разработчики: [[amortdm]], [[rasdev]] (приоритет 1), [[Tap]] (2), [[MoseyTube77]] (3)
+- Разработчики: [[Tizzy]] (рост, уже в скилле), [[amortdm]], [[rasdev]] (приоритет 1), [[Tap]] (2), [[MoseyTube77]] (3)
 - Инструменты: [[Reblocks]], [[Figma MCP Route]]
 - Чек-листы: [[First Minute Checklist]], [[V1 Build Order]], [[Launch Checklist]], [[Prompting Claude for Games]], [[Monetization Models]], [[Thumbnail Testing]], [[Game Feel]], [[Retention Hooks]]
 - Источники: [[NotebookLM — Batch 1 (raw)]] + 12 выжимок в `05 Sources`
