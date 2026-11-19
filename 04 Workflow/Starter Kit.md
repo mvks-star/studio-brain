@@ -31,3 +31,24 @@ updated: 2026-11-19
 
 ## Стиль кода пользователя
 Без комментариев (или 1 строка), `warn()` на ошибки, `print()` только отладка, файл целиком.
+
+## Аудит: Catch the Artist (лобби 129928276175025, 19.11)
+Прочитано через Studio MCP. Ждёт утверждения, ничего не строили.
+
+**Берём как есть**
+- `Initialize` (require + `:Init()` в xpcall, `FailedModules`), `RemoteBank` + `TypedRemote`, `Configs/` как Package.
+- `MarketplaceController`: ProcessReceipt с `PurchaseIds` (100), хендлеры, эффекты в `task.spawn`, подарки через серверный intent.
+- `FunnelTracker` (сессия через телепорты, onboarding-funnel), `AddCash` → `LogEconomyEvent`.
+- `NotifyModule`, `SoundController` (дакинг музыки), `UIManager`, `CashAnimation`, `FormatNumber`.
+
+**Дописать**
+- `PlayerController` → `DataService`: шаблон из Config; не удалять предметы, которых нет в конфиге (сейчас стулья стираются); id пассов из `ProductsConfig`, а не хардкод; друзья кэшем на join/leave, а не `IsFriendsWith` на каждый `AddCash`; `PlayTime`/`Playtime` расходятся ❓.
+- `MarketplaceController` → хендлеры из конфига, без Wisp/Imposter, без хардкода `GAMEPASS_NOTIFICATIONS`.
+- `DailyRewardsManager`, `RewardsManager` (группа) → награды и GROUP_ID в Config.
+- `QuestsManager` → размер пула/кол-во из Config (спека: 3 из 10, 24 ч).
+- Магазин за валюту (`onBuyItem` в LobbyService) → отдельный `ShopService` + `typeof` проверки аргументов.
+- `ShopHandler`/`HUDButtons` → завязаны на конкретные фреймы, пересобрать на UIKit mobile-first.
+
+**Нет вообще (писать):** Rebirth, спин (1 ч), Settings (звук/музыка), SFX с повышением тона, общий Onboarding.
+
+**Выкинуть из кита:** `Modules/Unused` (ByteNet, Janitor…), Iris, WispPack, бэкапы, Admin/Report, Lobby/Matchmaking/Practice/Obby, EasyRagdoll, AnimationManager, ImposterOdds.
