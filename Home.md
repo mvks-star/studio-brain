@@ -16,6 +16,7 @@ updated: 2026-11-19
 - Чек-листы: [[First Minute Checklist]], [[V1 Build Order]], [[Launch Checklist]], [[Prompting Claude for Games]], [[Monetization Models]], [[Thumbnail Testing]], [[Game Feel]], [[Retention Hooks]]
 - Источники: [[NotebookLM — Batch 1 (raw)]] + 12 выжимок в `05 Sources`
 - Игры: [[Catch the Artist]]
+- Стратегия качества: [[Quality Strategy]]
 - Воркфлоу: [[Game in 3 Days Pipeline]], [[NotebookLM Workflow]]
 - Скиллы: [[Skills Map]]
 - Ассеты: [[Assets Registry]]
