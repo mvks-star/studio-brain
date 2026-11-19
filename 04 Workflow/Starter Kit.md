@@ -41,14 +41,26 @@ updated: 2026-11-19
 - `FunnelTracker` (сессия через телепорты, onboarding-funnel), `AddCash` → `LogEconomyEvent`.
 - `NotifyModule`, `SoundController` (дакинг музыки), `UIManager`, `CashAnimation`, `FormatNumber`.
 
-**Дописать**
-- `PlayerController` → `DataService`: шаблон из Config; не удалять предметы, которых нет в конфиге (сейчас стулья стираются); id пассов из `ProductsConfig`, а не хардкод; друзья кэшем на join/leave, а не `IsFriendsWith` на каждый `AddCash`; `PlayTime`/`Playtime` расходятся ❓.
-- `MarketplaceController` → хендлеры из конфига, без Wisp/Imposter, без хардкода `GAMEPASS_NOTIFICATIONS`.
-- `DailyRewardsManager`, `RewardsManager` (группа) → награды и GROUP_ID в Config.
-- `QuestsManager` → размер пула/кол-во из Config (спека: 3 из 10, 24 ч).
-- Магазин за валюту (`onBuyItem` в LobbyService) → отдельный `ShopService` + `typeof` проверки аргументов.
-- `ShopHandler`/`HUDButtons` → завязаны на конкретные фреймы, пересобрать на UIKit mobile-first.
+**Дописать — в КИТЕ, не в игре** (Catch the Artist не трогаем, решения владельца 19.11)
+- `PlayerController` → `DataService`:
+  - удалённые/переименованные предметы: не стирать из профиля, а в Config `Migrations = { OldId = "NewId" | false }` (false = вернуть цену валютой); неизвестные id просто скрывать при чтении.
+  - id пассов только из `ProductsConfig`.
+  - бонус за друзей: кэш на join/leave вместо `IsFriendsWith` на каждый `AddCash`.
+  - Playtime хранит `DataService` (это сохраняемое число), `FunnelTracker` только логирует шаги.
+- `MarketplaceController` — **не трогать**, берём как есть. Wisp-хуки опциональны (через `FindFirstChild`).
+- Награды (daily, группа) → Config. Config = Package, если у игры 2+ плейса.
+- `QuestsManager` → пул/кол-во в Config (опционально).
+- `ShopService` (покупка за валюту) отдельно + `typeof` проверки — ✅ одобрено.
+- UI: логика каждого фрейма — свой модуль (Shop, Daily, Quests…), HUD только открывает их.
 
-**Нет вообще (писать):** Rebirth, спин (1 ч), Settings (звук/музыка), SFX с повышением тона, общий Onboarding.
+**Нет вообще (писать):** Rebirth, спин (1 ч), Settings (звук/музыка), SFX с повышением тона.
 
-**Выкинуть из кита:** `Modules/Unused` (ByteNet, Janitor…), Iris, WispPack, бэкапы, Admin/Report, Lobby/Matchmaking/Practice/Obby, EasyRagdoll, AnimationManager, ImposterOdds.
+**Берём из других источников**
+- Библиотеки — из Cheese Escape.
+- Туториал — хорошую систему даст владелец.
+- Iris — оставить как дев-инструмент (ручной дебаг, админ-панель).
+- Матчмейкинг + телепорт (пад на N игроков → reserved server → раунд) — опциональный модуль для игр с раундами.
+
+**Заметка:** WispPack (не наш код) — идея по маркетингу хорошая, реализация слабая. Не удалять.
+
+**Выкинуть из кита:** `Modules/Unused` (ByteNet, Janitor…), бэкапы, Admin/Report (кроме того, что пойдёт в Iris), Practice/Obby, EasyRagdoll, AnimationManager, ImposterOdds.
