@@ -1,7 +1,7 @@
 ---
 type: workflow
 tags: [workflow, starter-kit]
-status: todo
+status: in-progress
 updated: 2026-11-19
 ---
 # Starter Kit (спека для десктоп-агента)
@@ -31,3 +31,11 @@ updated: 2026-11-19
 
 ## Стиль кода пользователя
 Без комментариев (или 1 строка), `warn()` на ошибки, `print()` только отладка, файл целиком.
+
+## Аудит источников
+### Unwrap THE Present! (19.11, Studio MCP + `r-projects/Unwrap-the-Present`)
+Факт: игровых систем нет. В Studio только карта лобби и библиотеки, `ServerScriptService.Shared/Lobby` и `StarterGui` пустые. В репо — только доки (`ARCHITECTURE.md` = готовая спека для кита).
+- **Берём как есть:** ProfileStore (loleris), RemoteBank + TypedRemote, Signal, FormatNumber, TopbarPlus, QuickZone, VFXKit, Fireworks, ObjectShine.
+- **Дописать:** Tutorial (стадии, стрелка/подсветка) — ссылается на несуществующие `Shared.Data`, `Frames`, `Packages.Fireworks`, клиент шлёт `AdvanceStage(By)` без проверки → сервер решает сам; RemoteBank — пока только test1/test2; схема данных и PurchaseService из `ARCHITECTURE.md` §2/§4 → в кит как Data/Monetization.
+- **Выкинуть:** дубли Signal (SignalBank/ClientSignals) и Fireworks (в Tutorial), лишние `wally`/`aftman` в ExpressivePrompts, LikeGoalSign через roproxy ❓, WindShake/ShapeKit/ExpressivePrompts (не кит, это фичи игры).
+- Сохранение, магазин, монетизацию, ребёрты, HUD, ретеншн отсюда брать нечего → источник: Cheese Horror / Catch the Artist.
