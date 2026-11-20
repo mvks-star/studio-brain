@@ -11,3 +11,9 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[blender-image-to-3d]]
 
 ## Заметки по улучшению
+
+## Снимок скилла (20.11)
+- [[lowpoly-style — SKILL]]
+- [[lowpoly-style — SOURCE]]
+- [[lowpoly-style — references - polycount-budgets]]
+- [[lowpoly-style — references - ps1-aesthetic]]

@@ -11,3 +11,13 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[roblox-image-gen]]
 
 ## Заметки по улучшению
+
+## Снимок скилла (20.11)
+- [[Map Shape Sheets Gallery]]
+- [[roblox-map-builder — SKILL]]
+- [[roblox-map-builder — catalog - README]]
+- [[roblox-map-builder — reference - gotchas]]
+- [[roblox-map-builder — reference - identify-shapes]]
+- [[roblox-map-builder — reference - recipes]]
+- [[roblox-map-builder — reference - workflow]]
+- Код (3): [[Code Index#roblox-map-builder]]

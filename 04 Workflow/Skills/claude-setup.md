@@ -11,3 +11,13 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[Assets Registry]]
 
 ## Заметки по улучшению
+
+## Снимок скилла (20.11)
+- [[claude-setup — ASSETS]]
+- [[claude-setup — NO-UPLOADS]]
+- [[claude-setup — README]]
+- [[claude-setup — agents - builder]]
+- [[claude-setup — agents - explore-haiku]]
+- [[claude-setup — agents - reviewer]]
+- [[claude-setup — tools]]
+- Код (1): [[Code Index#claude-setup]]

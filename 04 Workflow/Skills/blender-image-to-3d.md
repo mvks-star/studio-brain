@@ -11,3 +11,12 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[lowpoly-style]], [[image-to-sculpt]]
 
 ## Заметки по улучшению
+
+## Снимок скилла (20.11)
+- [[blender-image-to-3d — SKILL]]
+- [[blender-image-to-3d — SOURCE]]
+- [[blender-image-to-3d — references - blender-5-notes]]
+- [[blender-image-to-3d — references - categories]]
+- [[blender-image-to-3d — references - delivery-and-acceptance]]
+- [[blender-image-to-3d — references - rigging-animation]]
+- Код (10): [[Code Index#blender-image-to-3d]]

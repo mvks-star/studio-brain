@@ -11,3 +11,8 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[roblox-vfx]]
 
 ## Заметки по улучшению
+
+## Снимок скилла (20.11)
+- [[roblox-cutscenes — SKILL]]
+- [[roblox-cutscenes — reference - scene-recipes]]
+- Код (6): [[Code Index#roblox-cutscenes]]

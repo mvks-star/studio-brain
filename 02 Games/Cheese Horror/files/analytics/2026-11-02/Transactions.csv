@@ -1,0 +1,5 @@
+Flow type,Transaction type,Transactions,Transaction amount
+Source,Gameplay,46345,358240
+Source,Timed Reward,1891,87525
+Sink,Shop,10,-9750
+Source,IAP,1,7000

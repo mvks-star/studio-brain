@@ -124,3 +124,7 @@ updated: 2026-11-20
 - **Replica** — стандарт передачи данных клиенту, но код должен оставаться читабельным для владельца (простые обёртки, понятные имена).
 - **Daily** — серия НЕ сбрасывается за пропуск (как в Чизе): награда ощущается щедрее, игрока не наказываем.
 - **Libs** — RemoteBank/TypedRemote, ExpressivePrompts, TopbarPlus, QuickZone, CameraShake, Cutscene, Iris → [[Kit Libraries]].
+
+## Код кита
+- [[roblox-starter-kit — SKILL]] — инструкция
+- Модули: [[Code Index#roblox-starter-kit]]

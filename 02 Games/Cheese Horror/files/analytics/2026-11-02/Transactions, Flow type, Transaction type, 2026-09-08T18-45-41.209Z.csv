@@ -1,0 +1,7 @@
+Date,2026-09-08T18:45:41.209Z
+"Flow type, Transaction type",Series,Transactions
+"Source, Gameplay",Transactions,46978
+"Source, Timed Reward",Transactions,2039
+"Source, IAP",Transactions,4
+"Sink, Gameplay",Transactions,171
+"Sink, Shop",Transactions,10

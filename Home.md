@@ -1,11 +1,11 @@
 ---
 type: moc
-updated: 2026-11-19
+updated: 2026-11-20
 ---
 # 🧠 Studio Brain
 
 ## Сейчас в работе
-- ▶️ [[Desktop Agent Kickoff]] → [[Starter Kit]]
+- ▶️ [[Starter Kit]] — ядро + Settings, SFX, UIShine, Tutorial, Spin готовы и проверены (20.11). Дальше: первая игра на ките
 - [[Gamedev Priorities]] — ТОП-1 чек-лист · [[Gamedev Goals]] — цели и контекст
 - [[Inbox Ritual]] — разбор сохранённого по воскресеньям
 - [[Owner Report — AI Games on Roblox]] — дедлайн ≈26.11 (возвращение владельца)
@@ -18,8 +18,11 @@ updated: 2026-11-19
 - Инструменты: [[Reblocks]], [[Figma MCP Route]]
 - Чек-листы: [[First Minute Checklist]], [[V1 Build Order]], [[Launch Checklist]], [[Prompting Claude for Games]], [[Monetization Models]], [[Thumbnail Testing]], [[Game Feel]], [[Retention Hooks]]
 - Источники: [[NotebookLM — Batch 1 (raw)]] + 12 выжимок в `05 Sources`
-- Игры: [[Catch the Artist]]
+- Игры: [[Cheese Horror]] · [[Catch the Artist]] · [[Unwrap THE Present]] · [[Cheese Chase]] · [[Game Ideas]]
 - Стратегия качества: [[Quality Strategy]] · Команда: [[Team]]
 - Воркфлоу: [[Game in 3 Days Pipeline]], [[NotebookLM Workflow]]
-- Скиллы: [[Skills Map]]
+- Скиллы: [[Skills Map]] · [[Skills Index]] (все документы скиллов) · [[Code Index]] (весь код)
+- Галереи: [[UI References Gallery]] · [[Icons Gallery (GvessterFreePack)]] · [[VFX Texture Sheets Gallery]] · [[Map Shape Sheets Gallery]]
+- Репозитории: [[rstudio-skills]] · [[r-projects]]
+- Агенты: [[Codex Agent]] (второй агент на ChatGPT)
 - Ассеты: [[Assets Registry]]

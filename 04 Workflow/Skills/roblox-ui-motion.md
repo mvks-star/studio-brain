@@ -11,3 +11,8 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[roblox-ui-designer]]
 
 ## Заметки по улучшению
+
+## Снимок скилла (20.11)
+- [[roblox-ui-motion — SKILL]]
+- [[roblox-ui-motion — reference - motion-guide]]
+- Код (8): [[Code Index#roblox-ui-motion]]

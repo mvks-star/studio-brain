@@ -11,3 +11,7 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[roblox-vfx]]
 
 ## Заметки по улучшению
+
+## Снимок скилла (20.11)
+- [[roblox-build-fx — SKILL]]
+- Код (4): [[Code Index#roblox-build-fx]]

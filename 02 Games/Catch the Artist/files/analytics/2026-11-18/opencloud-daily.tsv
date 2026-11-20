@@ -1,0 +1,18 @@
+# Catch the Artist! universe 10381189313. Open Cloud Analytics Query API (Studio MCP open_cloud_invoke), read 2026-11-18 ~14:35 UTC. Days are UTC.
+# Still no publish: PlaceVersion Game 546 and lobby 2150 on every day through Nov 18 (Studio has Game 553 and lobby 2170 unpublished).
+# Lobby place name in analytics changed to "🎨 Catch the Artist! [16+]" (first seen in this read).
+# peak_ccu_* = daily max of PeakConcurrentPlayers per place. homerec_impressions = UniqueUsersWithImpressions, source HomeRecommendation.
+date	dau	min_per_dau	avg_session_min	d1	revenue_robux	paying_users	peak_ccu_game	peak_ccu_lobby	homerec_impressions	dau_16plus	dau_under16
+2026-11-10	29618	15.07	11.00	0.0915	8716	157	446	89	454492	29543	203
+2026-11-11	27292	15.30	10.90	0.0895	7836	169	420	75	368199	27167	187
+2026-11-12	26130	15.40	11.14	0.0947	5966	140	491	79	403912	26109	210
+2026-11-13	31161	14.86	11.07	0.0947	5910	145	574	80	458267	30919	256
+2026-11-14	37781	14.94	10.98	0.0824	7754	178	476	92	525532	37529	316
+2026-11-15	34042	15.81	11.12	0.0759	8349	173	468	94	420020	34008	330
+2026-11-16	25352	15.62	11.33		7936	123	383	77	296419	25023	214
+2026-11-17 (partial)							336	63	259348
+2026-11-18 (partial)							332	56
+
+# dau_16plus = Age16AndOverToUnder18 + Age18AndOverToUnder21 + Age21OrOver; dau_under16 = Under9 + 9-13 + 13-16 (AgeGroupV2 breakdown, unchecked ages left out).
+# About 99% of daily players are 16+. Age21OrOver alone is ~45%.
+# Peak CCU, Nov 15 12:00 -> Nov 16 12:00 UTC (half-hour max): game 303 -> 514 (20:00) -> 127 (08:30); lobby 54 -> 106 (17:00) -> 27 (09:00).

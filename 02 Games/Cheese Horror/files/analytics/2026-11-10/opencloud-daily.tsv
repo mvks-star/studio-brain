@@ -1,0 +1,11 @@
+# Cheese [Horror] universe 10768698521. Open Cloud Analytics Query API (Studio MCP open_cloud_invoke), read 2026-11-10 ~17:00 UTC. Days are UTC.
+# Update 2 published 2026-11-06 20:32 UTC (first full day Nov 7). Update 3 (modes) place updateTime 2026-11-10 16:45 UTC.
+# Nov 10 is partial. Blank = not processed yet. rewarded_video_robux for Nov 9-10 is "Projected".
+date	dau	min_per_dau	avg_session_min	d1	revenue_robux	paying_users	payer_cvr	peak_ccu	crash_rate_15m	rfy_ptr	rewarded_video_robux	immersive_video_robux	immersive_display_robux
+2026-11-04	17184	10.22	8.46	0.0690	2857	38	0.0022	210	0.0045	0.0545
+2026-11-05	14349	10.95	9.00	0.0811	1999	49	0.0034	217	0.0061	0.0475		27
+2026-11-06	17946	10.79	8.76	0.0856	2074	57	0.0032	276	0.0055	0.0462	1	36	8
+2026-11-07	24534	10.93	8.71	0.0803	2459	78	0.0032	328	0.0063	0.0617	151	50	8
+2026-11-08	15178	11.95	9.31	0.0757	2634	64	0.0042	177	0.0057	0.0572	245	106	6
+2026-11-09	16718	11.86	9.54		3879	98	0.0059	255	0.0053	0.0531	348	225	9
+2026-11-10 (partial)								238	0.0054		127	101	5

@@ -11,3 +11,13 @@ updated: 2026-11-19
 - **Аудитория 16+ (вынужденно):** в игре есть free draw (свободное рисование), такие игры нельзя на все возрасты. Значит советы [[Tap]] про 16+ прямо про нас: платёжеспособная аудитория, Kids & Select не наш путь.
 - Монетизация: модель A или B — решаем по ситуации ([[Monetization Models]]).
 - ❓ Добавить: ссылка на игру, текущие метрики, жанр, что уже сделано.
+
+## Снимок r-projects (20.11)
+- [[Catch the Artist — ARCHITECTURE]]
+- [[Catch the Artist — P0-FIXES-2026-11-18]]
+- [[Catch the Artist — README]]
+- [[Catch the Artist — TODO-growth]]
+
+### Аналитика
+- [files/analytics/2026-11-15/opencloud-daily.tsv](<Catch the Artist/files/analytics/2026-11-15/opencloud-daily.tsv>)
+- [files/analytics/2026-11-18/opencloud-daily.tsv](<Catch the Artist/files/analytics/2026-11-18/opencloud-daily.tsv>)

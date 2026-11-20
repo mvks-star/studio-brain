@@ -1,0 +1,11 @@
+# Cheese [Horror] universe 10768698521. Open Cloud Analytics Query API, read 2026-11-08 ~09:40 UTC (Studio MCP open_cloud_invoke). Days are UTC.
+# Update 2 published 2026-11-06 20:32 UTC. Daily metrics for Nov 7 were NOT processed yet at read time (blank). Peak CCU, ads and crash rate are near real-time.
+# ad_publisher_robux for Nov 7-8 is "Projected". Nov 8 is partial.
+date	dau	min_per_dau	avg_session_min	d1	revenue_robux	paying_users	peak_ccu	crash_rate_15m	rfy_ptr	rfy_bounce_0_60s	ad_publisher_robux
+2026-11-02	14279		8.11	0.0672	831	15	186	0.0034	0.0470	0.1064	10
+2026-11-03	15335	9.92	8.20	0.0734	740	22	183	0.0047	0.0502	0.1088	21
+2026-11-04	17184	10.22	8.46	0.0690	2857	38	210	0.0045	0.0545	0.0972	27
+2026-11-05	14349	10.95	9.00	0.0811	1999	49	217	0.0061	0.0475	0.0922	27
+2026-11-06	17946	10.79	8.76		2074	57	276	0.0055	0.0462	0.0960	44
+2026-11-07							328	0.0061				202
+2026-11-08 (partial)							131	0.0050				76

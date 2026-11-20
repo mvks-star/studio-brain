@@ -11,3 +11,12 @@ updated: 2026-11-19
 - Связано: [[Skills Map]], [[roblox-image-gen]], [[roblox-build-fx]]
 
 ## Заметки по улучшению
+
+## Снимок скилла (20.11)
+- [[VFX Texture Sheets Gallery]]
+- [[roblox-vfx — SKILL]]
+- [[roblox-vfx — catalog - README]]
+- [[roblox-vfx — reference - catalogue-textures]]
+- [[roblox-vfx — reference - gotchas]]
+- [[roblox-vfx — reference - recipes]]
+- Код (3): [[Code Index#roblox-vfx]]
