@@ -21,7 +21,16 @@ updated: 2026-11-20
 - Клиент: `PlayerData` (`Get` / `Watch` поверх Replica), `Hud` на UIKit: валюты, 4 кнопки справа внизу (Shop, Daily, Gifts, Codes), окна.
 - Библиотеки ставятся отдельно: ProfileStore (ServerStorage), Replica, UIKit.
 
-**Дальше:** прогон в пустом плейсе (ProfileStore + Replica + UIKit + кит) → цикл «награда → магазин → сейв → перезаход». Потом v1: Rebirth, спин, челленджи, SFX, туториал, UIShine, настройки, QA-проверка.
+## v1 — Settings, SFX, UIShine, Tutorial (20.11, проверено в Studio на Unwrap)
+- **Windows**: кнопка с атрибутом `OpenWindow = "ИмяФрейма"` открывает/закрывает окно, `CloseBtn` закрывает. Работает с купленным UI-паком (`ScreenGui.Container.*UI`).
+- **Settings**: строки собираются из `SettingsUI.ScrollingFrame.ToggleTemplate` купленного пака. Music / Sounds / Shine Effects. Сохраняются в профиле: после перезахода `Sounds = false` осталось.
+- **Sfx**: клик на всех кнопках, комбо монет +1 полутон на каждую (проверено: 1.000 → 1.059 → … → 1.335, после паузы снова 1.000), группы SFX/Music, музыка-плейлист.
+- **UIShine**: тег `Shine` + атрибуты (`ShinePreset` Soft/Sharp/Double, угол, ширина, скорость, пауза). Проход блика проверен по Offset; пресеты сделаны контрастнее (Soft был почти не виден на жёлтом).
+- **Tutorial**: шаг хранится в профиле (продолжается после перезахода), сервер двигает только вперёд и сам проверяет зону. Типы шагов: Text, Button (`TutorialTarget`), Window, Zone. Использует UI и ассеты из TutorialSystem владельца (Information, Highlight, Arrow, TutorialBeam, 3D-стрелка). Пройден целиком: Welcome → Open the shop → Walk to the arrow → награда +100.
+- В Unwrap оставлено для удобства тестов: атрибуты на кнопках Shop/Options, теги Shine на Invite и DevProduct, `workspace.TutorialPad`, звуки из плейса в Config, `KitHud = false`.
+- QA-проверка перед публикацией — **не нужна** (решение владельца 20.11).
+
+**Дальше:** Rebirth, спин, челленджи (3 случайных задания из 10 на день), бонус за приглашение.
 
 Цель: новая игра стартует на ~60–70% готовой — меняем только core loop, тему и `Config`. См. [[Quality Strategy]].
 
