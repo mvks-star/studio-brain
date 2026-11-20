@@ -1,10 +1,23 @@
 ---
 type: workflow
 tags: [workflow, starter-kit]
-status: todo
-updated: 2026-11-19
+status: in-progress
+updated: 2026-11-20
 ---
 # Starter Kit (спека для десктоп-агента)
+
+## v0 — статус (20.11)
+Код написан: `rstudio-skills/roblox-starter-kit/` в ветке `starter-kit-v0` (отдельная папка `rstudio-skills-starter-kit`). **В Studio ещё не проверялся** ❓.
+- Скелет: `SKILL.md`, один `Config`, `Format`, RemoteBank (TypedRemote внутри).
+- `Boot` (сервер и клиент): сначала `Init` у всех модулей по очереди, потом `Start`. `ProcessReceipt` ставится только в `Marketplace:Start`, поэтому покупка не придёт раньше обработчика.
+- `DataService`: ProfileStore + Replica. Все изменения через `DataService:Set` (сейв + клиент + leaderstats одним вызовом). `Migrations` (переименовать или вернуть валюту), ошибка загрузки = кик, профиль не трогается. Playtime каждые 30 с, `BindToClose` до 25 с.
+- `Economy` (валюты по списку из Config, аналитика, бонус друзей с кэшем), `Shop` (проверки `typeof`, возврат денег при сбое).
+- `Marketplace`: `RegisterProduct` / `Owns` / пассы в `Data.Passes`; `PurchaseIds` в профиле (последние 100) + `Save`; неизвестный продукт = `NotProcessedYet`, не донат.
+- `Daily` (UTC, серия не сбрасывается), `Playtime` (за сессию), `Codes` (только сервер, срок годности).
+- Клиент: `PlayerData` (`Get` / `Watch` поверх Replica), `Hud` на UIKit: валюты, 4 кнопки справа внизу (Shop, Daily, Gifts, Codes), окна.
+- Библиотеки ставятся отдельно: ProfileStore (ServerStorage), Replica, UIKit.
+
+**Дальше:** прогон в пустом плейсе (ProfileStore + Replica + UIKit + кит) → цикл «награда → магазин → сейв → перезаход». Потом v1: Rebirth, спин, челленджи, SFX, туториал, UIShine, настройки, QA-проверка.
 
 Цель: новая игра стартует на ~60–70% готовой — меняем только core loop, тему и `Config`. См. [[Quality Strategy]].
 
