@@ -82,7 +82,6 @@ updated: 2026-11-19
 - `TeleportService` = тач-телепорт внутри плейса, имя совпадает с Roblox-сервисом → переименовать (`TouchTeleport`).
 - leaderstats `Cheese` нет в шаблоне (всегда 0); бонус друзей — тот же `IsFriendsWith` на каждый вызов.
 - Дубли: 2× ProfileStore, 2× Satchel, 2× WindShake, 2× Fireworks, ZonePlus + QuickZone, `Tween` + `UIMotion.Tween`, Iris внутри SmartBone.
-- Код `ZLOROC666 = 9 999 999 монет` в живом `CodesConfig` ❓.
 
 **Не берём:** Rat/Troll/Cheese/Halloween/Mode/Collectables/Hint/Puzzle/Lever/Valve/Elevator и тулы (фичи игры), `ScriptBackups`.
 
