@@ -7,7 +7,11 @@ updated: 2026-11-20
 # Starter Kit (спека для десктоп-агента)
 
 ## v0 — статус (20.11)
-Код написан: `rstudio-skills/roblox-starter-kit/` в ветке `starter-kit-v0` (отдельная папка `rstudio-skills-starter-kit`). **В Studio ещё не проверялся** ❓.
+Код написан: `rstudio-skills/roblox-starter-kit/` в ветке `starter-kit-v0` (отдельная папка `rstudio-skills-starter-kit`).
+
+**Проверено в Studio 20.11** (плейс Unwrap THE Present, кит + Replica стоят там, тестовые модули удалены): загрузка профиля, Daily (+50, повтор = «Come back tomorrow»), код (+100, повтор отклонён), покупка (−100, повтор = «already own», не хватает валюты, мусор вместо id), leaderstats, Playtime раньше времени, клиент получает все изменения через Replica. После перезапуска сохранились монеты, предмет, код, playtime, день Daily.
+**Не проверено** ❓: покупки за Robux (нужны ID продуктов), геймпассы, HUD (UIKit в плейс не ставили), бонус друзей, миграции.
+Найдено и исправлено: Replica `Subscribe` молча ничего не делает, пока клиент не прислал `RequestData` → DataService ждёт `NewReadyPlayer`.
 - Скелет: `SKILL.md`, один `Config`, `Format`, RemoteBank (TypedRemote внутри).
 - `Boot` (сервер и клиент): сначала `Init` у всех модулей по очереди, потом `Start`. `ProcessReceipt` ставится только в `Marketplace:Start`, поэтому покупка не придёт раньше обработчика.
 - `DataService`: ProfileStore + Replica. Все изменения через `DataService:Set` (сейв + клиент + leaderstats одним вызовом). `Migrations` (переименовать или вернуть валюту), ошибка загрузки = кик, профиль не трогается. Playtime каждые 30 с, `BindToClose` до 25 с.
