@@ -51,3 +51,11 @@ updated: 2026-11-19
 - **Iris** — дебаг/админ-панель (уже в [[Starter Kit]]). ✅
 - **EffectUtility** — `SetHighlight`, `BounceScale` и мелочь. ⚙️ разобрать по модулям (Highlight → HighlightController), целиком не брать.
 - Остальное (Tween-либа, Notifications, UIManager Чиза) — сверить с UIKit/UIMotion при сборке, дубли не тащить.
+
+## StarterGui (UI-пак, Unwrap THE Present, 20.11)
+Источник: плейс Unwrap THE Present (129071034452318), `StarterGui`, прочитано через Studio MCP. Комментарии в модулях на французском.
+- **FormatNumber** — `Format(n)` → `1,234,567` (запятые), `FormatCompact(n, decimals)` → `1.5K`, до `Noh` (10^153). ✅ влито в кит: `Kit.Format.Commas`, `Kit.Format.Number` (длинный список суффиксов), плюс `Format.Time`.
+- **SpinWheel** (покупной) — красивая анимация (поворот к сектору, тик на каждом секторе, качание стрелки, зум камеры, затемнение), но сломан: нет `Products`/`Items`/звуков, требует несуществующие `ReplicatedStorage.SpinWheel`/`NotificationService`, награду выдаёт отдельный `ClaimReward` от клиента (абуз). ⚙️ анимация взята как ориентир, логика переписана в ките (`Spin`).
+- **RewardScreen** — экран «предмет получен» (полоска, иконка, «нажми чтобы продолжить»). ⚙️ кит вызывает его, если есть; в паке не хватает звука `Unlock` → зависает, кит через 2 с показывает уведомление.
+- **Confetti** — конфетти вокруг персонажа + экранные. ⚙️ не проверял.
+- Кнопки пака: `Active = false` → `Activated` не срабатывает. В ките всё вешается через `Path.OnPress`.
