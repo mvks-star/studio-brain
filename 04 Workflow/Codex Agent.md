@@ -11,7 +11,7 @@ updated: 2026-11-20
 ## Где
 - CLI встроен в Codex Desktop: `%LOCALAPPDATA%\OpenAI\Codex\bin\<hash>\codex.exe` (hash меняется при обновлении — искать `codex.exe` в этой папке). Версия 20.11: `codex-cli 0.153.4`.
 - Отдельно ставить не нужно (Node/npm на компе нет). Авторизация — аккаунт ChatGPT владельца (`~/.codex/auth.json`), лимит — подписки ChatGPT.
-- 20.11: владелец перелогинился (PowerShell: `& "$env:LOCALAPPDATAOpenAICodexin<hash>dex.exe" login`), пробный запуск прошёл (read-only, ~13k токенов на короткий ответ). Claude не логинится за владельца.
+- 20.11: владелец перелогинился (PowerShell: `& "$env:LOCALAPPDATA\OpenAI\Codex\bin\<hash>\codex.exe" login`), пробный запуск прошёл (read-only, ~13k токенов на короткий ответ). Claude не логинится за владельца.
 
 ## Как Claude его зовёт
 ```bash
