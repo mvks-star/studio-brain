@@ -14,7 +14,7 @@ updated: 2026-11-19
 | Аналитик рынка и роста | [[roblox-game-growth]] (Tizzy + creator playbook 2026) | ✅ |
 | Геймдизайнер (цикл, первая минута, удержание) | [[First Minute Checklist]], [[Retention Hooks]], [[Monetization Models]] | ✅ заметки |
 | Программист | Claude Code + Studio MCP, `builder` | ✅ |
-| Второй агент (ревью, второе мнение, критика картинок) | [[Codex Agent]] — Codex CLI на подписке ChatGPT | ⚠️ нужен перелогин |
+| Второй агент (ревью, второе мнение, критика картинок) | [[Codex Agent]] — Codex CLI на подписке ChatGPT | ✅ работает (20.11) |
 | UI/UX-дизайнер | [[roblox-ui-designer]] + ui-resources.com | ✅ |
 | Аниматор UI | [[roblox-ui-motion]] | ✅ |
 | VFX | [[roblox-vfx]], [[roblox-build-fx]] | ✅ |
