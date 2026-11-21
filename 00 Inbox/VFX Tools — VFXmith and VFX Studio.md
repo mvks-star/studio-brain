@@ -19,7 +19,7 @@ platform: web
 
 ## VFX Studio (Sytranom)
 - Плагин Studio «VFX Studio», docs v3.9.1 (MIT © Sytranom): панели эмиттеров и слайдеров, кривые Безье, Tween Paths, Camera Shake, Impact Frames, библиотека «тысячи текстур и мешей» с фильтрами и своими пресетами. Часть доков помечена как сгенерированная AI ❓.
-- **Публичного списка ID нет.** Каталог живёт внутри плагина; у владельца он открыт (вкладки All / User / Static / Flipbook, карточки, панель Name / ID / Keywords, Insert).
+- ~~Публичного списка ID нет~~ → **есть** (найден 21.11 через разбор VFXmith): `Sytranom/VFXStudio/VFXData.json`, 9 178 id — в vault как [[VFX Studio Catalog]]. У владельца плагин открыт (вкладки All / User / Static / Flipbook, карточки, панель Name / ID / Keywords, Insert).
 
 ## Разбор 21.11
 Полный разбор репозитория — [[VFXmith]]; каталог VFX Studio (публичный JSON, 9 178 id) — [[VFX Studio Catalog]].
