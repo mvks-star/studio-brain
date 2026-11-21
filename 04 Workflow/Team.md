@@ -21,7 +21,7 @@ updated: 2026-11-19
 | Левел-дизайнер / карты | [[roblox-map-builder]] | ✅ |
 | Режиссёр катсцен | [[roblox-cutscenes]] | ✅ |
 | Концепт-артист (картинки) | [[roblox-image-gen]], опц. [[Figma MCP Route]] | ⚠️ нет скрипта API |
-| 3D-моделлер | [[blender-image-to-3d]], [[image-to-sculpt]], [[lowpoly-style]] | ⚠️ |
+| 3D-моделлер | [[blender-image-to-3d]], [[lowpoly-style]], [[image-to-sculpt]] (супер-опционально) | ⚠️ |
 | **Свет и атмосфера** (Lighting, Atmosphere, Sky, пост-эффекты) | — | ❌ нет скилла |
 | **Звукорежиссёр** (SFX, музыка, «до-ре-ми», микс) | [[Game Feel]] (заметка) | ❌ нет скилла |
 | **Аниматор персонажей** (рига, анимации) | частично Blender | ❌ нет скилла |

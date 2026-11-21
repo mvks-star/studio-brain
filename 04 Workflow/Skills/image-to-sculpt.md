@@ -1,13 +1,14 @@
 ---
 type: skill
 tags: [skill, rstudio-skills]
-status: active
-updated: 2026-11-19
+status: optional
+updated: 2026-11-21
 ---
 # image-to-sculpt
 
 - Где: `rstudio-skills/image-to-sculpt/SKILL.md` (сам скилл живёт в репо, здесь только карточка)
 - Что делает: скульпт/модель по картинке (вспомогательный к Blender-пайплайну).
+- **Статус: супер-опционально (решение владельца 21.11).** Не звать по умолчанию. Основной путь для 3D — low-poly модели в Blender ([[lowpoly-style]], [[blender-image-to-3d]], будущий скилл из [[Next — Discord batch 2026-11-21]]). Этот метод — только если владелец прямо попросит скульпт по одной картинке.
 - Связано: [[Skills Map]], [[blender-image-to-3d]]
 
 ## Заметки по улучшению

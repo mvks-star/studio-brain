@@ -8,6 +8,7 @@ updated: 2026-11-20
 - [[Starter Kit]] — ядро + Settings, SFX, UIShine, Tutorial, Spin готовы и проверены (20.11). Первая игра на ките — на паузе (20.11)
 - [[Gamedev Priorities]] — ТОП-1 чек-лист · [[Gamedev Goals]] — цели и контекст
 - ▶️ [[Reference Intake]] — владелец присылает референсы (YouTube, TikTok, X…), Claude сохраняет и разбирает
+- ⏭️ [[Next — Discord batch 2026-11-21]] — что обсудить: фото к посту Daniel (напомнить!), видео SKATER STUDIOS, 7 репо, новые скиллы video-breakdown и low-poly
 - [[Inbox Ritual]] — разбор сохранённого по воскресеньям
 - [[Owner Report — AI Games on Roblox]] — дедлайн ≈26.11 (возвращение владельца)
 - [[YouTube Queue for NotebookLM]] — видео на выжимку

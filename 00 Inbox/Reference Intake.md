@@ -23,3 +23,4 @@ updated: 2026-11-20
 ## Журнал
 | Дата | Что пришло | Куда легло |
 |---|---|---|
+| 2026-11-21 | 6 Discord-постов: мастер-промпт vault, R6-боёвка/Rovfx, low-poly самолёты (3 фото), low-poly skill enzo (2 фото), 7 GitHub-репо, video-breakdown Daniel | `00 Inbox/Discord — *`, файлы `00 Inbox/files/2026-11-21/`, план [[Next — Discord batch 2026-11-21]] |

@@ -11,7 +11,7 @@ updated: 2026-11-19
 | Этап [[Game in 3 Days Pipeline]] | Скиллы |
 |---|---|
 | Ресёрч / рост | [[roblox-game-growth]] |
-| Референсы и ассеты | [[roblox-image-gen]], [[blender-image-to-3d]], [[image-to-sculpt]], [[lowpoly-style]] |
+| Референсы и ассеты | [[roblox-image-gen]], [[blender-image-to-3d]], [[lowpoly-style]], [[image-to-sculpt]] (супер-опционально) |
 | Карта | [[roblox-map-builder]] |
 | UI | [[roblox-ui-designer]], [[roblox-ui-motion]] |
 | Эффекты | [[roblox-vfx]], [[roblox-build-fx]], [[roblox-cutscenes]] |
