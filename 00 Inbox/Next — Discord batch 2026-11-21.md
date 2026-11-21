@@ -9,7 +9,7 @@ updated: 2026-11-21
 Что обсуждаем/делаем в следующий раз. Посты сохранены, **анализ фото и видео ещё не делали** (просьба владельца). Связано: [[Reference Intake]], [[Home]].
 
 ## Напомнить владельцу
-- [ ] ⚠️ **Фото к посту Daniel** ([[Discord — Video Breakdown Pipeline (Daniel)]]) — обещал прислать, очень важно.
+- [x] Фото к посту Daniel — прислано 21.11 (2 листа: Daniel и комментатор jd9s), см. [[Discord — Video Breakdown Pipeline (Daniel)]].
 - [ ] Видео/фото к посту про R6-боёвку и ссылку на Rovfx ([[Discord — R6 Combat & Rovfx]]).
 - [ ] Видео бесплатных систем **SKATER STUDIOS** (по ним сделана боёвка из поста).
 - [ ] Ещё фото к посту enzo, если нужны ([[Discord — Low-poly Modeling Skill (enzo)]]).
