@@ -14,7 +14,7 @@ updated: 2026-11-21
 - [x] Фото к посту Daniel — прислано 21.11 (2 листа: Daniel и комментатор jd9s), см. [[Discord — Video Breakdown Pipeline (Daniel)]].
 - [x] Системы SKATER STUDIOS получены как .rbxm (плейс, папка `SKATER RBXM FILES`), разбор в ([[Discord — SKATER STUDIOS Systems & Rovfx]]).
 - [ ] Rovfx — это Discord-сервер (референсы R6/VFX); ссылку прислать, когда понадобится.
-- [ ] Ещё 4 системы SKATER STUDIOS — владелец покажет отдельно, разбор по [[System Study]].
+- [ ] Ещё 3 системы SKATER STUDIOS (1-я — машины, готова 21.11) — владелец покажет, разбор по [[System Study]].
 - [ ] Ещё фото к посту enzo, если нужны ([[Discord — Low-poly Modeling Skill (enzo)]]).
 
 ## Владелец решает
