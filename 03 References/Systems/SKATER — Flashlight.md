@@ -17,3 +17,6 @@ StarterCharacterScripts: `ArmAiming`, `AssetIDs`, `Client`, `Configuration`, `Se
 
 ## R15
 `Client` ищет `Torso` и `Right Shoulder` → через `Rig` (`RightUpperArm`, `RightShoulder` в `UpperTorso`). **Нужны 3 R15-анимации** (Equip, Idle, Click).
+
+## Статус 21.11
+Установлена, код R15 + R6 работает без ошибок (Play). Правки: [[SKATER — Changes]]. Ждёт анимаций.

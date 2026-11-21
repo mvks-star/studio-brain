@@ -20,3 +20,6 @@ ReplicatedStorage: модель `Hoverboard`, Remote `Toggle`, `Sprites`, `Flash
 
 ## R6
 1 R6-анимация.
+
+## Статус 21.11
+Установлена, код R15 + R6 работает без ошибок (Play). Правки: [[SKATER — Changes]]. Ждёт анимаций.

@@ -27,3 +27,6 @@ source: "SKATER STUDIOS, плейс Untitled Game → Workspace/SKATER RBXM FILE
 
 ## Статус
 Готов к R15/R6, нужен только перезалив анимаций.
+
+## Статус 21.11
+Установлена, код R15 + R6 работает без ошибок (Play). Правки: [[SKATER — Changes]]. Ждёт анимаций.

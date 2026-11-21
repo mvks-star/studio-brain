@@ -19,3 +19,6 @@ source: "SKATER STUDIOS, плейс Untitled Game → Workspace/SKATER RBXM FILE
 
 ## R6
 Сделать 10 R6-анимаций (Climb ×5, Ledge ×3, Vault ×2), проверить части тела.
+
+## Статус 21.11
+Установлена, код R15 + R6 работает без ошибок (Play). Правки: [[SKATER — Changes]]. Ждёт анимаций.

@@ -19,3 +19,6 @@ source: "SKATER STUDIOS, плейс Untitled Game → Workspace/SKATER RBXM FILE
 
 ## R15
 `FishingRodObserver` крепит удочку к `Right Arm` → через `Rig` (`RightHand`). **Нужны 6 R15-анимаций.**
+
+## Статус 21.11
+Установлена, код R15 + R6 работает без ошибок (Play). Правки: [[SKATER — Changes]]. Ждёт анимаций.

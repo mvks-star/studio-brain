@@ -19,3 +19,6 @@ Shared: `Run`, `BodyPose`, `Stamina`, `Footsteps`, `CameraMotion`, `Packets`, `I
 
 ## R15
 `RigObserver` (Torso, Left/Right Hip, Left/Right Leg) и `BodyPose` переписать через `Rig` (UpperTorso/LowerTorso, `Waist`, `LeftHip`/`RightHip`). **Нужны 9 R15-анимаций.**
+
+## Статус 21.11
+Установлена, код R15 + R6 работает без ошибок (Play). Правки: [[SKATER — Changes]]. Ждёт анимаций.

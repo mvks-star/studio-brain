@@ -18,3 +18,6 @@ source: "SKATER STUDIOS, плейс Untitled Game → Workspace/SKATER RBXM FILE
 
 ## R6
 2 R6-анимации (Fly Idle, Fly Forward).
+
+## Статус 21.11
+Установлена, код R15 + R6 работает без ошибок (Play). Правки: [[SKATER — Changes]]. Ждёт анимаций.
