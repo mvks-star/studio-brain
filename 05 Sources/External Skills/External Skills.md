@@ -19,7 +19,7 @@ source: "GitHub, клоны --depth 1 от 21.11 (коммиты указаны 
 | `stud-ui-clean/icon-catalog.md` | [TemporaryLooker22/Stud-UI-Clean-Roblox](https://github.com/TemporaryLooker22/Stud-UI-Clean-Roblox) `7ae67f3` | **1 022 иконки** с `rbxassetid` (валюта, предметы, питомцы, UI, соцсети…) | любые иконки в UI, см. [[Kit Libraries]] |
 | `rbsmithy/anti-exploit-review.md` | [gogolumo/rbsmithy](https://github.com/gogolumo/rbsmithy-roblox-claude-skill) `bee6014` | проверка игры на дыры для читеров | перед релизом, после новых Remote |
 | `rbsmithy/competitor-mechanic-analysis.md` | то же | разбор механики конкурента | анализ чужих игр, `Templates/Game Analysis` |
-| `rbsmithy/create-roblox-ready-3d-model.md` | то же | 3D-модель, готовая для Roblox | ⏳ **ждёт теста**: сделать по нему одну модель, владелец утверждает |
+| `rbsmithy/create-roblox-ready-3d-model.md` | то же | 3D-модель, готовая для Roblox | ⏳ **тест 21.11**: сундук из 22 деталей в Studio, без Blender ([[rbsmithy_test_chest.jpg]]); ждёт решения владельца — оставить или убрать |
 | `roblox-suite/roblox-physics` | [nonlooped/roblox-suite](https://github.com/nonlooped/roblox-suite) `c714ea4` | констрейнты, коллизии, сетевое владение + 4 примера (дверь, платформа, подвеска, машина) | супер-опционально, когда нужна физика |
 
 **Свежесть (проверено 21.11):**
