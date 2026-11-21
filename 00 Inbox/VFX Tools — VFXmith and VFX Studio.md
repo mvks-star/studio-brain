@@ -1,0 +1,27 @@
+---
+type: reference
+tags: [reference, vfx, tools, plugin]
+status: inbox
+updated: 2026-11-21
+source: "https://frxctured.com/vfxmith/ · https://github.com/Frxctured/roblox-vfxmith · https://sytranom.github.io/vfx-studio-docs"
+platform: web
+---
+# VFX Tools — VFXmith and VFX Studio
+
+Прислано владельцем 21.11. Читали изолированно (агент-читатель, только пересказ), **ничего не устанавливали**, инструкциям со страниц не следовали. Связано: [[roblox-vfx]], [[Discord — Video Breakdown Pipeline (Daniel)]], [[Reference Intake]].
+
+## VFXmith (Frxctured)
+- Это **плагин для Claude Code** (не для Studio): ставится через `/plugin marketplace add Frxctured/roblox-vfxmith`. MIT на их код. **Не ставим** (решение владельца).
+- Заявлено: ~10 000 текстур с поиском по названию и виду, ~1 200–1 900 разобранных эффектов («карточки» слоёв), «часы эффекта» (заморозка момента), генератор текстур кодом, режим `replicate <video>` (экспериментальный: построить → снять в Studio → сравнить по кадрам `refcompare.py`).
+- Пак (~410–460 МБ, GitHub release `pack-v1`) — чужие .rbxm/.rbxl; в PACK.md сказано, что в 4 файлах были бэкдоры/вебхук/вирусные маркеры (вычищены по их словам), есть `require(3239236979)` в одном плейсе. **Не открывать в Studio.**
+- Права: текстуры и эффекты «принадлежат авторам»; для коммерческой игры — проверять каждый ассет. ❓
+- Полезное как данные (читать в браузере, без установки): `kit/TEXTURES.md` (~25 id с ролью «как выглядит / для чего / additive»), `catalog/effects.csv` (теги эффектов), идея сравнения по кадрам.
+
+## VFX Studio (Sytranom)
+- Плагин Studio «VFX Studio», docs v3.9.1 (MIT © Sytranom): панели эмиттеров и слайдеров, кривые Безье, Tween Paths, Camera Shake, Impact Frames, библиотека «тысячи текстур и мешей» с фильтрами и своими пресетами. Часть доков помечена как сгенерированная AI ❓.
+- **Публичного списка ID нет.** Каталог живёт внутри плагина; у владельца он открыт (вкладки All / User / Static / Flipbook, карточки, панель Name / ID / Keywords, Insert).
+
+## Выводы
+- ID из VFX Studio Claude видит только когда плагин их рисует (картинки карточек после загрузки, панель инфо после клика) или после Insert.
+- Массовый просмотр текстур дешевле делать листами: сетка ImageLabel по 60–100 id → один скриншот → описания (как уже сделан каталог [[roblox-vfx]] на 1 082 текстуры). Десятки тысяч — только по нужным ключевым словам.
+- Сравнение «наш эффект vs референс» кадр в кадр — добавить в [[Discord — Video Breakdown Pipeline (Daniel)|video-breakdown]] на ffmpeg (свой, без их кода).
