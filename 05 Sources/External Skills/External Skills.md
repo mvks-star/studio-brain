@@ -22,6 +22,11 @@ source: "GitHub, клоны --depth 1 от 21.11 (коммиты указаны 
 | `rbsmithy/create-roblox-ready-3d-model.md` | то же | 3D-модель, готовая для Roblox | ⏳ **ждёт теста**: сделать по нему одну модель, владелец утверждает |
 | `roblox-suite/roblox-physics` | [nonlooped/roblox-suite](https://github.com/nonlooped/roblox-suite) `c714ea4` | констрейнты, коллизии, сетевое владение + 4 примера (дверь, платформа, подвеска, машина) | супер-опционально, когда нужна физика |
 
+**Свежесть (проверено 21.11):**
+- Последние коммиты: roblox-brain 2026-10-14, Stud-UI 2026-10-19, rbsmithy 2026-11-05, roblox-suite 2026-11-20.
+- Даты ревью в файлах (`last_reviewed`): roblox-brain 2026-09-20…10-14, roblox-physics 2026-06-17…09-19. Цифры в психологии — отчёт Roblox за Q2 2026.
+- В плейбуках rbsmithy и каталоге иконок своих дат нет. Плейбуки — это процесс, а не API. По иконкам: id могут удалить, так что проверять `IsLoaded` при использовании.
+
 Не берём: `brockmartin/roblox-game-skill`, `sentinelcore/roblox-skills` (нет лицензии + дублируют).
 
 Проверка API: [[API Check]].
