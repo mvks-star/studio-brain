@@ -17,7 +17,7 @@ updated: 2026-11-21
 - [ ] Ещё фото к посту enzo, если нужны ([[Discord — Low-poly Modeling Skill (enzo)]]).
 
 ## Владелец решает
-- [ ] Пройтись по 7 GitHub-репозиториям и сказать, что брать из каждого ([[Discord — Roblox Claude Skill Repos]]).
+- [x] 7 GitHub-репо разобраны 21.11, выбор в [[External Skills]]. Ждёт: тест 3D-модели по плейбуку rbsmithy.
 - [ ] Что берём из мастер-промпта для vault ([[Discord — Vault Master Prompt]]) — предварительные выводы в заметке.
 
 ## Новые скиллы (после обсуждения)
