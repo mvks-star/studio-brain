@@ -17,6 +17,12 @@ author: "enzoOP"
 ## Файлы
 ![[discord-enzo-lowpoly-cannon.png|500]] ![[discord-enzo-lowpoly-crystals.png|300]]
 
+## Ещё картинки (22.11)
+![[discord-enzo-lowpoly-pirate-props.png|700]]
+![[discord-enzo-lowpoly-crystal-set.png|700]]
+![[discord-enzo-lowpoly-crystal-pair.webp|500]] ![[discord-enzo-lowpoly-ice-set.png|380]]
+- Пиратский набор: лодка, разбитая лодка, мачты, якорь, пушка, сундук, бочка. Кристаллы (6 вариантов + арка из камней), ледяной набор (8), пара кристаллов крупно.
+
 ## Как смотрели
 Только картинки, анализ не делали.
 

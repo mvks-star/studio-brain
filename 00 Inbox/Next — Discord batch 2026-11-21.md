@@ -13,8 +13,8 @@ updated: 2026-11-21
 - [x] VFX-клип для теста video-breakdown — не нужен: проверено на ice_slam (21.11).
 - [x] Фото к посту Daniel — прислано 21.11 (2 листа: Daniel и комментатор jd9s), см. [[Discord — Video Breakdown Pipeline (Daniel)]].
 - [x] Системы SKATER STUDIOS получены как .rbxm (плейс, папка `SKATER RBXM FILES`), разбор в ([[Discord — SKATER STUDIOS Systems & Rovfx]]).
-- [ ] Rovfx — это Discord-сервер (референсы R6/VFX); ссылку прислать, когда понадобится.
-- [x] Все 13 систем SKATER STUDIOS разобраны 21.11 ([[SKATER STUDIOS]]). Открыто: перезалив анимаций; решение по R15 для оружия и рукопашки.
+- [x] Rovfx — https://discord.com/invite/rovfx (Discord-сервер, референсы R6/VFX).
+- [x] Все 13 систем SKATER STUDIOS разобраны 21.11 ([[SKATER STUDIOS]]). Анимации — перезаливать только при реальном использовании; оружие и рукопашка остаются R6 (решение 22.11).
 - [ ] Ещё фото к посту enzo, если нужны ([[Discord — Low-poly Modeling Skill (enzo)]]).
 
 ## Владелец решает

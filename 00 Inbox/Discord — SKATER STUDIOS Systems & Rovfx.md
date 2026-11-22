@@ -8,7 +8,7 @@ platform: discord
 ---
 # Discord — SKATER STUDIOS Systems & Rovfx
 
-Было «R6 Combat & Rovfx». **SKATER STUDIOS** — автор бесплатных систем (сервер `discord.gg/skaterstudios`, сайт skaterstudios.com). **Rovfx** — Discord-сервер с референсами R6/VFX ❓ (ссылку не присылали). Связано: [[Starter Kit]], [[roblox-vfx]], [[Next — Discord batch 2026-11-21]].
+Было «R6 Combat & Rovfx». **SKATER STUDIOS** — автор бесплатных систем (сервер `discord.gg/skaterstudios`, сайт skaterstudios.com). **Rovfx** — Discord-сервер с референсами R6/VFX: https://discord.com/invite/rovfx. Связано: [[Starter Kit]], [[roblox-vfx]], [[Next — Discord batch 2026-11-21]].
 
 ## Что в плейсе (9 систем, ~45 тыс. объектов, ~108 тыс. строк кода)
 Каждая система лежит папками с именами мест назначения (`ReplicatedStorage`, `ServerScriptService`, `StarterPlayerScripts`…). Значит, **в плейсе она сейчас не работает**: папки надо разложить по сервисам («Ungroup»). Код современный (Luau с `const`, контроллеры/сервисы/observers, Maid, логгер).
