@@ -2,7 +2,7 @@
 type: game
 tags: [game, ours]
 status: active
-updated: 2026-11-19
+updated: 2026-11-22
 ---
 # Catch the Artist
 
@@ -17,6 +17,9 @@ updated: 2026-11-19
 - [[Catch the Artist — P0-FIXES-2026-11-18]]
 - [[Catch the Artist — README]]
 - [[Catch the Artist — TODO-growth]]
+
+## Открытые задачи
+- 🔴 [[Catch the Artist — Feedback & Errors 2026-11]]: фидбек игроков и ошибки 22.11, всё надо решить (пустые рисунки, камера, выход до голосования и др.)
 
 ### Аналитика
 - [files/analytics/2026-11-15/opencloud-daily.tsv](<Catch the Artist/files/analytics/2026-11-15/opencloud-daily.tsv>)
