@@ -18,7 +18,7 @@ updated: 2026-11-20
 - Алгоритм: [[Roblox Discovery Algorithm 2026]]
 - Разработчики: [[Tizzy]] (рост, уже в скилле), [[amortdm]], [[rasdev]] (приоритет 1), [[Tap]] (2), [[MoseyTube77]] (3)
 - Инструменты: [[Reblocks]], [[Figma MCP Route]], [[VFXmith]], [[VFX Studio Catalog]]
-- Чек-листы: [[First Minute Checklist]], [[V1 Build Order]], [[Launch Checklist]], [[Prompting Claude for Games]], [[Monetization Models]], [[Thumbnail Testing]], [[Game Feel]], [[Retention Hooks]]
+- Чек-листы: [[First Minute Checklist]], [[V1 Build Order]], [[Launch Checklist]], [[Prompting Claude for Games]], [[Monetization Models]], [[Thumbnail Testing]], [[Game Feel]], [[Retention Hooks]], [[Like Goals]]
 - Источники: [[NotebookLM — Batch 1 (raw)]] + 12 выжимок в `05 Sources`
 - Игры: [[Cheese Horror]] · [[Catch the Artist]] · [[Unwrap THE Present]] · [[Cheese Chase]] · [[Game Ideas]]
 - Стратегия качества: [[Quality Strategy]] · Команда: [[Team]]

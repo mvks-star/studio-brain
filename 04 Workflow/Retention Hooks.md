@@ -13,4 +13,4 @@ updated: 2026-11-19
 - Апдейт раз в 1–2 недели, у каждого **одна целевая метрика** (bounce / playtime / возвраты).
 - Бенчмарки: D1 12–15%, D7 2–3%.
 
-Связано: [[Roblox Changed the Algorithm (Mosey)]], [[Roblox Discovery Algorithm 2026]]
+Связано: [[Roblox Changed the Algorithm (Mosey)]], [[Roblox Discovery Algorithm 2026]], [[Like Goals]]
