@@ -26,5 +26,8 @@ author: "enzoOP"
 ## Как смотрели
 Только картинки, анализ не делали.
 
+## Первый прогон 22.11
+Мельница по развёртке Gemini — [[Low-poly Model Pipeline]].
+
 ## Выводы
 - Вместе с [[Discord — Low-poly Planes (Blender)]] — основа для скилла low-poly моделей (карты, декор, пропсы) → [[roblox-map-builder]], [[lowpoly-style]].
