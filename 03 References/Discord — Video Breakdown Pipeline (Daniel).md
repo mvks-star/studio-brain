@@ -1,7 +1,7 @@
 ---
 type: reference
 tags: [reference, video-analysis, pipeline, discord, important]
-status: inbox
+status: reference
 updated: 2026-11-21
 source: "Discord, пост «My Claude can recreate everything with a single prompt», Daniel011209 и обсуждение, 06.11.2026"
 platform: discord

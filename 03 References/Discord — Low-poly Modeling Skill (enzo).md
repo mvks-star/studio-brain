@@ -1,7 +1,7 @@
 ---
 type: reference
 tags: [reference, 3d, lowpoly, maps, discord]
-status: inbox
+status: reference
 updated: 2026-11-21
 source: "Discord, пост «Low-Poly Modeling skill», enzoOP, 14.11.2026"
 platform: discord

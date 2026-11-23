@@ -1,7 +1,7 @@
 ---
 type: reference
 tags: [reference, 3d, lowpoly, blender, discord]
-status: inbox
+status: reference
 updated: 2026-11-21
 source: "Discord-пост с тремя low-poly самолётами (текст поста не копировали)"
 platform: discord

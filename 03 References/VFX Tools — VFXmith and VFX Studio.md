@@ -1,7 +1,7 @@
 ---
 type: reference
 tags: [reference, vfx, tools, plugin]
-status: inbox
+status: reference
 updated: 2026-11-21
 source: "https://frxctured.com/vfxmith/ · https://github.com/Frxctured/roblox-vfxmith · https://sytranom.github.io/vfx-studio-docs"
 platform: web
@@ -28,3 +28,11 @@ platform: web
 - ID из VFX Studio Claude видит только когда плагин их рисует (картинки карточек после загрузки, панель инфо после клика) или после Insert.
 - Массовый просмотр текстур дешевле делать листами: сетка ImageLabel по 60–100 id → один скриншот → описания (как уже сделан каталог [[roblox-vfx]] на 1 082 текстуры). Десятки тысяч — только по нужным ключевым словам.
 - Сравнение «наш эффект vs референс» кадр в кадр — добавить в [[Discord — Video Breakdown Pipeline (Daniel)|video-breakdown]] на ffmpeg (свой, без их кода).
+
+## Решение владельца (23.11): пользуемся
+- **VFXmith — только GitHub-репо** https://github.com/Frxctured/roblox-vfxmith (не сайт). Проверено 23.11 по `LICENSE` и `THIRD_PARTY.md`:
+  - код, скиллы, `kit/`, `library/` (карточки с параметрами эффектов), `catalog/` — **MIT**, можно в платной игре;
+  - «open-source pack» (скачивается отдельно, релизом) — чужие бесплатные эффекты, условия у каждого автора свои; 6 файлов с модулем VFX Forge (`EmitModule`) — лицензия VFX-DL: **в игре можно, в т.ч. платной**, нельзя в плагинах/инструментах;
+  - библиотеки внутри файлов пака (HD Admin, TopbarPlus и др.) — проверять их лицензии перед тем, как оставлять в игре;
+  - id текстур/мешей принадлежат тем, кто их залил: работают по ссылке, но могут пропасть — важное перезаливать в свою группу (владелец).
+- **VFX Studio** (плагин Sytranom, бесплатный, MIT) — можно пользоваться.
