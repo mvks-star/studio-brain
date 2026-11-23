@@ -21,6 +21,12 @@ updated: 2026-11-22
 ## Открытые задачи
 - 🔴 [[Catch the Artist — Feedback & Errors 2026-11]]: фидбек игроков и ошибки 22.11, всё надо решить (пустые рисунки, камера, выход до голосования и др.)
 
+## План (идеи на будущее, владелец 23.11)
+- **Серверы по языкам** — игроки жалуются на языковой барьер.
+- **Про-комнаты** — для опытных игроков.
+- **Серверы только с войс-чатом.**
+- Темы и цвета палитры — понемногу с каждым апдейтом.
+
 ### Аналитика
 - [files/analytics/2026-11-15/opencloud-daily.tsv](<Catch the Artist/files/analytics/2026-11-15/opencloud-daily.tsv>)
 - [files/analytics/2026-11-18/opencloud-daily.tsv](<Catch the Artist/files/analytics/2026-11-18/opencloud-daily.tsv>)
