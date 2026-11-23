@@ -15,7 +15,7 @@ updated: 2026-11-21
 - [x] Системы SKATER STUDIOS получены как .rbxm (плейс, папка `SKATER RBXM FILES`), разбор в ([[Discord — SKATER STUDIOS Systems & Rovfx]]).
 - [x] Rovfx — https://discord.com/invite/rovfx (Discord-сервер, референсы R6/VFX).
 - [x] Все 13 систем SKATER STUDIOS разобраны 21.11 ([[SKATER STUDIOS]]). Анимации — перезаливать только при реальном использовании; оружие и рукопашка остаются R6 (решение 22.11).
-- [ ] Ещё фото к посту enzo, если нужны ([[Discord — Low-poly Modeling Skill (enzo)]]).
+- [x] Ещё фото к посту enzo — уже присланы 22.11 (пиратский набор, кристаллы, лёд), лежат в заметке ([[Discord — Low-poly Modeling Skill (enzo)]]).
 
 ## Владелец решает
 - [x] 7 GitHub-репо разобраны 21.11, выбор в [[External Skills]]. Заметка перенесена в `05 Sources/External Skills`.
