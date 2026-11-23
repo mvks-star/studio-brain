@@ -6,7 +6,7 @@ updated: 2026-11-20
 ---
 # Reference Intake (как Claude принимает референсы)
 
-С 20.11 владелец присылает референсы (YouTube, TikTok, X, Discord, скрины, PDF). На них растёт vault и анализ. Связано: [[Inbox Ritual]], [[X Inbox (2026-11)]], [[YouTube Queue for NotebookLM]], [[Home]].
+С 20.11 владелец присылает референсы (YouTube, TikTok, X, Discord, скрины, PDF). На них растёт vault и анализ. Связано: [[Разбор сохранённого]], [[X Inbox (2026-11)]], [[YouTube Queue for NotebookLM]], [[Home]].
 
 ## Сразу при получении (в той же сессии)
 1. Файл (скрин, кадр, PDF, видео) → `00 Inbox/files/YYYY-MM-DD/`. Картинки из чата Claude сохраняет сам, иначе они теряются.
