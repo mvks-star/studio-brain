@@ -47,6 +47,13 @@ showing me the score each round.
 | Moving parts | trigger rotates back ~15° on fire; magazine drops along a 15° axis; wattle swings like a pendulum |
 Спека в markdown (с экрана): «Feather fan stock: exactly 13 primary feathers, each 4 stepped colour segments · Corn rails: 40 % of the gun (42 % to 82 %), 10–12 rows of square kernels · Cranberry mag: cylinder with 8 ribbed rings, angled ~15° rearward · Feather tips: #FFD54F, emissive · Trigger: rotates back ~15° on fire».
 
+## Правила владельца (23.11)
+- **Экономия генераций:** hero + turnaround **одной картинкой** + exploded. Каждый ракурс отдельной картинкой — только если модель сложная или сверка не сходится (старое правило «по одному виду» — запасной режим).
+- **Exploded diagram** — та же вещь, разобранная на части: из неё спека берёт список деталей и как они крепятся.
+- **Moving parts** — отдельные объекты с пивотом на оси, чтобы экспорт и анимация в Studio работали сразу.
+- **Рисовать, а не моделить мелочь:** у автора кукуруза — конус/цилиндр с нарисованными зёрнами вместо сотен кубиков; полигонов в разы меньше. Моделить только то, что меняет силуэт.
+- Записано в скилл: `blender-image-to-3d` (Hybrid mode) + `references/design-spec.md`.
+
 ## Выводы
 - Наш пайплайн уже меряет силуэт и детали; **не хватало списка чисел до сборки** — спека даёт агенту, с чем сверять каждую деталь (кол-во, %, hex).
 - Сделать: добавить шаг 2 в `blender-image-to-3d` (Hybrid mode) и в [[Low-poly Model Pipeline]] после первого удачного прогона.

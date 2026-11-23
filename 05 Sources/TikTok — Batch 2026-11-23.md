@@ -101,5 +101,18 @@ updated: 2026-11-23
 | 6 | Референсы tt03/04/05/09 — кадры в `03 References` | `03 References/` | 3 |
 | 7 | Расшифровать речь (Whisper) — tt05, tt06 и пропуски | этот файл | по решению владельца |
 
+## Решения владельца (23.11) → куда записано
+| # | Решение | Записано |
+|---|---|---|
+| tt02 | Оптимизация моделей (коллизии, тени, дальние объекты, склейка) → в Starter Kit. От владельца: самое полезное — выключать физику у объектов, до которых игрок не дотянется (за игровой зоной, декор) | `rstudio-skills/roblox-starter-kit/reference/performance.md` + раздел в его SKILL.md |
+| tt01 | Lag Hunt + защита от эксплоитов и оптимизация скриптов — нужно, но **экономно**: один дешёвый агент, не четыре | там же, «Agent budget» |
+| tt10/07 | Design Spec: hero → turnaround (одной картинкой ради экономии; по ракурсам отдельно только если сложно/не выходит) → exploded → спека → сборка. Moving parts учитывать для экспорта. Мелкие повторяющиеся детали **рисовать, а не моделить** (кукуруза = конус с нарисованными рядами) | `blender-image-to-3d` SKILL.md (Hybrid mode) + `references/design-spec.md`; [[Design Spec Method]] |
+| tt06 | Silhouette Method — уже делаем | [[Low-poly Model Pipeline]] |
+| tt09 | «TAP TO OPEN» — идеальная минималистичная подсказка (шрифт, цвет, размер, иконка); анимация открытия — на заметку | [[Tap To Open — Hatch Reveal]] |
+| tt08 | Animation Critic → новый скилл для анимаций R6/R15, **не тестили** | `rstudio-skills/roblox-animation/DRAFT.md` (черновик, не SKILL.md) |
+| tt05 | `ParticleEmitter2D` — поэкспериментировать | план п. 5 |
+| tt04 | Аура — очень понравились эффекты | [[Aura R6 — cordhub]] |
+| tt03 | Воксельные пропсы — референс второго стиля построек | `rstudio-skills/roblox-map-builder/reference/voxel-props.md` + кадры `voxel/` |
+
 ## Связано с
 [[Low-poly Model Pipeline]] · [[Design Spec Method]] · [[VFX Compare Loop]] · [[Team]] · [[Launch Checklist]] · [[Kit Libraries]] · [[Game Feel]]

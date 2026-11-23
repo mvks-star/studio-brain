@@ -128,3 +128,6 @@ updated: 2026-11-20
 ## Код кита
 - [[roblox-starter-kit — SKILL]] — инструкция
 - Модули: [[Code Index#roblox-starter-kit]]
+
+## Производительность (23.11)
+Оптимизация моделей, Lag Hunt (один дешёвый агент) и защита remotes → `rstudio-skills/roblox-starter-kit/reference/performance.md`. Источник: [[TikTok — Batch 2026-11-23]].
