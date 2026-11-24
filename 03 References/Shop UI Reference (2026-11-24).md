@@ -3,10 +3,10 @@ type: reference
 tags: [reference, ui, shop, hud, monetization]
 status: reference
 updated: 2026-11-24
-source: "Скриншоты от владельца 24.11 (игра со стендами, JoJo-тематика — название ❓)"
+source: "Скриншоты от владельца 24.11, игра **Bizarre Run** (JoJo-стиль: игра и GUI)"
 platform: other
 ---
-# Shop UI Reference (2026-11-24)
+# Shop UI Reference (2026-11-24) — Bizarre Run
 
 Прислано владельцем 24.11, разбор с его пояснениями. Правила перенесены в `rstudio-skills/roblox-ui-designer/reference/ux-patterns.md` (Shop / HUD). Связано: [[Monetization Tricks]], [[Starter Kit]], [[roblox-ui-designer]].
 Файлы: `03 References/files/ui/shop-ref-2026-11-24/`. Плюс GUI Catch the Artist целиком: `rstudio-skills/roblox-starter-kit/assets/CatchTheArtistFrames.rbxm` (там и спец-оффер `LimitedOfferFrame`).
