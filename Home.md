@@ -10,7 +10,7 @@ updated: 2026-11-20
 - ▶️ [[Reference Intake]] — владелец присылает референсы (YouTube, TikTok, X…), Claude сохраняет и разбирает
 - ⏭️ [[Next — Discord batch 2026-11-21]] — что обсудить: фото к посту Daniel (напомнить!), видео SKATER STUDIOS, 7 репо, новые скиллы video-breakdown и low-poly
 - [[Разбор сохранённого]] — разбор сохранённого по воскресеньям
-- [[Owner Report — AI Games on Roblox]] — дедлайн ≈26.11 (возвращение владельца)
+- [[Owner Report — AI Games on Roblox]] — дедлайн 28.11 (владелец возвращается в пятницу 27.11 вечером)
 - [[YouTube Queue for NotebookLM]] — видео на выжимку
 
 ## Разделы

@@ -24,7 +24,7 @@ updated: 2026-11-19
 - [x] Подготовить десктоп-агента и запустить его по [[Desktop Agent Kickoff]] (19.11, аудиты CTA и Cheese готовы)
 - [x] [[Starter Kit]] v0–v1 (20.11: собран и протестирован в Studio — settings, sfx, shine, tutorial, spin)
 - [ ] Тестовая мини-игра на ките за 2–3 дня ([[Game in 3 Days Pipeline]]) + ретро → правила в скиллы
-- [ ] Отчёт владельцу Catch the Artist — финал EN до 25.11 ([[Owner Report — AI Games on Roblox]])
+- [ ] Отчёт владельцу Catch the Artist — финал EN до 28.11 (владелец возвращается в пятницу 27.11 вечером) ([[Owner Report — AI Games on Roblox]])
 
 ### ✅ Чек-лист (Opus в первую очередь, Fable — план Б)
 - [ ] ⭐ **Агент генерации картинок (приоритет):** один агент, который параллельно:
