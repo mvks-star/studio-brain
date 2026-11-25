@@ -55,4 +55,6 @@ source: "Бесплатные системы SKATER STUDIOS (skaterstudios.com, 
 Все 9 установлены в плейс Untitled Game, код работает на R15 и R6 (проверено в Play). Правки и что осталось: [[SKATER — Changes]]. Ждёт: перезалив анимаций владельцем + недостающие R15/R6-анимации.
 
 ## План R15/R6
+▶️ **26.11: чиним все 9 систем на R6 + анимации владельца + R15-варианты** — задачи в [[SKATER — Changes]]. IK-заглушку отменили.
+
 ✅ **25.11: общий модуль `Rig` сделан** (`ReplicatedStorage.Rig`, R15 в приоритете, R6 запасной, поддерживает новые суставы Roblox `AnimationConstraint`). На него переведены Run, Wall Run, Swimming, Flight, Flashlight; Hoverboard работает. Mining, Wall Climb, Fishing ждут вставки в плейс. Подробно: [[SKATER — Changes]].
