@@ -11,6 +11,19 @@ source: "Наши правки систем SKATER STUDIOS в плейсе Untit
 
 Хаб: [[SKATER STUDIOS]]. Заголовки и водяные знаки автора не тронуты. Правки минимальные. Их можно повторить на свежей копии системы по этому списку.
 
+## 25.11 — переустановка + общий модуль `Rig` (R15 в приоритете, R6 запасной)
+Плейс 21.11 не сохранялся → системы пропали. 25.11 владелец вставил `.rbxm` заново; установлено **6 из 9**: Run, Wall Run, Swimming, Flight, Flashlight, Hoverboard. **Mining, Wall Climb, Fishing не вставлены** — ждут владельца. Плейс сохранён (Team Create, версия 235).
+- **`ReplicatedStorage.Rig`** — наш модуль (код без водяных знаков, он наш): `Rig.Kind(char)` → "R15"/"R6"; `Rig.Find(char, имя)` / `Rig.Wait(char, имя)` — принимает любое имя R6 или R15 («Right Arm», «RightHand», «Torso») и отдаёт нужную часть на текущем риге; `Rig.Motor(char, "RootJoint"|"Neck"|"Waist"|"RightShoulder"|"LeftShoulder"|"RightHip"|"LeftHip")`; `Rig.FindLimbs`. `warn` один раз, без поломки. Копии: `rstudio-skills/roblox-starter-kit/kit/ReplicatedStorage/Kit/Rig.luau` и `03 References/files/skater/modified/Rig.luau`.
+- **Новые суставы Roblox (Avatar Joint Upgrade).** В этом плейсе R15-персонажи собраны на `AnimationConstraint`, а не `Motor6D`; запись `C0` в них — ошибка. `Rig.Motor` для них отдаёт обёртку: `C0`/`C1` читаются и пишутся в `Attachment0`/`Attachment1` (тот же смысл). Системы, которые крутят `C0` (поза Run, рука фонарика), работают без переписывания. Источник: [Avatar Joint Upgrade — devforum](https://devforum.roblox.com/t/avatar-joint-upgrade-for-physically-simulated-character-movement-is-now-live/4298561), [AnimationConstraint — docs](https://create.roblox.com/docs/reference/engine/classes/AnimationConstraint.md).
+- Правки (заголовки и водяные знаки автора не тронуты):
+  - Run `RigObserver` → `Resolve`: части и суставы через `Rig.Wait` / `Rig.Motor` (убран выход «только R6»).
+  - Wall Run `Modules.Trails`, Swim `Client.SwimTrails`, Flight `Modules.Trails`: поиск конечности → `Rig.Find` (своих таблиц R6↔R15 больше нет, Flight оставил авторские алиасы как запасные).
+  - Flashlight `_Client`: `WaitForChild("__Index")` перед require (гонка), плечо → `Rig.Motor(Character, "RightShoulder")`; на R15 смещение = исходное `C0`, базовый поворот 0.
+  - Hoverboard: свой `PlayerModule` не ставим, GUI `ScreenGui` → `HoverboardGui`, клиент ждёт его через `WaitForChild`.
+  - Flight: папка `FX` → `Model` с `ModelStreamingMode = Persistent`. Иначе при включённом стриминге шаблоны эффектов (стоят на высоте ~1300) не доходят до клиента → бесконечное ожидание `FloatVFX`.
+- **Проверено Play 25.11** на R6 (аватар по умолчанию) и R15 (временный StarterCharacter на новых суставах): ошибок скриптов нет ни на сервере, ни на клиенте; все суставы и части находятся; трейлы строятся; фонарик экипируется; **ховерборд появляется по Q** на обоих ригах. Не проверено: геймплей с анимациями (id автора у нас не играют), вид позы бега/прицела глазами.
+- Файлы 21.11 в `modified/` (кроме Hoverboard Client) **устарели** — актуальные версии в плейсе; повторить правки можно по этому списку.
+
 ## Установка (плейс Untitled Game, 21.11)
 - Оригиналы: `ServerStorage._SKATER_ORIGINALS` (там скрипты не запускаются).
 - Копии разложены по сервисам. Папки `TagList` слиты; модели из Workspace лежат в `Workspace.SKATER.<система>`.
