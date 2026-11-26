@@ -21,10 +21,10 @@ updated: 2026-11-26
 | **vector-hats** — RhosGFX | 27 шапок: Baseball Cap, Beanie, Beret, Boater, Bobble, Bowler, Cavalier, Chef, Detective, Fez, Graduation, Hard Hat, Miner, Nurse, Party ×2, Propellor, Robin Hood, Santa, Sleeping Cap, Sombrero, Top Hat, Tricorn, Umbrella, Viking, Wizard (PNG + SVG) | на всякий случай: косметика, магазин шапок | CC0 (rhosgfx.com/license) |
 | **vector-keyboard-controls** — RhosGFX | клавиши клавиатуры (Black / White / Outline / No Outline, ~150 клавиш в каждом, PNG + SVG) + мышь (кнопки, колесо) | **подсказки управления**: показать, что нажать (особенно в сложных механиках, туториале, промптах) | CC0 |
 | **vector-ranks** — RhosGFX | v1: Diamond / Hexagon / Shield с обводкой и без; v2: ранги Bronze, Silver, Gold, Platinum, Amethyst, Onyx… (PNG, PNG_4x, SVG) | ранги, уровни, лиги, рейтинг | CC0 |
-| **Stud UI Kit V2 [Bespoke]** | готовые GUI-фреймы в стад-стиле: `Stud RBLX.rbxl`, `STUD UI KIT BY BESPOKE[LICENSED].rbxm`, `Design File.fig` | свои игры в стад-стиле (как основа фреймов) | куплен владельцем официально; свои и коммерческие проекты ✅, правка ✅; ❌ **заказы и клиентская работа** (значит, **не для Catch the Artist** — это игра другого владельца), ❌ перепродажа, распространение, reupload ассетов по отдельности |
+| **Stud UI Kit V2 [Bespoke]** | готовые GUI-фреймы в стад-стиле: `Stud RBLX.rbxl`, `STUD UI KIT BY BESPOKE[LICENSED].rbxm`, `Design File.fig` | свои игры в стад-стиле (как основа фреймов) | куплен владельцем официально; свои и коммерческие проекты ✅, правка ✅; ❌ заказы и клиентская работа — **кроме Catch the Artist**: владелец CTA договорён с Bespoke (Bespoke делает CTA кастомные фреймы), лицензия куплена — для CTA можно (решение владельца 26.11), ❌ перепродажа, распространение, reupload ассетов по отдельности |
 | GvessterFreePack | уже разобран | — | [[Icons Gallery (GvessterFreePack)]] |
 
 ## Выводы
 - Для подсказок «нажми E / ЛКМ» брать клавиши RhosGFX — у нас для этого раньше не было иконок.
 - Для сезонных ивентов (снег, Хэллоуин, Валентин) — Events Pack; сочетается с референсом X-19.
-- Bespoke-кит держим только для своих игр; в CTA и любых заказах — нет.
+- Bespoke-кит: свои игры и Catch the Artist — можно; другие заказы — нет.
