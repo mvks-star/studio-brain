@@ -123,3 +123,5 @@ Play-тесты после каждого шага; локальный серв�
 - Волна может пройти → выпуск к выходным, апдейт дня 8 уже спланирован.
 
 Связано: [[Game Ideas]], [[Starter Kit]], [[SKATER STUDIOS]] (не нужен для V1), [[Unwrap THE Present]] (тот же тип «огромная задача»), [[Eat THE Feast]] ❓ (идея в r-projects).
+
+**26.11 22:25 — санки, круг 2 (Codex, один прогон):** по силуэту сбоку прошли 0.90: Saucer .93, Tube .92, Wooden .91, Toboggan .91, Bobsled .90, Turbo .90; не прошли: Cardboard .885, Aurora .85, Rocket .84, Sleigh .81. Глазами (лист `codex_work\sleds_r2_sheet.png`): сбоку прошло ≠ похоже — сверху/3/4 у Saucer нет чаши, у Tube нет дырки и мусорные снежинки, Turbo угловатый, Aurora тёмная без свечения. Хорошо: Wooden, Sleigh, Toboggan, Cardboard. Уроки в скилл (ebe4bd5): порог во ВСЕХ видах, метка метода IoU, хранить лучшую версию.

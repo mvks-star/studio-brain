@@ -18,6 +18,9 @@ updated: 2026-11-26
 - Пропсы/здания v3 (Codex): `models_v3\*.fbx`, `props_buildings.blend`, `compare\`. Слабые: ёлки (столбик дисков), арка, мастерская, крыша домика.
 - Отчёты Codex: `codex_work\REPORT_*.md`. Листы сравнения: `codex_work\sleds_compare_sheet.png`, `props_compare_sheet.png`.
 
+## Сделано 26.11 вечером
+Круг 2 санок (Codex, `TASK_sleds_r2.md`): итоги в [[Ragdoll Sledding]], лист `codex_worksleds_r2_sheet.png`. Скрипт запуска починен (stdin). Владелец: запускать по ОДНОМУ Codex и только по его команде.
+
 ## Следующий шаг (ждёт «да» владельца)
 Второй круг Codex по `D:\Studio\Exports\RagdollSledding\FEEDBACK1.md` — запускать ТОЛЬКО так:
 `powershell -File C:\Users\maksg\Documents\rstudio-skills\claude-setup\codex\run-codex-blender.ps1 -WorkDir D:\Studio\Exports\RagdollSledding -TaskFile FEEDBACK1.md -Job round2` (в фоне). Скрипт сам подставляет `BLENDER_BASE.md` (скилл blender-image-to-3d, уроки, пайплайн мельницы, пороги IoU, bl_compare).
