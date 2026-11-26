@@ -1,9 +1,13 @@
 ---
 type: game
 tags: [game, test-game, ragdoll, christmas, incremental]
-status: plan
+status: in-progress
 updated: 2026-11-26
 ---
+> **Прогресс 26.11 (план утверждён владельцем; пассы — бесплатные заглушки, сок не важен; дни 1+2 делаем сегодня).**
+> Плейс «Ragdoll Sledding! ❄️» (placeId 71929033659605, universe 10779138639, группа HyperVisor 720565054), R15, API services вкл.
+> Сделано: серая карта (хаб 500 → склон 25° × 1000 → выкат → трамплин 30° → поле 7000 с полосами зон и отметками каждые 100), свет/атмосфера (утро, туман, bloom), 10 болванок санок в `ServerStorage.Sleds`, `ReplicatedStorage.Kit.Ragdoll` (новые суставы + Motor6D), `Game.SledConfig`, сервер `Game.SledService` (сиденье, Go/Launch/Landed, потолок дальности, монеты через Economy, покупка санок/статов, ребёрт, тест-пассы бесплатно), клиент `Game.SledController` (отсчёт, руль, вылет, рагдолл, управление в воздухе, остановка). ProfileStore вставлен из Creator Store (loleris). Replica скачана с GitHub (разрешение владельца).
+> Кит + Replica + UIKit + UIMotion собраны в `D:\Studio\Exports\RagdollSledding\KitInstall.rbxmx` — ждёт вставки владельцем (Insert from File; `LoadLocalAsset` Claude недоступен). Модели в Blender делает агент (Sonnet) → `D:\Studio\Exports\RagdollSledding\models\`.
 # Ragdoll Sledding! ❄️ — план тестовой игры (ждёт утверждения владельца)
 
 Тестовая игра на [[Starter Kit]] по полному воркфлоу vault: [[Game in 3 Days Pipeline]] → [[Prompting Claude for Games]] → [[V1 Build Order]] → [[First Minute Checklist]] → [[Launch Checklist]]. Цель — проверить, что vault + скиллы + кит реально дают игру за 2–3 дня, и сделать на этом отчёт владельцу CTA (дедлайн 28.11, [[Owner Report — AI Games on Roblox]]).
