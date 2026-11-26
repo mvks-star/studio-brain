@@ -1,11 +1,4 @@
----
-type: source
-tags: [snapshot, game-ideas]
-status: snapshot
-updated: 2026-11-20
-source: "r-projects/Ideas/README.md"
----
-> Снимок `r-projects/Ideas/README.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[Game Ideas]] · Репозиторий: [[r-projects]]
+> Снимок `r-projects/Ideas/README.md` (2026-11-26). Правки — в репозитории, сюда только переснимать. Карточка: [[Game Ideas]]
 
 # Game ideas (not built yet)
 
@@ -15,8 +8,10 @@ skill ([mvks-star/rstudio-skills](https://github.com/mvks-star/rstudio-skills/tr
 
 | Idea | Folder | One line | Score | Checked |
 |---|---|---|---|---|
-| Own a Word / Займи Слово | [[Game Ideas — Own-a-Word - README|`Own-a-Word/`]] | Every word exists once in the whole game: type it first and it's yours forever | ~17/21 | 2026-11-11 |
-| Word Siege | [[Game Ideas — Word-Siege - README|`Word-Siege/`]] | Two teams, voxel castles, every word you type becomes a weapon or a wall | ~14/21 | 2026-11-11 |
+| Own a Word / Займи Слово | [`Own-a-Word/`](Own-a-Word/README.md) | Every word exists once in the whole game: type it first and it's yours forever | ~17/21 | 2026-11-11 |
+| Word Siege | [`Word-Siege/`](Word-Siege/README.md) | Two teams, voxel castles, every word you type becomes a weapon or a wall | ~14/21 | 2026-11-11 |
+| Eat THE Feast! 🍗 (owner) | [`Eat-THE-Feast/`](Eat-THE-Feast/README.md) | Co-op: eat a giant table (family / Christmas / wedding tables = modes) | ~17/21 | 2026-11-26 |
+| 8 ideas (3 ragdoll + 5 other) | [`MARKET-2026-11-26.md`](MARKET-2026-11-26.md) | Draw Your Sled!, Raise a Reindeer, Ragdoll Sledding… | 11–16/21 | 2026-11-26 |
 
 ## Reference games (read 2026-11-11, ~19:40 UTC)
 
