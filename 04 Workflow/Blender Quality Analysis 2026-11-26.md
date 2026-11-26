@@ -46,3 +46,18 @@ updated: 2026-11-26
 
 Первый тест: Sleigh через route C, сравнить с текущей версией.
 Связано: [[Low-poly Model Pipeline]], [[blender-image-to-3d]], [[Ragdoll Sledding]]
+
+## Уточнения (26.11, ответы владельца)
+- Железо: ноут RTX 4050 Laptop (~6 ГБ), ПК GTX 1080 Ti (11 ГБ). Для Hunyuan3D-2mv первым пробовать **ПК 1080 Ti** (памяти хватает; архитектура старая → медленнее, возможно нужна совместимая сборка torch ❓ проверить тестом). Ноут — запасной, с `--octree 256 --chunks 8000`.
+- ozanzeng ≠ автор Hunyuan3D: его скилл *вызывает* модель Tencent (через fal.ai или локальные open weights) своими скриптами.
+
+## Что брать (предложение)
+- **Из ozanzeng (MIT, vendor после чтения кода):** `hy3d_local_mv.py`, `gen_to_lowpoly.py`, `project_views_bake.py`, `make_turnaround.py`, `compare_silhouette.py`, `lpm.py` (lathe/sweep/bend/taper — для route A+), правило развилки маршрутов A/B/C.
+- **Из ahujasid/blender-mcp:** поиск и импорт готовых моделей (Poly Pizza, Sketchfab, Poly Haven) — шаг 0 «найти готовое»; `generate_3d` (Hunyuan3D/Tripo по своему ключу) — как запасной путь, если локально не тянет; скриншот вьюпорта. Не ставить, пока не прочитан `addon.py`. Премиум-генераторы — платные.
+
+## Воркфлоу (цель)
+0. Готовое есть? (Poly Pizza / Sketchfab / Creator Store, лицензия) → взять.
+1. Референсы: Gemini — 4 согласованных орто-вида + hero.
+2. Простое → route A+ (рецепт lpm, кривые/bevel/screw) — Codex.
+3. Сложное → route C-local на 1080 Ti → decimate до бюджета → текстура проекцией → наш export_delivery для Roblox.
+4. Гейты: IoU + фирменные детали + Gemini по шейдед-рендеру.
