@@ -132,3 +132,6 @@ updated: 2026-11-20
 - [[roblox-vfx — reference - gotchas]]
 - [[roblox-vfx — reference - recipes]]
 - Код: 3 файлов → [[Code Index#roblox-vfx]]
+
+## roblox-animation
+Карточка: [[Animation Pipeline]] — анимации персонажей по референсам (R6IK, R15 MrXen0), методика анализа (ключевые позы, таблица позы, отладочная раскраска, 3 листа, замедление). Новый 27.11, первой анимации ещё нет.
