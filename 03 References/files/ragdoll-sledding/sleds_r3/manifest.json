@@ -1,0 +1,27 @@
+{
+  "asset": "Sled_Sleigh",
+  "source": "refs/02_sleds_6-10.png column 4",
+  "units": "Roblox studs",
+  "front": "-Y",
+  "origin": "bottom-centre",
+  "fbx": "models/Sled_Sleigh.fbx",
+  "blend": "models/sleds_r3.blend",
+  "tris": 1716,
+  "budget": 2000,
+  "seat_point": [0.0, 0.22, 1.74],
+  "materials": ["body_red", "seat_red", "seat_red_dark", "gold", "gold_dark"],
+  "iou": {
+    "side": 0.5169,
+    "top": 0.8426,
+    "method": "bl_compare fit_height"
+  },
+  "aspect_diff_max": 0.043,
+  "bl_qa": "PASS",
+  "signature_details": [
+    "S-shaped red body side outline",
+    "gold curled scroll trim",
+    "gold runners with rising front curls",
+    "small scroll loops between body and runners",
+    "red seat with bent back"
+  ]
+}

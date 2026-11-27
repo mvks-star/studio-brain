@@ -1,0 +1,138 @@
+{
+  "finish": {
+    "name": "Sled_Sleigh",
+    "tris": 1716,
+    "budget": 2000,
+    "within_budget": true,
+    "objects": {
+      "Sled_Sleigh_body_red": {
+        "tris": 220,
+        "materials": [
+          "body_red"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_seat_red": {
+        "tris": 52,
+        "materials": [
+          "seat_red"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_seat_red_dark": {
+        "tris": 192,
+        "materials": [
+          "seat_red_dark"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_gold": {
+        "tris": 1108,
+        "materials": [
+          "gold"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_gold_dark": {
+        "tris": 144,
+        "materials": [
+          "gold_dark"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "qa": {
+    "pass": true,
+    "tris": 1716,
+    "budget": 2000,
+    "hard_fail": [],
+    "warn": [],
+    "objects": [
+      {
+        "object": "Sled_Sleigh_body_red",
+        "tris": 220,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      },
+      {
+        "object": "Sled_Sleigh_seat_red",
+        "tris": 52,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      },
+      {
+        "object": "Sled_Sleigh_seat_red_dark",
+        "tris": 192,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      },
+      {
+        "object": "Sled_Sleigh_gold",
+        "tris": 1108,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      },
+      {
+        "object": "Sled_Sleigh_gold_dark",
+        "tris": 144,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      }
+    ]
+  },
+  "review": [
+    "C:\\Users\\MaxSp\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0438\\studio-brain\\03 References\\files\\ragdoll-sledding\\sleds_r3\\review\\sleigh_hero.png",
+    "C:\\Users\\MaxSp\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0438\\studio-brain\\03 References\\files\\ragdoll-sledding\\sleds_r3\\review\\sleigh_turntable.png"
+  ]
+}

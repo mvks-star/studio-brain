@@ -1,0 +1,11 @@
+# Skill upgrades — sleds r3 pilot
+
+- `lpm.sweep` one concave ribbon cap -> build curved trims as segment quads or a validated strip mesh -> Blender's ngon triangulation filled the inside of the gold trim, creating huge false panels in the hero. Add a helper to `lpm_kit.py` for a safe polyline ribbon.
+- `lpm.reset(wipe_scene=True)` after lights/world setup -> reset first, then create cameras/lights/world -> the first comparison renders were black because reset deleted the studio setup. Add a warning or a documented lifecycle assertion in `lpm.py`.
+- `lpm.export_roblox` iterates `bpy.context.view_layer.objects` after source removal -> iterate `list(bpy.context.scene.objects)` or purge stale view-layer slots -> Blender 5.3 returned a `None` slot and export crashed after a valid `finish_roblox` result. Harden `lpm.py`.
+- `BLENDER_EEVEE_NEXT` hard-coded -> select the available enum (`BLENDER_EEVEE` or `BLENDER_EEVEE_NEXT`) -> Blender 5.3 in this environment exposes `BLENDER_EEVEE`; the compatibility pattern belongs in `bl_qa.py` and examples.
+- `bl_compare` part colours assumed to equal rendered PNG RGB -> read/record the actual rendered swatches or use the palette cell metadata -> lighting and colour management made `parts_render` null even when geometry was visible. Add an optional material-ID/flat-mask mode to `bl_compare.py`.
+- `bl_compare` on a shaded opaque render -> offer a transparent silhouette render path with alpha mask while keeping a separate light-grey beauty render -> shadows and pale materials contaminate the silhouette mask. Document the two-render gate workflow in `lpm-rules.md`.
+- `bl_qa.review` only after geometry gate -> keep the held-out hero as a mandatory early check after each significant builder change -> the numeric top/side scores did not catch the false gold panels until the hero was inspected.
+- `lpm-rules.md` audit ratios from raw crop bbox -> explicitly remove adjacent-column fragments before measuring masks -> the side crop initially inherited a rocket nose and distorted its bbox/aspect target.
+- `BLENDER_BASE.md` says stop at the gate but does not specify a report shape for a failed pilot -> report best measured version, exact failing IoUs, QA status, and a restore path -> this keeps a pilot usable for method evaluation without falsely claiming acceptance.

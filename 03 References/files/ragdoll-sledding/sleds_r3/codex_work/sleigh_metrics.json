@@ -1,0 +1,121 @@
+{
+  "side": {
+    "iou": 0.5169,
+    "aspect_ref": 1.3594,
+    "aspect_render": 1.4023,
+    "aspect_diff": 0.043,
+    "band_width_diff": [
+      0.2891,
+      0.4062,
+      -0.1797,
+      -0.207,
+      0.1875,
+      0.1992,
+      0.1601,
+      0.1914,
+      0.1679,
+      0.9649
+    ],
+    "band_max_err": 0.9649,
+    "centroid_offset": {
+      "y": 0.0487,
+      "x": -0.0151
+    },
+    "mode": "fit_height",
+    "parts_ref": {
+      "body_red": {
+        "x0": 0.203,
+        "x1": 0.961,
+        "y0": 0.476,
+        "y1": 0.965,
+        "area": 0.1868
+      },
+      "gold": {
+        "x0": 0.0,
+        "x1": 1.0,
+        "y0": 0.0,
+        "y1": 1.0,
+        "area": 0.2025
+      }
+    },
+    "parts_render": {
+      "body_red": null,
+      "gold": null
+    },
+    "parts_delta": {
+      "body_red": {
+        "ref": true,
+        "render": false
+      },
+      "gold": {
+        "ref": true,
+        "render": false
+      }
+    }
+  },
+  "top": {
+    "iou": 0.8426,
+    "aspect_ref": 0.6953,
+    "aspect_render": 0.6875,
+    "aspect_diff": -0.0078,
+    "band_width_diff": [
+      0.1523,
+      0.1367,
+      0.0664,
+      0.0117,
+      -0.0039,
+      -0.0039,
+      0.0352,
+      0.0937,
+      0.1523,
+      0.1484
+    ],
+    "band_max_err": 0.1523,
+    "centroid_offset": {
+      "y": -0.0228,
+      "x": 0.0071
+    },
+    "mode": "fit_height",
+    "parts_ref": {
+      "body_red": {
+        "x0": 0.118,
+        "x1": 0.855,
+        "y0": 0.149,
+        "y1": 0.884,
+        "area": 0.5238
+      },
+      "gold": {
+        "x0": 0.0,
+        "x1": 1.0,
+        "y0": 0.0,
+        "y1": 1.0,
+        "area": 0.1539
+      }
+    },
+    "parts_render": {
+      "body_red": null,
+      "gold": {
+        "x0": 0.044,
+        "x1": 0.993,
+        "y0": 0.033,
+        "y1": 0.919,
+        "area": 0.4421
+      }
+    },
+    "parts_delta": {
+      "body_red": {
+        "ref": true,
+        "render": false
+      },
+      "gold": {
+        "x0": 0.044,
+        "x1": -0.007,
+        "y0": 0.033,
+        "y1": -0.081,
+        "area": 0.288
+      }
+    }
+  },
+  "aspect_max": 0.043,
+  "round": 1
+}
