@@ -39,5 +39,9 @@ source: "Владелец 27.11: 8 видео-референсов анимац�
   - Скрипт прочитан, безопасный.
 - Подробности по костям — `roblox-animation/references/rigs.md`.
 
+## Источники ригов (DevForum)
+- R15 MrXen0: https://devforum.roblox.com/t/r15-rig-for-blender-40-fkik-switching/3606878
+- R6IK: https://devforum.roblox.com/t/the-best-roblox-rig-r6-ik-blender-and-onion-skin-to-references/4410810 (в названии есть onion skin под референсы ❓ не читали)
+
 ## Связано
 [[Team]] · [[roblox-cutscenes]] · [[SKATER STUDIOS]] (системам нужны свои анимации)
