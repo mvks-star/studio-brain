@@ -6,6 +6,15 @@ updated: 2026-11-26
 ---
 # RESUME — читать первым после компакта / в новой сессии
 
+## ⚡ 27.11 (ПК MaxSp) — актуально, читать первым
+- Файлы `D:\Studio\Exports\RagdollSledding` есть **только на ПК maksg**. Правило теперь: всё рабочее — в vault (`CLAUDE.md`).
+- Новый метод моделей — **route A+ (LPM от ozanzeng)**: [[ozanzeng blender-LPM-skill]], `blender-image-to-3d/references/lpm-rules.md`.
+- **Санки, круг 3: все 10 заново** по route A+. Папка в vault: `03 References/files/ragdoll-sledding/sleds_r3/` (`TASK_sleds_r3.md`, `refs/`). Старые FBX v2 не нужны.
+- Запуск Codex (только по команде владельца, по одному):
+  `powershell -File C:\Users\MaxSp\rstudio-skills-main\claude-setup\codex\run-codex-blender.ps1 -WorkDir "<vault>\03 References\files\ragdoll-sledding\sleds_r3" -TaskFile TASK_sleds_r3.md -Job sleds_r3`
+  (`rstudio-skills-main` — worktree ветки main; на ПК maksg — свой путь к rstudio-skills).
+- Потом тем же методом: пропсы и здания (03–04), карта мешами (05–08).
+
 Игра: [[Ragdoll Sledding]] (план + прогресс), промпты референсов: [[Ragdoll Sledding — Reference Prompts]].
 Владелец: русскоязычный, отвечать по-русски, просто. Отчёт владельцу CTA (британец) — EN, дедлайн 28.11 (владелец CTA вернётся в пт 27.11 вечером); отчёт строим по этой тестовой игре.
 
