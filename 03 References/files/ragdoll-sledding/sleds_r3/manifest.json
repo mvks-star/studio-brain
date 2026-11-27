@@ -1,29 +1,30 @@
 {
-  "asset": "Sled_Sleigh",
-  "source": "refs/02_sleds_6-10.png column 4",
+  "asset": "Sled_Toboggan",
+  "source": "refs/crops/toboggan_side.png + toboggan_top.png; held-out hero",
   "units": "Roblox studs",
   "front": "-Y",
   "origin": "bottom-centre",
-  "fbx": "models/Sled_Sleigh.fbx",
-  "blend": "models/sleds_r3.blend",
-  "tris": 2492,
-  "budget": 2000,
-  "seat_point": [0.0, 0.22, 1.74],
-  "materials": ["body_red", "seat_red", "seat_red_dark", "gold", "gold_dark"],
+  "fbx": "models/Sled_Toboggan.fbx",
+  "blend": "models/toboggan.blend",
+  "tris": 1088,
+  "budget": 1200,
+  "seat_point": [0.0, 0.93, 1.33],
+  "materials": ["wood", "wood_dark", "red", "rope"],
   "iou": {
-    "side": 0.5878,
-    "top": 0.8712,
-    "front": 0.6199,
-    "back": 0.7165,
-    "method": "bl_compare fit_height"
+    "side": 0.7473,
+    "top": 0.8955,
+    "method": "bl_compare fit_height; side uses alpha color matte generated from supplied crop to exclude neutral ground shadow"
   },
-  "aspect_diff_max": 0.0664,
-  "bl_qa": "FAIL: budget 2492 > 2000; 2 degenerate gold faces; 84 non-manifold gold edges",
+  "aspect_diff": {
+    "side": 0.043,
+    "top": 0.0195
+  },
+  "bl_qa": "PASS: 1088 tris; transforms/base/material slots/degenerates/loose verts clean; non-manifold warnings on merged wood shells",
   "signature_details": [
-    "S-shaped red body side outline",
-    "gold curled scroll trim",
-    "gold runners with rising front curls",
-    "small scroll loops between body and runners",
-    "red seat with bent back"
+    "full-width open front curl",
+    "raised deck on three leg pairs",
+    "four red cushion pads",
+    "gold rope in hanging loops on both sides",
+    "light/dark wood contrast"
   ]
 }

@@ -1,0 +1,3 @@
+import sys,os,bpy,numpy as np
+S=r"C:\Users\MaxSp\.claude\skills\blender-image-to-3d\scripts"; W=r"C:\Users\MaxSp\OneDrive\Документи\studio-brain\03 References\files\ragdoll-sledding\sleds_r3"; sys.path.insert(0,S); import lpm_trace as tr
+rgb,_=tr.load(os.path.join(W,'refs','crops','toboggan_side.png')); r,g,b=[rgb[...,i] for i in range(3)]; m=tr.mask(rgb); wood=(r>105)&(g>50)&(r>g*1.05)&(g>b*1.10); red=(r>110)&(r>g*1.55)&(r>b*1.35); gold=(r>120)&(g>75)&(b<135)&(r>g*.95); mm=m&(wood|red|gold); lab,sizes=tr._components(mm); k=max(sizes,key=sizes.get); big=lab==k; loops=tr.loops(big,step=2,min_hole=30); print('wood main',len(tr.simplify(loops[0],3.5)),[len(tr.simplify(x,3.5)) for x in loops[1:]])

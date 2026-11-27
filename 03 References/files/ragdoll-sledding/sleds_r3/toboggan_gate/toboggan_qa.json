@@ -1,0 +1,33 @@
+{
+  "side": {
+    "iou": 0.7473,
+    "aspect_ref": 3.3867,
+    "aspect_render": 3.4297,
+    "aspect_diff": 0.043,
+    "band_max_err": 0.4219,
+    "centroid_offset": {
+      "y": -0.0036,
+      "x": 0.0024
+    }
+  },
+  "top": {
+    "iou": 0.8955,
+    "aspect_ref": 0.3594,
+    "aspect_render": 0.3789,
+    "aspect_diff": 0.0195,
+    "band_max_err": 0.1211,
+    "centroid_offset": {
+      "y": 0.0196,
+      "x": -0.0012
+    }
+  },
+  "gates": {
+    "pass": true,
+    "tris": 1088,
+    "hard_fail": [],
+    "warn": [
+      "Sled_Toboggan_wood: 106 non-manifold edges",
+      "Sled_Toboggan_wood_dark: 78 non-manifold edges"
+    ]
+  }
+}
