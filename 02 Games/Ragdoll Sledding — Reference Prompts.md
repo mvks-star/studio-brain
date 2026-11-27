@@ -46,3 +46,21 @@ Roblox game hub lobby concept, cartoony low-poly Roblox simulator style, bright 
 ## Что потом делаю с картинками
 1. Модели: на каждую группу — спека по Design Spec Method (Gemini/ vision), Blender по спеке, сверка силуэтов с референсом (IoU) до остановки роста, превью рядом с референсом тебе.
 2. Карта: `roblox-map-builder` workflow — план (06) → блокаут → оформление по 05/07/08 → проверка скринами с тех же ракурсов.
+
+## 27.11 — санки по одному виду на картинку (для сложных санок, route A+)
+Зачем: на общем листе на одни санки ~250 px, мало для резных деталей. Вход для Gemini — карточка санок из `03 References/files/ragdoll-sledding/sleds_r3/refs/for_gemini/<NN>_<Name>.png` (hero, сбоку и сверху того же объекта).
+Сохранять: `sleds_r3/refs/views/<Name>_<view>.png` (view = side, top, front, back).
+
+Базовый текст (вставить вместе с картинкой-карточкой):
+```
+This image shows ONE sled from three angles (3/4 view on top, side view in the middle, top view at the bottom).
+Create an orthographic <VIEW> view of exactly this same sled, no perspective. Keep the identical design, proportions,
+shapes, ornaments, materials and colors — do not add, remove or redesign anything. Cartoony low-poly Roblox game asset
+style, flat shading with soft gradients, as in the input. Centered, the whole sled visible and filling about 80% of the
+image width, plain flat light grey background (#E8E8E8), no ground, no shadow, no text, no labels. Square image, 2048 x 2048.
+```
+`<VIEW>`, по очереди:
+1. `SIDE view, the front of the sled pointing to the RIGHT of the image`
+2. `TOP view, looking straight down, the front of the sled pointing to the TOP of the image`
+3. `FRONT view, the front of the sled facing the camera`
+4. `BACK view, the back of the sled facing the camera`
