@@ -1,12 +1,12 @@
 {
   "finish": {
     "name": "Sled_Sleigh",
-    "tris": 1716,
+    "tris": 2492,
     "budget": 2000,
-    "within_budget": true,
+    "within_budget": false,
     "objects": {
       "Sled_Sleigh_body_red": {
-        "tris": 220,
+        "tris": 216,
         "materials": [
           "body_red"
         ],
@@ -16,8 +16,19 @@
           0.0
         ]
       },
+      "Sled_Sleigh_body_red_dark": {
+        "tris": 316,
+        "materials": [
+          "body_red_dark"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
       "Sled_Sleigh_seat_red": {
-        "tris": 52,
+        "tris": 104,
         "materials": [
           "seat_red"
         ],
@@ -28,7 +39,7 @@
         ]
       },
       "Sled_Sleigh_seat_red_dark": {
-        "tris": 192,
+        "tris": 248,
         "materials": [
           "seat_red_dark"
         ],
@@ -39,7 +50,7 @@
         ]
       },
       "Sled_Sleigh_gold": {
-        "tris": 1108,
+        "tris": 1320,
         "materials": [
           "gold"
         ],
@@ -50,7 +61,7 @@
         ]
       },
       "Sled_Sleigh_gold_dark": {
-        "tris": 144,
+        "tris": 288,
         "materials": [
           "gold_dark"
         ],
@@ -63,15 +74,32 @@
     }
   },
   "qa": {
-    "pass": true,
-    "tris": 1716,
+    "pass": false,
+    "tris": 2492,
     "budget": 2000,
-    "hard_fail": [],
-    "warn": [],
+    "hard_fail": [
+      "budget 2492 > 2000",
+      "Sled_Sleigh_gold: degenerate 2"
+    ],
+    "warn": [
+      "Sled_Sleigh_gold: 84 non-manifold edges"
+    ],
     "objects": [
       {
         "object": "Sled_Sleigh_body_red",
-        "tris": 220,
+        "tris": 216,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      },
+      {
+        "object": "Sled_Sleigh_body_red_dark",
+        "tris": 316,
         "moving": false,
         "rotation_applied": true,
         "scale_applied": true,
@@ -83,7 +111,7 @@
       },
       {
         "object": "Sled_Sleigh_seat_red",
-        "tris": 52,
+        "tris": 104,
         "moving": false,
         "rotation_applied": true,
         "scale_applied": true,
@@ -95,7 +123,7 @@
       },
       {
         "object": "Sled_Sleigh_seat_red_dark",
-        "tris": 192,
+        "tris": 248,
         "moving": false,
         "rotation_applied": true,
         "scale_applied": true,
@@ -107,19 +135,19 @@
       },
       {
         "object": "Sled_Sleigh_gold",
-        "tris": 1108,
+        "tris": 1320,
         "moving": false,
         "rotation_applied": true,
         "scale_applied": true,
         "empty_slots": 0,
-        "degenerate": 0,
+        "degenerate": 2,
         "loose_verts": 0,
-        "nonmanifold_edges": 0,
+        "nonmanifold_edges": 84,
         "materials": 1
       },
       {
         "object": "Sled_Sleigh_gold_dark",
-        "tris": 144,
+        "tris": 288,
         "moving": false,
         "rotation_applied": true,
         "scale_applied": true,

@@ -25,6 +25,9 @@
 12. Save the limit: no re-reading the same files, no renders you do not compare, stop a model once it passes the gate.
 13. One model at a time: build -> bl_compare -> fix -> repeat until the gate, then the next model. Never build all
     models in one procedural script and only look at the end. A report line without an IoU number = model NOT done.
+16. **Reference crops:** use the crops the task provides. If you must crop: ffmpeg only (never bpy pixel loops — Blender
+   rows are bottom-up, the r3 pilot built a whole sleigh against upside-down crops), then save a contact sheet
+   `codex_work/crops_check.png` (sheet cell | your crop) and look at it before measuring.
 15. **Route A+ is the default (owner 27.11):** read `blender-image-to-3d/references/lpm-rules.md`. Write the audit table
    (parts -> builder, ratios, 3-6 signature details, glow parts) BEFORE code; build with `scripts/lpm.py` + `lpm_kit.py`
    (lathe, sweep, grid_box+bend, handle_arc, flame) — not boxes; one cause per round; deliver with

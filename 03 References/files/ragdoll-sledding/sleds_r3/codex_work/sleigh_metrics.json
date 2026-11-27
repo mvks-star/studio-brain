@@ -1,121 +1,458 @@
 {
-  "side": {
-    "iou": 0.5169,
-    "aspect_ref": 1.3594,
-    "aspect_render": 1.4023,
-    "aspect_diff": 0.043,
-    "band_width_diff": [
-      0.2891,
-      0.4062,
-      -0.1797,
-      -0.207,
-      0.1875,
-      0.1992,
-      0.1601,
-      0.1914,
-      0.1679,
-      0.9649
-    ],
-    "band_max_err": 0.9649,
-    "centroid_offset": {
-      "y": 0.0487,
-      "x": -0.0151
-    },
-    "mode": "fit_height",
-    "parts_ref": {
-      "body_red": {
-        "x0": 0.203,
-        "x1": 0.961,
-        "y0": 0.476,
-        "y1": 0.965,
-        "area": 0.1868
+  "round": 3,
+  "comparisons": {
+    "side": {
+      "iou": 0.5878,
+      "aspect_ref": 1.7812,
+      "aspect_render": 1.75,
+      "aspect_diff": -0.0312,
+      "band_width_diff": [
+        -0.1132,
+        1.0273,
+        0.1211,
+        0.3398,
+        0.2539,
+        0.2109,
+        0.0273,
+        0.0977,
+        -0.1368,
+        0.1953
+      ],
+      "band_max_err": 1.0273,
+      "centroid_offset": {
+        "y": 0.0402,
+        "x": -0.0169
       },
-      "gold": {
-        "x0": 0.0,
-        "x1": 1.0,
-        "y0": 0.0,
-        "y1": 1.0,
-        "area": 0.2025
+      "mode": "fit_height",
+      "parts_ref": {
+        "red": {
+          "x0": 0.035,
+          "x1": 0.81,
+          "y0": 0.056,
+          "y1": 0.936,
+          "area": 0.4249
+        },
+        "gold": {
+          "x0": 0.0,
+          "x1": 1.0,
+          "y0": 0.0,
+          "y1": 1.0,
+          "area": 0.2575
+        }
+      },
+      "parts_render": {
+        "red": {
+          "x0": 0.003,
+          "x1": 0.935,
+          "y0": 0.108,
+          "y1": 0.849,
+          "area": 0.6192
+        },
+        "gold": {
+          "x0": 0.0,
+          "x1": 1.0,
+          "y0": 0.0,
+          "y1": 0.994,
+          "area": 0.3119
+        }
+      },
+      "parts_delta": {
+        "red": {
+          "x0": -0.032,
+          "x1": 0.125,
+          "y0": 0.052,
+          "y1": -0.087,
+          "area": 0.194
+        },
+        "gold": {
+          "x0": 0.0,
+          "x1": 0.0,
+          "y0": 0.0,
+          "y1": -0.006,
+          "area": 0.054
+        }
       }
     },
-    "parts_render": {
-      "body_red": null,
-      "gold": null
-    },
-    "parts_delta": {
-      "body_red": {
-        "ref": true,
-        "render": false
+    "top": {
+      "iou": 0.8712,
+      "aspect_ref": 0.5273,
+      "aspect_render": 0.5234,
+      "aspect_diff": -0.0039,
+      "band_width_diff": [
+        0.0117,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0039,
+        -0.0039
+      ],
+      "band_max_err": 0.0117,
+      "centroid_offset": {
+        "y": -0.0495,
+        "x": -0.0041
       },
-      "gold": {
-        "ref": true,
-        "render": false
+      "mode": "fit_height",
+      "parts_ref": {
+        "red": {
+          "x0": 0.029,
+          "x1": 0.971,
+          "y0": 0.033,
+          "y1": 0.994,
+          "area": 0.2637
+        },
+        "gold": {
+          "x0": 0.0,
+          "x1": 1.0,
+          "y0": 0.0,
+          "y1": 1.0,
+          "area": 0.1401
+        }
+      },
+      "parts_render": {
+        "red": {
+          "x0": 0.036,
+          "x1": 0.962,
+          "y0": 0.003,
+          "y1": 0.884,
+          "area": 0.7406
+        },
+        "gold": {
+          "x0": 0.002,
+          "x1": 0.998,
+          "y0": 0.0,
+          "y1": 1.0,
+          "area": 0.1665
+        }
+      },
+      "parts_delta": {
+        "red": {
+          "x0": 0.007,
+          "x1": -0.009,
+          "y0": -0.03,
+          "y1": -0.11,
+          "area": 0.477
+        },
+        "gold": {
+          "x0": 0.002,
+          "x1": -0.002,
+          "y0": 0.0,
+          "y1": 0.0,
+          "area": 0.026
+        }
+      }
+    },
+    "front": {
+      "iou": 0.6199,
+      "aspect_ref": 0.875,
+      "aspect_render": 0.9414,
+      "aspect_diff": 0.0664,
+      "band_width_diff": [
+        0.0586,
+        0.0508,
+        0.1211,
+        0.0821,
+        0.1446,
+        0.1289,
+        0.1992,
+        0.1055,
+        0.0664,
+        0.1094
+      ],
+      "band_max_err": 0.1992,
+      "centroid_offset": {
+        "y": 0.0673,
+        "x": -0.0013
+      },
+      "mode": "fit_height",
+      "parts_ref": {
+        "red": {
+          "x0": 0.01,
+          "x1": 0.979,
+          "y0": 0.015,
+          "y1": 0.994,
+          "area": 0.4619
+        },
+        "gold": {
+          "x0": 0.0,
+          "x1": 1.0,
+          "y0": 0.0,
+          "y1": 1.0,
+          "area": 0.1666
+        }
+      },
+      "parts_render": {
+        "red": {
+          "x0": 0.036,
+          "x1": 0.964,
+          "y0": 0.101,
+          "y1": 0.862,
+          "area": 0.4368
+        },
+        "gold": {
+          "x0": 0.002,
+          "x1": 0.998,
+          "y0": 0.0,
+          "y1": 0.976,
+          "area": 0.2761
+        }
+      },
+      "parts_delta": {
+        "red": {
+          "x0": 0.026,
+          "x1": -0.015,
+          "y0": 0.086,
+          "y1": -0.132,
+          "area": -0.025
+        },
+        "gold": {
+          "x0": 0.002,
+          "x1": -0.002,
+          "y0": 0.0,
+          "y1": -0.024,
+          "area": 0.11
+        }
+      }
+    },
+    "back": {
+      "iou": 0.7165,
+      "aspect_ref": 0.8906,
+      "aspect_render": 0.9414,
+      "aspect_diff": 0.0508,
+      "band_width_diff": [
+        0.0821,
+        0.0821,
+        0.0352,
+        0.0235,
+        0.043,
+        0.043,
+        0.0664,
+        0.0508,
+        0.0508,
+        0.0625
+      ],
+      "band_max_err": 0.0821,
+      "centroid_offset": {
+        "y": 0.0491,
+        "x": -0.0002
+      },
+      "mode": "fit_height",
+      "parts_ref": {
+        "red": {
+          "x0": 0.026,
+          "x1": 0.975,
+          "y0": 0.072,
+          "y1": 0.873,
+          "area": 0.3191
+        },
+        "gold": {
+          "x0": 0.0,
+          "x1": 1.0,
+          "y0": 0.0,
+          "y1": 1.0,
+          "area": 0.1162
+        }
+      },
+      "parts_render": {
+        "red": {
+          "x0": 0.035,
+          "x1": 0.965,
+          "y0": 0.101,
+          "y1": 0.862,
+          "area": 0.8439
+        },
+        "gold": {
+          "x0": 0.002,
+          "x1": 0.998,
+          "y0": 0.0,
+          "y1": 0.994,
+          "area": 0.0815
+        }
+      },
+      "parts_delta": {
+        "red": {
+          "x0": 0.009,
+          "x1": -0.01,
+          "y0": 0.029,
+          "y1": -0.011,
+          "area": 0.525
+        },
+        "gold": {
+          "x0": 0.002,
+          "x1": -0.002,
+          "y0": 0.0,
+          "y1": -0.006,
+          "area": -0.035
+        }
       }
     }
   },
-  "top": {
-    "iou": 0.8426,
-    "aspect_ref": 0.6953,
-    "aspect_render": 0.6875,
-    "aspect_diff": -0.0078,
-    "band_width_diff": [
-      0.1523,
-      0.1367,
-      0.0664,
-      0.0117,
-      -0.0039,
-      -0.0039,
-      0.0352,
-      0.0937,
-      0.1523,
-      0.1484
+  "qa": {
+    "pass": false,
+    "tris": 2492,
+    "budget": 2000,
+    "hard_fail": [
+      "budget 2492 > 2000",
+      "Sled_Sleigh_gold: degenerate 2"
     ],
-    "band_max_err": 0.1523,
-    "centroid_offset": {
-      "y": -0.0228,
-      "x": 0.0071
-    },
-    "mode": "fit_height",
-    "parts_ref": {
-      "body_red": {
-        "x0": 0.118,
-        "x1": 0.855,
-        "y0": 0.149,
-        "y1": 0.884,
-        "area": 0.5238
+    "warn": [
+      "Sled_Sleigh_gold: 84 non-manifold edges"
+    ],
+    "objects": [
+      {
+        "object": "Sled_Sleigh_body_red",
+        "tris": 216,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
       },
-      "gold": {
-        "x0": 0.0,
-        "x1": 1.0,
-        "y0": 0.0,
-        "y1": 1.0,
-        "area": 0.1539
-      }
-    },
-    "parts_render": {
-      "body_red": null,
-      "gold": {
-        "x0": 0.044,
-        "x1": 0.993,
-        "y0": 0.033,
-        "y1": 0.919,
-        "area": 0.4421
-      }
-    },
-    "parts_delta": {
-      "body_red": {
-        "ref": true,
-        "render": false
+      {
+        "object": "Sled_Sleigh_body_red_dark",
+        "tris": 316,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
       },
-      "gold": {
-        "x0": 0.044,
-        "x1": -0.007,
-        "y0": 0.033,
-        "y1": -0.081,
-        "area": 0.288
+      {
+        "object": "Sled_Sleigh_seat_red",
+        "tris": 104,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      },
+      {
+        "object": "Sled_Sleigh_seat_red_dark",
+        "tris": 248,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      },
+      {
+        "object": "Sled_Sleigh_gold",
+        "tris": 1320,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 2,
+        "loose_verts": 0,
+        "nonmanifold_edges": 84,
+        "materials": 1
+      },
+      {
+        "object": "Sled_Sleigh_gold_dark",
+        "tris": 288,
+        "moving": false,
+        "rotation_applied": true,
+        "scale_applied": true,
+        "empty_slots": 0,
+        "degenerate": 0,
+        "loose_verts": 0,
+        "nonmanifold_edges": 0,
+        "materials": 1
+      }
+    ]
+  },
+  "finish": {
+    "name": "Sled_Sleigh",
+    "tris": 2492,
+    "budget": 2000,
+    "within_budget": false,
+    "objects": {
+      "Sled_Sleigh_body_red": {
+        "tris": 216,
+        "materials": [
+          "body_red"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_body_red_dark": {
+        "tris": 316,
+        "materials": [
+          "body_red_dark"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_seat_red": {
+        "tris": 104,
+        "materials": [
+          "seat_red"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_seat_red_dark": {
+        "tris": 248,
+        "materials": [
+          "seat_red_dark"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_gold": {
+        "tris": 1320,
+        "materials": [
+          "gold"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Sled_Sleigh_gold_dark": {
+        "tris": 288,
+        "materials": [
+          "gold_dark"
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ]
       }
     }
   },
-  "aspect_max": 0.043,
-  "round": 1
+  "review": [
+    "C:\\Users\\MaxSp\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0438\\studio-brain\\03 References\\files\\ragdoll-sledding\\sleds_r3\\review\\sleigh_hero.png",
+    "C:\\Users\\MaxSp\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0438\\studio-brain\\03 References\\files\\ragdoll-sledding\\sleds_r3\\review\\sleigh_turntable.png"
+  ],
+  "aspect_diff_max": 0.0664
 }

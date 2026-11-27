@@ -1,24 +1,26 @@
-# Audit — Sled 9: Santa's Sleigh (Route A+)
+# Audit — Sled 9: Santa's Sleigh (Pilot 2, Route A+)
 
-Source sheet: `refs/02_sleds_6-10.png`, fourth column. Crops are in `refs/crops/`.
-Build views are the side and top crops; the 3/4 hero is held out for the final check.
-Front is the curled end at screen-right in the side crop; in world space that is -Y.
-Canonical Roblox scale is 1 unit = 1 stud, origin at bottom-centre, Z up.
+Source: the supplied 1024 px orthographic views in `refs/views/`.
+Build views are side, top, front and back; the 3/4 hero in `refs/crops/sleigh_hero.png` is held out.
+The side view has the front curl on screen-right; the top view has the front at screen-top.
+Canonical Roblox scale is 1 unit = 1 stud, front = -Y, origin at bottom-centre, Z up.
 
 ## Measured anchors and ratios
 
 | Measurement | Reference pixels | Build value |
 |---|---:|---:|
-| Overall length, side gold bbox | 251 px | 7.50 studs |
-| Overall width, top gold bbox | 146 px | 4.36 studs (0.58 L) |
-| Overall height, side gold bbox | 125 px | 3.73 studs (0.50 L) |
-| Red body length / total length (side) | 214 / 251 = 0.85 | 6.38 studs |
-| Red body height / total height (side) | 84 / 125 = 0.67 | 2.50 studs |
-| Body/deck width / total width (top) | 121 / 146 = 0.83 | 3.62 studs |
-| Runner rail centre height / total height | approx. 13 / 125 | 0.39 studs |
-| Seat clear width / total width (hero/top) | approx. 0.63 | 2.75 studs |
-| Seat length / total length (top) | approx. 0.42 | 3.15 studs |
-| Scroll-trim band / total height | approx. 0.09 | 0.34 studs |
+| Overall length, side gold bbox | 860 px; L/H = 1.784 | 7.50 studs |
+| Overall height, side gold bbox | 482 px | 4.20 studs (side anchor) |
+| Overall width, top gold bbox | 445 px; W/L = 0.525 | 3.94 studs (top anchor) |
+| Front-view bbox ratio | 576/656 = 0.878 | predicts 3.69/4.20; ref is 7% narrower |
+| Back-view bbox ratio | 570/640 = 0.891 | predicts 3.74/4.20; ref is 6% narrower |
+| Red body / gold bbox, side | 665/860 = 0.773 | 5.80 studs |
+| Red body / gold bbox, side height | 323/482 = 0.670 | 2.81 studs |
+| Body/deck width / gold width, top | 440/445 = 0.989 | 3.90 studs |
+| Runner rail and curl band | lower 20% of side height; curl reaches 42% | rail z≈0.20, front curl z≈1.75 |
+| Seat clear width / total width, top | approx. 0.61 | 2.40 studs |
+| Seat depth / total length, top | approx. 0.36 | 2.70 studs |
+| Gold trim band / total height | approx. 0.07 | 0.29 studs |
 
 Colours are measured from the crop after sRGB conversion and quantized to the nearest stable pixels:
 body red `#c82020`, recessed red `#980008`, seat dark red `#700008`, trim gold `#e8d090`,
@@ -28,17 +30,18 @@ trim shadow `#9a6418`, background `#e8e8e8`.
 
 | Part | Builder | Cell | Notes |
 |---|---|---|---|
-| S-shaped side body | `sweep(outline, depth, axis='y')`, rotated into Y/Z | body_red | Classic S side outline; mirrored across X |
-| Curved red deck | `sweep(footprint, depth, axis='z')` | body_red | Rounded/tapered footprint |
-| Red seat cushion | `grid_box` | seat_red | Separate volume, proud of deck |
-| Bent seat back | `grid_box` + `bend(axis='x')` | seat_red_dark | Back curves away from seat |
-| Gold body-edge trim | `sweep` side strip | gold | Follows outer S contour |
-| Gold trim loops | `kit.handle_arc` chains in Y/Z | gold | Three visible scroll loops per side |
-| Gold runners | `sweep` Y/Z outline | gold | Long rails, front curls rise up and back |
-| Runner shadow strips | `sweep` | gold_dark | Narrow underside contrast |
-| Scroll loops between body/runners | `kit.handle_arc` | gold | Two per side, geometry not paint |
-| Runner struts | `prism` | gold_dark | Four short supports |
-| Rear/seat finial | `kit.handle_arc` | gold | Small curl at rear edge |
+| S-shaped red side body | `sweep(outline, depth, axis='y')`, rotated into Y/Z | body_red | one traced concave panel per side |
+| Red floor/deck | `sweep(footprint, depth, axis='z')` | body_red_dark | rounded footprint, sunk under side panels |
+| Two red side panels | mirrored `sweep` | body_red | separate side thickness, no flat boxes |
+| Tall rear red panel | `grid_box` + `bend(axis='x')` | body_red_dark | back view reads as one broad panel |
+| Gold body-edge trim | short `sweep` ribbons | gold | follows top S and lower body edge |
+| Gold scroll trim | `kit.handle_arc` + side sweep ribbons | gold | back and front curls are geometry |
+| Two gold runners | `sweep` side outline | gold | long rail with large front curl |
+| Runner underside edge | `sweep` | gold_dark | readable contact shadow strip |
+| Three under-body scrolls per side | `kit.handle_arc` chains | gold | visible in side and hero |
+| Cross bars/struts | `prism` + `grid_box` | gold_dark | supports the runners and back |
+| Front gold roll | `prism` cylinder | gold | across front panel, curled ends |
+| Seat cushion + bent back cushion | `grid_box` + `bend` | seat_red / seat_red_dark | flat R15 seat area |
 
 ## Signature details (must be present)
 
@@ -51,5 +54,6 @@ trim shadow `#9a6418`, background `#e8e8e8`.
 Symmetry: mirror X for body, trim, seat, runners and struts. Scrolls are paired across X.
 Glow: none; all cells are opaque painted materials.
 
-Inference: rear curvature and the hidden underside are inferred symmetrically from the side/top
-views; the held-out hero controls the final visual check.
+Inference: the front/back width conflict is accepted from the task brief: build to side+top
+anchors and report the 6–7% front/back mismatch. Hidden underside and exact back curvature are
+inferred symmetrically; the held-out hero controls the final visual check.
