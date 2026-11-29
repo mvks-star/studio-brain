@@ -13,7 +13,7 @@ source: "Решения владельца 28.11 по списку недост�
 |---|---|---|
 | 1 | **Инвентарь** + окно по скиллу UI с референсами | ✅ 28.11: в ките (`Services/Inventory`, `Kit/InventoryConfig`, клиент `Modules/Inventory`, rstudio-skills `956919e`), окно по X-24 №9, проверено в Play в Ragdoll Sledding (заглушки предметов). Скрины: `03 References/files/ragdoll-sledding/inventory/` |
 | 2 | Раунды и лобби | по ходу дела, когда понадобится игре |
-| 3 | Квесты | ✅ 29.11: модуль кита (`Services/Quests`, `Kit/QuestsConfig`, клиент `Modules/Quests`, окно `StarterGui.Quests` по одобренному шаблону Quests; rstudio-skills). Код Catch the Artist не нашли вне плейса — сделано по его устройству + против «69% не забирают награду»: красные значки, тост о выполнении, Claim All. Проверено в Play. Скрин: `03 References/files/ragdoll-sledding/quests/` |
+| 3 | Квесты | 29.11 (2): окно = **фрейм квестов Catch the Artist 1:1** (Bespoke, куплен владельцем CTA; прошлое окно по Figma — «полная хуйня»). Билдер `roblox-starter-kit/kit/StarterGui/build_quests_frame.luau`. Опции в `QuestsConfig`: 3 квеста по умолчанию; `Window.Scroll` для 5+; бонусный квест в любой вкладке, закреплён первым (LayoutOrder −1); Robux «завершить все». **Не тестировалось** (владелец: «ничего не тестим»). На будущее, в апдейтах: трекинг квестов на HUD как в TDS ([[TDS UI Reference (2026-11-24)]]) |
 | 4 | Бой (хитбоксы, урон, смерть) | **обязательно**, после скилла анимаций |
 | 5 | NPC и враги | после анимаций. Claude выступает дизайнером одежды по теме игры (см. ниже) |
 | 6 | Питомцы | потом |
