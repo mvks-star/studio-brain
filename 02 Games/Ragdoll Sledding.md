@@ -1,9 +1,11 @@
 ---
 type: game
 tags: [game, test-game, ragdoll, christmas, incremental]
-status: in-progress
-updated: 2026-11-26
+status: kit-testbed
+updated: 2026-11-30
 ---
+> **30.11 — решение владельца: Ragdoll Sledding теперь только плейс для тренировки и разработки кита, не игра.** Санки, `SledService`/`SledController`/`SledConfig`, `Kit.Ragdoll`, модели санок, магазин и промокоды кита перенесены в `ServerStorage.Archive_RagdollSledding_2026-11-30` (не удалены). Карта осталась как площадка. Вставлены новые версии кита: квесты (окно CTA, прокрутка + бонус в Daily, квесты на время игры 2/5/10 мин), соц-награды (группа 924166676 для теста, окно «Free Rewards» в HUD), админ-панель (сервер проверен: 16 команд; окну нужен Iris — владелец вставляет `D:\Studio\AssetsZIP\Assets\Modules\Iris.rbxm` в `ReplicatedStorage.Modules`). HUD: Daily, Gifts, Rewards (`Config.HudButtons`).
+
 > **Прогресс 26.11 (план утверждён владельцем; пассы — бесплатные заглушки, сок не важен; дни 1+2 делаем сегодня).**
 > Плейс «Ragdoll Sledding! ❄️» (placeId 71929033659605, universe 10779138639, группа HyperVisor 720565054), R15, API services вкл.
 > Сделано: серая карта (хаб 500 → склон 25° × 1000 → выкат → трамплин 30° → поле 7000 с полосами зон и отметками каждые 100), свет/атмосфера (утро, туман, bloom), 10 болванок санок в `ServerStorage.Sleds`, `ReplicatedStorage.Kit.Ragdoll` (новые суставы + Motor6D), `Game.SledConfig`, сервер `Game.SledService` (сиденье, Go/Launch/Landed, потолок дальности, монеты через Economy, покупка санок/статов, ребёрт, тест-пассы бесплатно), клиент `Game.SledController` (отсчёт, руль, вылет, рагдолл, управление в воздухе, остановка). ProfileStore вставлен из Creator Store (loleris). Replica скачана с GitHub (разрешение владельца).
