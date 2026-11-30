@@ -5,7 +5,7 @@ updated: 2026-11-20
 # 🧠 Studio Brain
 
 ## Сейчас в работе
-- ▶️ **[[RESUME — Ragdoll Sledding 2026-11-26]] — читать первым после компакта/новой сессии**
+- ▶️ **[[RESUME — 2026-11-30 Animation]] — читать первым после компакта** (старые: [[RESUME — 2026-11-28]], [[RESUME — Ragdoll Sledding 2026-11-26]])
 - [[Starter Kit]] — ядро + Settings, SFX, UIShine, Tutorial, Spin готовы и проверены (20.11). Первая игра на ките — на паузе (20.11)
 - [[Gamedev Priorities]] — ТОП-1 чек-лист · [[Gamedev Goals]] — цели и контекст
 - ▶️ [[Reference Intake]] — владелец присылает референсы (YouTube, TikTok, X…), Claude сохраняет и разбирает
