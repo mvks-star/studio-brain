@@ -1,10 +1,12 @@
 ---
 type: plan
 tags: [plan, starter-kit, combat, scripting]
-status: draft
+status: rejected
 updated: 2026-12-01
 ---
-# Боевая система для кита — план (ждёт одобрения)
+# Боевая система для кита — план (ОТКЛОНЁН 1.12)
+
+> Владелец 1.12: неправильная логика — в SKATER уже есть готовые рукопашка и пистолет, **всё брать оттуда**. Новый путь: перенос SKATER Fist Combat + Gun в кит (одно ядро, R15 через `Kit.Rig` — решение владельца 21.11: R15 вместе с оружием). Ниже — старый черновик, не использовать.
 
 Пункт 4 из [[Systems Roadmap]] («обязательно»). Основа: [[Starter Kit]], работает вместе с [[Rounds System Plan]]. Референсы: [[SKATER — First-Person Fist Combat]], [[SKATER — First-Person Gun]] (разобраны 21.11).
 
