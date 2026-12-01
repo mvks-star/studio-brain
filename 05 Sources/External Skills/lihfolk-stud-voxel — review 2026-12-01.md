@@ -1,7 +1,7 @@
 ---
 type: source
 tags: [skill, blender, voxel, stud, review]
-status: review
+status: installed
 updated: 2026-12-01
 ---
 # Скилл LihFolk «Stud Voxel Pack» — проверка и разбор (1.12)
@@ -43,4 +43,13 @@ updated: 2026-12-01
 - Подтверждает гипотезу «собирать, а не рисовать»: у него каждая новая модель стартует с одобренного примера, а плоское — обводится с картинки.
 - Взять к нам: библиотеку одобренных примеров «скопируй ближайший», трассировку плоских предметов, обязательный side-by-side лист, список «Rejected».
 - Для установки на этом ПК нужно: `$env:BLENDER_EXE = D:\SteamLibrary\steamapps\common\Blender\blender.exe` (Blender из Steam, скрипт ищет в Program Files) и `py` с Pillow + numpy (системного Python нет) — либо поставить Python, либо перенести 4 пост-скрипта на Python внутри Blender. Скрипты ищут себя в `~/.claude/skills/stud-voxel-creatures/` — ставить под этим именем или править пути.
-- Статус: ждёт одобрения владельца.
+- Статус: ~~ждёт одобрения~~ **установлен 1.12** (владелец одобрил, Python не ставить).
+
+## Установка (1.12) — повторить на втором ПК
+1. Распаковать zip в `~/.claude/skills/stud-voxel-creatures/` (под этим именем — скрипты ищут себя по нему), удалить `scripts/__pycache__`.
+2. Pillow — официальный PyPI (проект python-pillow, все 121 файл сверены по хешам RECORD), в папку скилла, Blender не трогаем:
+   `D:\SteamLibrary\steamapps\common\Blender\5.3\python\bin\python.exe -m pip install --target "%USERPROFILE%\.claude\skills\stud-voxel-creatures\vendor" --only-binary=:all: --no-deps Pillow==13.0.0`
+   В Python Blender уже есть numpy 2.3.4 и pip; Pillow нет.
+3. Правки в скилле: `scripts/_env.ps1` (находит Blender из Steam и его python, `vendor` в PYTHONPATH, функция `Invoke-Py` вместо `py`); `run.ps1`/`run_brick.ps1` подключают его; 5 примеров искали скрипты в `lihfolk-stud-voxel` → исправлено; у 17 brick-примеров запасной путь к текстуре стада; `run_brick.ps1` находит папку `out_<ID>` у зданий; `brick_sheet.py` берёт обычные рендеры, если нет `_fx`. Описано вверху SKILL.md скилла.
+4. Тест: утка 24 с (лист, GIF, Luau), носорог-босс 39 с (15 костей, свечение, лист 14 видов), замок 8 с, `trace_ref` и `compare` работают. Результаты: `03 References/files/voxel-skill-test/`.
+- В rstudio-skills не кладём: это чужой пак, а репо может быть публичным ❓. Оригинал: `D:\Studio\AssetsZIP\Folk Stud-Voxel Model Skill.zip`.
