@@ -21,7 +21,8 @@ updated: 2026-12-01
 - 2.12: ассеты скопированы (лежат в `ReplicatedStorage.CombatAssets`, исходник SKATER в `ServerStorage.SkaterSource`, R6-ключи в `ServerStorage.SkaterAnimations`).
 - 2.12: **код рукопашки перенесён в кит и проверен** (кит `89d6e3c`): удар 13, блок спереди/сзади, атакующий манекен, смерть → рэгдолл → респавн, VFX. Руки 1-го лица — отдельная модель у камеры (баг SKATER исправлен). 3 манекена у спавна (`workspace.CombatTest`), раунды в тестовом плейсе выключены (`RoundsConfig.Enabled = false`).
 - Стиль SKATER записан в скилл: `roblox-animation/references/skater-fight-style.md`.
-- **Дальше:** 5 анимаций 3-го лица на R15 в Blender (Punch1/2, Block, Hit1/2) по скиллу → в Studio → видео владельцу на просмотр.
+- 2.12: **5 клипов 3-го лица перенесены на R15 v1** инструментом `roblox-animation/scripts/retarget_r6_r15.luau` (в плейсе: `ServerStorage.RetargetR6R15`, результат `ReplicatedStorage.CombatAssets.Keyframes.ThirdPerson`, сервер и клиент в Studio регистрируют их сами). Видео сравнения v1: `03 References/files/animations/out/Fist_Punch*_R15_v1_*`. Боковой вид в рендере перекрывается (сдвиг ригов по X) — исправить; по кадрам в игре не проверено (окно Studio было свёрнуто → чёрные снимки).
+- **Дальше:** правки v1 по замечаниям владельца + проверка в игре (манекены), Hit1/Hit2/Block рендер, потом владелец смотрит всё и публикует.
 
 ## Правила, которые нарушал (не повторять)
 - Перед новой системой **сначала искать готовую** (`03 References/Systems`, игры владельца, паки) — память `reuse-ready-systems-first`.
