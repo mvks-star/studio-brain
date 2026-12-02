@@ -23,7 +23,7 @@ updated: 2026-11-19
 | Концепт-артист (картинки) | [[roblox-image-gen]], опц. [[Figma MCP Route]] | ⚠️ нет скрипта API |
 | 3D-моделлер | [[blender-image-to-3d]], [[lowpoly-style]], [[image-to-sculpt]] (супер-опционально) | ⚠️ |
 | **Свет и атмосфера** (Lighting, Atmosphere, Sky, пост-эффекты) | — | ❌ нет скилла |
-| **Звукорежиссёр** (SFX, музыка, «до-ре-ми», микс) | [[Game Feel]] (заметка) | ❌ нет скилла |
+| **Звукорежиссёр** (SFX, музыка, голос, «до-ре-ми») | [[Audio Workflow (ElevenLabs)]] + [[Sound Library]], [[Game Feel]] | ⚠️ воркфлоу есть, скилла нет |
 | **Аниматор персонажей** (рига, анимации, по референсам) | [[Animation Pipeline]] (скилл `roblox-animation`, риги R6IK + R15 MrXen0) | ✅ v1 27.11 (методика, риги; первой анимации ещё нет) |
 | **QA / плейтестер** (секундомер, баги, телефон) | [[First Minute Checklist]], `reviewer` | ⚠️ |
 | Маркетолог (тамбнейлы, видео, реклама) | [[Thumbnail Testing]], [[Launch Checklist]] | ⚠️ без скилла |
