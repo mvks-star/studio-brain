@@ -5,8 +5,8 @@ updated: 2026-12-02
 # 🧠 Studio Brain
 
 ## Сейчас в работе
-- 🛠️ [[Vault Audit 2026-12-02]] — что сломано в vault и план апгрейда (ждёт «да») · [[Glossary]] — воркфлоу/пайплайн/бриф…
-- ▶️ [[RESUME — 2026-12-02 Kit + Combat paused]] — **читать первым** (старые: [[RESUME — 2026-11-30 Animation]], [[RESUME — 2026-11-28]])
+- 🧭 **[[Task Router]] — с чего начать любую задачу** · [[Vault Audit 2026-12-02]] · [[Glossary]] — воркфлоу/пайплайн/бриф…
+- ▶️ [[RESUME — 2026-12-02 Kit + Combat paused]] — **читать первым**
 - [[Starter Kit]] — ядро + Settings, SFX, UIShine, Tutorial, Spin готовы и проверены (20.11). Первая игра на ките — на паузе (20.11)
 - [[Gamedev Priorities]] — ТОП-1 чек-лист · [[Gamedev Goals]] — цели и контекст
 - ▶️ [[Reference Intake]] — владелец присылает референсы (YouTube, TikTok, X…), Claude сохраняет и разбирает
