@@ -1,0 +1,112 @@
+{
+ "ButtonGreen": [
+  "#9DFF34",
+  "#63FF2C",
+  "#29FF21"
+ ],
+ "ButtonBlue": [
+  "#1ED8FF",
+  "#19CDFF",
+  "#0AA3FF"
+ ],
+ "ButtonOrange": [
+  "#FFCF28",
+  "#FFB812",
+  "#FF9A09"
+ ],
+ "ButtonPink": [
+  "#FF73C0",
+  "#FF51B8",
+  "#FF28AD"
+ ],
+ "ButtonPurple": [
+  "#CF7CFF",
+  "#BB43FF",
+  "#AD1BFF"
+ ],
+ "ButtonRed": [
+  "#FF8384",
+  "#FF3A3D",
+  "#FF3034"
+ ],
+ "ButtonGrey": [
+  "#C4C2C2",
+  "#C1C1C1",
+  "#86888B"
+ ],
+ "TilePink": [
+  "#FF5F9D",
+  "#FF3384",
+  "#FF1E7F"
+ ],
+ "TileOrange": [
+  "#FFCD33",
+  "#FFB918",
+  "#FFAC0F"
+ ],
+ "TilePurple": [
+  "#C05FFF",
+  "#BA45FF",
+  "#BB35FF"
+ ],
+ "TileBlue": [
+  "#28DFFF",
+  "#1BD0FF",
+  "#15CFFF"
+ ],
+ "TileTeal": [
+  "#3AFFA9",
+  "#27FFA0",
+  "#1DFF9C"
+ ],
+ "TileGreen": [
+  "#9DFF5E",
+  "#8CFF4D",
+  "#7AFF42"
+ ],
+ "TileYellow": [
+  "#FFF439",
+  "#FFFC24",
+  "#FFFF11"
+ ],
+ "CardPink": [
+  "#FF2A94",
+  "#FF2869",
+  "#FF2333"
+ ],
+ "CardOrange": [
+  "#FFD41C",
+  "#FFBA1B",
+  "#FFA317"
+ ],
+ "CardGrey": [
+  "#B0B0B0",
+  "#AAAAA9",
+  "#9E9E9D"
+ ],
+ "CardBlue": [
+  "#50E1FF",
+  "#46C5FF",
+  "#35ABFF"
+ ],
+ "CardBrown": [
+  "#E89546",
+  "#E2823F",
+  "#D86833"
+ ],
+ "CardPurple": [
+  "#B823FF",
+  "#A922FF",
+  "#9721FF"
+ ],
+ "Header": [
+  "#0EF9FF",
+  "#12F1FF",
+  "#38F7FF"
+ ],
+ "Body": [
+  "#EEFEFF",
+  "#F9FFFF",
+  "#FAFFFF"
+ ]
+}
