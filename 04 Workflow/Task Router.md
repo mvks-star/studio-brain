@@ -11,7 +11,7 @@ updated: 2026-12-02
 | Задача | Сначала открыть (vault) | Скилл | Референс / эталон | Готово, когда… | Урок писать в |
 |---|---|---|---|---|---|
 | **Новая система (скриптер)** | [[Systems Roadmap]], `03 References/Systems` (SKATER), игры владельца (Cheese, CTA) | `roblox-starter-kit` | готовая система, которую переносим | проверено в Play в [[Ragdoll Sledding]], настройки в Config, раздел в `SKILL.md` | `roblox-starter-kit/SKILL.md` |
-| Окно / HUD / подключить UI к коду | [[Shop UI Reference (2026-11-24)]], `03 References/X-*`, [[UI Icon & Kit Packs]] | `roblox-ui-designer` + `roblox-ui-motion` | купленный пак или окно топ-игры **1:1** (так квесты CTA зашли) | скрин рядом с референсом, владелец «ок» | `roblox-ui-designer` lessons |
+| Окно / HUD / подключить UI к коду | лист дефолтной темы `03 References/files/ui/theme-sheets/`, раскладки `03 References/X-*` | `roblox-ui-designer` + `roblox-ui-motion` | раскладку берём с референса, **вид — только дефолтная тема Studs (Bespoke)** | скрин рядом с референсом, владелец «ок» | `roblox-ui-designer` lessons |
 | Анимация персонажа | [[Animation Pipeline]] | `roblox-animation` | видео владельца / игры | три панели + видео в замедлении, **владелец утвердил** | `roblox-animation/references/lessons.md` |
 | 3D-модель | [[Low-poly Model Pipeline]], [[Codex Agent]] | `blender-image-to-3d` через `run-codex-blender.ps1` | картинки-референсы от владельца | лист сравнения, IoU по порогам | `blender-image-to-3d/references/roblox-lessons.md` |
 | Воксель / LEGO-модель | [[lihfolk-stud-voxel — review 2026-12-01]] | `stud-voxel-creatures` | примеры пака | рендер рядом с референсом | скилл |
