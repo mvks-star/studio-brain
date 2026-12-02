@@ -18,8 +18,10 @@ updated: 2026-12-01
 План и всё прочитанное: [[Combat Port Plan (SKATER)]]. Решения владельца: R15; анимации делает Claude в Blender и сам ставит в Studio; **владелец смотрит все анимации до публикации**; пистолет потом; камера 1-е лицо.
 - Код SKATER прочитан целиком (оба .rbxl открыты в Studio: `03 References/files/skater/`).
 - Анимации 1-го лица (5) не зависят от R15 — берём как есть; на R15 делаем 5 от 3-го лица (Punch1/2, Block, Hit1/2) по R6-ключам автора (`workspace.Animations.Third-Person Animations.AnimSaves`).
-- **Ждём владельца:** скопировать в Ragdoll Sledding `ReplicatedStorage.Assets`, `SoundService.Sounds`, `Workspace.Animations` из плейса рукопашки (копировать через Claude дорого: 51 КБ+).
-- Дальше: код в кит (`Kit/CombatConfig`, `Services/Combat` + `Damage` + `Ragdoll` R15, клиент `Modules/Combat` + `CombatCamera`, кнопки телефона) → манекены R15 → тест → анимации 3-го лица в Blender → видео владельцу.
+- 2.12: ассеты скопированы (лежат в `ReplicatedStorage.CombatAssets`, исходник SKATER в `ServerStorage.SkaterSource`, R6-ключи в `ServerStorage.SkaterAnimations`).
+- 2.12: **код рукопашки перенесён в кит и проверен** (кит `89d6e3c`): удар 13, блок спереди/сзади, атакующий манекен, смерть → рэгдолл → респавн, VFX. Руки 1-го лица — отдельная модель у камеры (баг SKATER исправлен). 3 манекена у спавна (`workspace.CombatTest`), раунды в тестовом плейсе выключены (`RoundsConfig.Enabled = false`).
+- Стиль SKATER записан в скилл: `roblox-animation/references/skater-fight-style.md`.
+- **Дальше:** 5 анимаций 3-го лица на R15 в Blender (Punch1/2, Block, Hit1/2) по скиллу → в Studio → видео владельцу на просмотр.
 
 ## Правила, которые нарушал (не повторять)
 - Перед новой системой **сначала искать готовую** (`03 References/Systems`, игры владельца, паки) — память `reuse-ready-systems-first`.
