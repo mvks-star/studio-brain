@@ -29,4 +29,5 @@ updated: 2026-12-02
 - Галереи: [[UI References Gallery]] · [[Icons Gallery (GvessterFreePack)]] · [[VFX Texture Sheets Gallery]] · [[Map Shape Sheets Gallery]]
 - Репозитории: [[rstudio-skills]] · [[r-projects]]
 - Агенты: [[Codex Agent]] (второй агент на ChatGPT)
+- 3D-генераторы: [[3D Generators]]
 - Ассеты: [[Assets Registry]] · Звук: [[Audio Workflow (ElevenLabs)]], [[Sound Library]]
