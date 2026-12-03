@@ -1,0 +1,14 @@
+newmtl Default1Mtl
+Material Color
+Ka 0.91575 0.618686 0.0253713
+Kd 0.91575 0.618686 0.0253713
+Ks 0.0215471 0.0145573 0.000596971 
+
+d 1
+
+Ns 0
+
+map_Ka Default1_diff.png
+map_Kd Default1_diff.png
+map_d Default1_diff.png
+
