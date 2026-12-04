@@ -6,7 +6,7 @@ updated: 2026-12-02
 
 ## Сейчас в работе
 - 🧭 **[[Task Router]] — с чего начать любую задачу** · [[Vault Audit 2026-12-02]] · [[Glossary]] — воркфлоу/пайплайн/бриф…
-- ▶️ [[RESUME — 2026-12-02 Kit + Combat paused]] — **читать первым**
+- ▶️ [[RESUME — 2026-12-04 Laptop to PC]] — **читать первым** (прошлый: [[RESUME — 2026-12-02 Kit + Combat paused]])
 - [[Starter Kit]] — ядро + Settings, SFX, UIShine, Tutorial, Spin готовы и проверены (20.11). Первая игра на ките — на паузе (20.11)
 - [[Gamedev Priorities]] — ТОП-1 чек-лист · [[Gamedev Goals]] — цели и контекст
 - ▶️ [[Reference Intake]] — владелец присылает референсы (YouTube, TikTok, X…), Claude сохраняет и разбирает

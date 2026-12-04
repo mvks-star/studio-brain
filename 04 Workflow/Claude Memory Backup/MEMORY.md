@@ -1,0 +1,15 @@
+- [RESUME pointer](resume-pointer.md) — after compaction/device switch: git pull 3 repos, then read newest dated RESUME in vault 00 Inbox
+- [No progress monitors](no-progress-monitors.md) — long jobs: one completion notice only; progress wake-ups burn the limit
+- [Source games read-only](source-games-read-only.md) — kit audit fixes go into the kit, not the source game
+- [Content claims untested](content-claims-untested.md) — methods from videos/posts are marked untested until verified
+- [Explain plainly](explain-plainly.md) — plain words: what it does for the player, what I need, exact answer expected
+- [Check before asking](check-before-asking.md) — grep vault/past chat before asking owner; close answered ❓ at once
+- [Reference reply format](reference-reply-format.md) — per photo: what I saw + owner's meaning + where recorded; never bare «записал»
+- [Vector icons upload via group](vector-icons-upload-group.md) — vector icon packs may be uploaded only as group 924166676; Bespoke kit: own games + CTA only
+- [Browser: close tabs](browser-close-tabs.md) — close all built-in browser tabs after a task; never trigger/leave sign-in or passkey prompts
+- [References before models](references-before-models.md) — never invent models/maps: grouped ref prompts → owner generates → build from refs with skills
+- [Codex for Blender](codex-for-blender.md) — Blender modelling → Codex CLI with headless Blender, not Sonnet/Haiku agents
+- [Agents write lessons](agents-write-lessons.md) — every agent run → LESSONS.md → I fold into the skill + push right after
+- [Reuse ready systems first](reuse-ready-systems-first.md) — before planning a system, check vault References/Systems (SKATER), owner's games, packs; port, don't reinvent
+- [Vault first, no improvising](vault-first-no-improvising.md) — every task starts from vault route + our skills; weak skill → fix skill, never bypass
+- [UI: one theme, plain names](ui-one-theme-plain-names.md) — refs = layout only, look = Studs (Bespoke); themes via element sheets; no codes like X-24 to owner
