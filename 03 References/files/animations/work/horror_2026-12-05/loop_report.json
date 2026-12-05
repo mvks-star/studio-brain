@@ -1,0 +1,88 @@
+{
+ "fps": 60,
+ "frames": [
+  1,
+  241
+ ],
+ "missing_bones": [],
+ "root_drift": 0.0,
+ "loop_pop": 0.0,
+ "foot_slide": {
+  "L": 0.0,
+  "R": 0.0
+ },
+ "pass": true,
+ "joint_gap": {
+  "Head": 0.017,
+  "Left Arm": 0.02,
+  "Right Arm": 0.05,
+  "Left Leg": 0.009,
+  "Right Leg": 0.009
+ },
+ "sole_z": {
+  "L": [
+   -0.024,
+   0.127
+  ],
+  "R": [
+   -0.09,
+   0.188
+  ]
+ },
+ "contacts": {
+  "L": [
+   [
+    1,
+    241
+   ]
+  ],
+  "R": [
+   [
+    1,
+    241
+   ]
+  ]
+ },
+ "export": {
+  "fbx": "C:\\Users\\MaxSp\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0438\\studio-brain\\03 References\\files\\animations\\out\\Survivor_FlashlightScan_R6.fbx",
+  "bones": [
+   "HumanoidRootPart",
+   "Torso",
+   "Head",
+   "Left Arm",
+   "Right Arm",
+   "Left Leg",
+   "Right Leg"
+  ],
+  "frames": [
+   1,
+   241
+  ],
+  "keys": 241
+ },
+ "verify": {
+  "max_error": 0.0,
+  "frame_shift": 1,
+  "bones": [
+   "Head",
+   "HumanoidRootPart",
+   "Left Arm",
+   "Left Leg",
+   "Right Arm",
+   "Right Leg",
+   "Torso"
+  ],
+  "pass": true
+ },
+ "chart": {
+  "png": "C:\\Users\\MaxSp\\OneDrive\\\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0438\\studio-brain\\03 References\\files\\animations\\work\\horror_2026-12-05\\loop_spacing.png",
+  "max_speed": {
+   "torso": 2.78,
+   "sole L": 2.19,
+   "sole R": 2.18,
+   "hand L": 9.61,
+   "hand R": 9.09
+  },
+  "vmax_axis": 9.61
+ }
+}

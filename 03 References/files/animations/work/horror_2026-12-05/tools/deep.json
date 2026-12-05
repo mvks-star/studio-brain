@@ -1,0 +1,76 @@
+{
+ "ours#1 Survivor_FlashlightScan": {
+  "name": "Survivor_FlashlightScan",
+  "idx": 1,
+  "group": "ours",
+  "length": 4.0,
+  "poses": {
+   "contact_R_front": {
+    "t": 2.4,
+    "torso_y": 0.01,
+    "torso_pitch": 8.2,
+    "torso_yaw": -17.8,
+    "torso_roll": -4.0,
+    "head_yaw": -18.3,
+    "head_pitch": -10.8,
+    "right_arm_fwd": 77.3,
+    "left_arm_fwd": 26.1,
+    "right_arm_out": 22.9,
+    "left_arm_out": -16.6,
+    "right_leg_fwd": -4.3,
+    "left_leg_fwd": 3.8
+   },
+   "contact_L_front": {
+    "t": 1.05,
+    "torso_y": -0.03,
+    "torso_pitch": 8.6,
+    "torso_yaw": 31.7,
+    "torso_roll": 7.0,
+    "head_yaw": 3.9,
+    "head_pitch": -9.6,
+    "right_arm_fwd": 68.1,
+    "left_arm_fwd": 28.4,
+    "right_arm_out": -59.4,
+    "left_arm_out": -8.1,
+    "right_leg_fwd": -15.9,
+    "left_leg_fwd": 15.9
+   },
+   "passing": {
+    "t": 2.4,
+    "torso_y": 0.01,
+    "torso_pitch": 8.2,
+    "torso_yaw": -17.8,
+    "torso_roll": -4.0,
+    "head_yaw": -18.3,
+    "head_pitch": -10.8,
+    "right_arm_fwd": 77.3,
+    "left_arm_fwd": 26.1,
+    "right_arm_out": 22.9,
+    "left_arm_out": -16.6,
+    "right_leg_fwd": -4.3,
+    "left_leg_fwd": 3.8
+   }
+  },
+  "lowest_t": 0.0,
+  "highest_t": 3.317,
+  "peak_t": {
+   "Torso": 2.233,
+   "Head": 2.0,
+   "Right Arm": 2.417,
+   "Left Arm": 2.417,
+   "Right Leg": 2.217,
+   "Left Leg": 2.233
+  },
+  "peak_dps": {
+   "Torso": 192,
+   "Head": 583,
+   "Right Arm": 146,
+   "Left Arm": 196,
+   "Right Leg": 64,
+   "Left Leg": 70
+  },
+  "fast_fraction": 0.15,
+  "peak_over_mean": 3.9,
+  "settle_after_peak_s": 0.433
+ }
+}
