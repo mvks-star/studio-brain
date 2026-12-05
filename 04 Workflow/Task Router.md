@@ -22,5 +22,6 @@ updated: 2026-12-02
 | Референс от владельца | [[Reference Intake]] | — | — | файл в vault + заметка + ответ по каждому фото | — |
 | Видео / YouTube разбор | [[NotebookLM Workflow]] | `video-breakdown` | — | выжимка в `05 Sources` | — |
 | Рынок / рост / алгоритм | [[Roblox Discovery Algorithm 2026]] | `roblox-game-growth` | — | заметка с источниками | скилл |
+| **Копия 1:1 по референсу** (окно, HUD, модель, тайминг анимации/VFX) | [[Replicate Mode]] | `replicate-mode` + скилл роли (UI / Blender / анимация) | скрин, видео или картинки владельца | гейт `GATE PASS`, проверка `teacher_grade.py`, один взгляд агента/Gemini на доску, **владелец «ок»** | `replicate-mode/references/lessons.md` |
 
 Связано: [[Home]], [[Glossary]], [[Vault Audit 2026-12-02]]
