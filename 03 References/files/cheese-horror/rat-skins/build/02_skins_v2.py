@@ -10,6 +10,7 @@ from mathutils import Vector, Matrix
 from mathutils.bvhtree import BVHTree
 
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.environ.get("RAT_OUT", W)   # replicate rounds write review/exports/textures here, not over the delivery
 exec(open(os.path.join(W, "build", "rat_common.py")).read())
 TEX = 1024
 
@@ -55,7 +56,8 @@ SIDE = Vector((0, -1, 0))   # rat's left = viewer's right in the front view: hat
 # height from the top vs 30 % → head ×1.5 about a pivot at the neck (grows up and forward, not into the body),
 # then the body width is fitted per height to the ref silhouette (k(z), measured at build time).
 HEAD_PIV = Vector((15.1, CY, 7.15)); HEAD_C0 = Vector((14.8, CY, 7.9)); HEAD_SCALE = 1.5
-EAR_SCALE = 1.3                  # extra on top of the head scale (v4 gate: ref ears higher and wider)
+EAR_SCALE = float(os.environ.get("EAR_SCALE", 1.3))   # extra on top of the head scale (v4 gate: ref ears higher and wider)
+EAR_TILT = math.radians(float(os.environ.get("EAR_TILT", 0)))   # v5: ears lean out to the sides (front ref: ears at eye level, outside the hat)
 ARM_S = (1.15, 1.6, 1.5)         # arm scale about the shoulder (depth, thickness, length): ref arms reach the bottom
 ARM_TOPZ = 6.66                  # straightened arm top; arm paint masks map base heights through arm_z()
 NOSE_S = 1.3                     # ref nose ball ≈ 0.26 of the head width
@@ -217,7 +219,7 @@ class Builder:
         suv = src.loops.layers.uv["orig_uv"]; sxy = src.loops.layers.uv["rest_xy"]; sz = src.loops.layers.uv["rest_z"]
         # ears bigger: scale each ear about its base point (owner's turnaround has big ears)
         moved = {}
-        if ear_scale != 1.0:
+        if ear_scale != 1.0 or EAR_TILT:
             ear_faces = [f for f in src.faces if part_of[f.index] == 4]
             comps = []
             seen = set()
@@ -234,7 +236,9 @@ class Builder:
                 vs = {v.index: v for f in grp for v in f.verts}
                 pts = np.array([list(v.co) for v in vs.values()])
                 base = Vector((pts[:, 0].mean(), pts[:, 1].mean(), pts[:, 2].min()))
-                for i, v in vs.items(): moved[i] = base + (v.co - base) * ear_scale
+                sgn = 1.0 if base.y > CY else -1.0
+                R = Matrix.Rotation(-sgn * EAR_TILT, 3, "X")
+                for i, v in vs.items(): moved[i] = base + R @ ((v.co - base) * ear_scale)
         vmap = {v.index: self.bm.verts.new(moved.get(v.index, v.co)) for v in src.verts}
         for f in src.faces:
             if skip and f.index in skip: continue
@@ -343,7 +347,39 @@ def hat_curve(base, height, flop, steps=7):
 
 def skin_santa(B, bvh):
     RED, FUR = 1, 2
-    B.tube(body_section(bvh, NECK_C, NECK_N, 0.1, 36), 0.21, FUR, segs=10, closed=True, wobble=0.12)            # collar
+    if os.environ.get("BEARD"):   # v5 front ref: no shoulder ring, a white beard from under the nose down the chest
+        # v5b: a shell projected onto the chest (rays from the front), thick in the middle, thin at the edges,
+        # so it hugs the body in the 3/4 views instead of floating like a plate
+        NV, NU = 9, 11
+        grid = []
+        for iv in range(NV):
+            v = iv / (NV - 1); z = NOSE_C.z - 0.4 - 1.55 * v; w = 1.05 * (1 - v) ** 0.9 + 0.1
+            row = []
+            for iu in range(NU):
+                u = -1 + 2 * iu / (NU - 1)
+                hit = bvh.ray_cast(Vector((10, CY + u * w, z)), Vector((1, 0, 0)), 20)
+                if hit[0] is None: row.append(None); continue
+                th = (0.22 * (1 - u * u) + 0.03) * (1 - 0.5 * v)
+                row.append((hit[0] + hit[1] * th, hit[0] - hit[1] * 0.02))
+            grid.append(row)
+        bmv = B.bm.verts
+        F = [[(bmv.new(c[0]), bmv.new(c[1])) if c else None for c in row] for row in grid]
+        fs = []
+        for iv in range(NV - 1):
+            for iu in range(NU - 1):
+                q = [F[iv][iu], F[iv][iu + 1], F[iv + 1][iu + 1], F[iv + 1][iu]]
+                if None in q: continue
+                fs.append(B.bm.faces.new([q[0][0], q[3][0], q[2][0], q[1][0]]))
+                fs.append(B.bm.faces.new([q[0][1], q[1][1], q[2][1], q[3][1]]))
+        def strip(a, b):
+            if a and b: fs.append(B.bm.faces.new([a[0], b[0], b[1], a[1]]))
+        for iv in range(NV - 1):
+            strip(F[iv + 1][0], F[iv][0]); strip(F[iv][-1], F[iv + 1][-1])
+        for iu in range(NU - 1):
+            strip(F[0][iu], F[0][iu + 1]); strip(F[-1][iu + 1], F[-1][iu])
+        for fc in fs: fc[B.mat] = FUR
+    else:
+        B.tube(body_section(bvh, NECK_C, NECK_N, 0.1, 36), 0.21, FUR, segs=10, closed=True, wobble=0.12)            # collar
     hem = body_section(bvh, (16.6, CY, 5.0), (0, 0, 1), 0.05, 44)
     B.tube(hem, 0.16, FUR, segs=10, closed=True, wobble=0.12)                                                      # hem
     for c in ARMS:                                                                                                    # cuffs
@@ -664,7 +700,7 @@ def build(skin):
     bpy.ops.object.mode_set(mode="OBJECT")
     ao = bake_ao(ob)
     img = raster(me, px, skin, colors, ao)
-    path = os.path.join(W, "textures", f"RatSkin_{skin}.png")
+    path = os.path.join(OUT, "textures", f"RatSkin_{skin}.png")
     out = bpy.data.images.new("RatSkin_" + skin, TEX, TEX); out.pixels = img.ravel().tolist(); out.filepath_raw = path; out.file_format = "PNG"; out.save()
     for m in list(me.materials): me.materials.pop()
     mat = bpy.data.materials.new("RatSkin_" + skin); mat.use_nodes = True
@@ -760,15 +796,15 @@ def review(ob, skin):
     for name, d in views:
         cam.location = c + Vector(d).normalized() * 30
         cam.rotation_euler = (c - cam.location).to_track_quat("-Z", "Y").to_euler()
-        scn.render.filepath = os.path.join(W, "review", f"v4_{skin.lower()}_{name}.png")
+        scn.render.filepath = os.path.join(OUT, "review", f"v4_{skin.lower()}_{name}.png")
         bpy.ops.render.render(write_still=True)
 
 
 def export(ob, skin):
     bpy.ops.object.select_all(action="DESELECT"); ob.select_set(True); bpy.context.view_layer.objects.active = ob
-    bpy.ops.wm.obj_export(filepath=os.path.join(W, "exports", f"RatSkin_{skin}.obj"), export_selected_objects=True, export_materials=True, path_mode="RELATIVE", export_triangulated_mesh=True)
-    bpy.ops.export_scene.fbx(filepath=os.path.join(W, "exports", f"RatSkin_{skin}.fbx"), use_selection=True, path_mode="COPY", embed_textures=True, axis_forward="-Z", axis_up="Y")
-    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(W, "exports", f"RatSkin_{skin}.blend"))
+    bpy.ops.wm.obj_export(filepath=os.path.join(OUT, "exports", f"RatSkin_{skin}.obj"), export_selected_objects=True, export_materials=True, path_mode="RELATIVE", export_triangulated_mesh=True)
+    bpy.ops.export_scene.fbx(filepath=os.path.join(OUT, "exports", f"RatSkin_{skin}.fbx"), use_selection=True, path_mode="COPY", embed_textures=True, axis_forward="-Z", axis_up="Y")
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, "exports", f"RatSkin_{skin}.blend"))
 
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else ["all"]
