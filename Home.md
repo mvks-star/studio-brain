@@ -22,7 +22,7 @@ updated: 2026-12-02
 - Инструменты: [[Reblocks]], [[Figma MCP Route]], [[VFXmith]], [[VFX Studio Catalog]]
 - Чек-листы: [[First Minute Checklist]], [[V1 Build Order]], [[Launch Checklist]], [[Prompting Claude for Games]], [[Monetization Models]], [[Thumbnail Testing]], [[Game Feel]], [[Retention Hooks]], [[Like Goals]]
 - Источники: [[NotebookLM — Batch 1 (raw)]] + 12 выжимок в `05 Sources`
-- Игры: [[Cheese Horror]] · [[Catch the Artist]] · [[Unwrap THE Present]] · [[Cheese Chase]] · [[Game Ideas]]
+- Игры: [[Cheese Horror]] · [[Catch the Artist]] · [[Unwrap THE Present]] · [[Cheese Chase]] · [[Game Ideas]] · разборы чужих: [[Cast For Fish]], [[Barber Empire]]
 - Стратегия качества: [[Quality Strategy]] · Команда: [[Team]]
 - Воркфлоу: [[Game in 3 Days Pipeline]], [[NotebookLM Workflow]]
 - Скиллы: [[Skills Map]] · [[Skills Index]] (все документы скиллов) · [[Code Index]] (весь код)
