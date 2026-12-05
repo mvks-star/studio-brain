@@ -1,4 +1,4 @@
-﻿---
+---
 type: reference
 tags: [cheese-horror, 3d, blender, skins, christmas]
 status: delivered
@@ -46,12 +46,17 @@ Skills: `blender-image-to-3d` (the build) + `replicate-mode` (frozen front gate)
 | R3 | white beard instead of the collar ring | **0.897** | yes |
 | R4 | beard as a shell projected onto the chest (it floated like a plate in 3/4) | 0.897 | yes (3/4 by eye) |
 
-- **Rebuild:** `EAR_SCALE=1.0 BEARD=1 blender --background --python build/02_skins_v2.py -- Santa`. Without the variables you get v4; the other skins are unchanged.
-- **Bounding box unchanged** (6.01 × 6.93 × 4.10), so the RatFactory fit stays the same.
+- **Rebuild (current v6):** `EAR_SCALE=1.0 BEARD=1 HAT_TIP=1 HAT_K=0.82 HAT_H=0.8 BOT_K=0.85 blender --background --python build/02_skins_v2.py -- Santa`. Without the variables you get v4; the other skins are unchanged.
+- **Bounding box (v6):**
+  - length 6.00 (was 6.01);
+  - depth 4.06 (was 4.10);
+  - height 6.79 (was 6.93, because the hat is lower).
+
+  The fit changes by 1% or less.
 - **Sheets:**
-  - `review/v5_santa_views_vs_ref.png`: the turnaround on top, ours below;
+  - `review/v6_santa_views_vs_ref.png` (current): the turnaround on top, ours below;
   - `review/v5_santa_rounds_front.png`;
-  - `review/v5_santa_front_diff.png`: red = reference only, blue = ours only.
+  - `review/v6_santa_front_diff.png`: red = reference only, blue = ours only.
 - **Remaining deviations:**
   - the hat is wider at the top (band 0 +21 px: our pompom hangs beside the brim, the reference has it on the tip);
   - the bottom is wider and rounder (band 9 +14 px);
@@ -59,3 +64,20 @@ Skills: `blender-image-to-3d` (the build) + `replicate-mode` (frozen front gate)
   - the reference has a white fur strip down the coat front and separate sleeves on the arms, ours shows a grey belly.
 
   Next rounds if needed: the hat, then the bottom.
+
+### v6 (2026-12-05, owner: "Refine Santa")
+| Round | Change | IoU | Kept |
+|---|---|---|---|
+| H1 | hat ×0.82, tip leans over with the pompom on the tip | 0.898 | — |
+| H2 | tip, size ×1.0 | 0.890 | no |
+| H3 | hat ×0.82, old hanging pompom | 0.905 | no (the pompom hangs beside the brim, the ref has it on the tip) |
+| H4 | tip, ×0.82, height ×0.8 | **0.909** | yes (best by eye too) |
+| H5 | tip, ×0.82, height ×0.68 | 0.909 | no (equal, H4 is closer by eye) |
+| B1 | fit the body width to the Santa front instead of the Gingerbread front | 0.890 | no (narrowed the middle) |
+| B2 | bottom ×0.85 below z 5.0 | **0.914** | yes |
+| B3 | bottom ×0.75 | 0.913 | no |
+
+Still different:
+- the head is narrower at eye level (band 2: −12 px);
+- the hat/ears area is wider (band 1: +12 px);
+- the coat front: the ref has a white fur strip and red sleeves, ours shows a grey belly. That is paint, not silhouette.

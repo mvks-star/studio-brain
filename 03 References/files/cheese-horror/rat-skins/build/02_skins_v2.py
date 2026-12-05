@@ -66,6 +66,7 @@ HS = HEAD_SCALE ** 0.85          # accessory size factor (hats, eyes) relative t
 AZ34 = float(os.environ.get("AZ34", 45))   # turnaround "left/right" panels are 3/4 views, not profiles
 CX, KX = 16.84, 0.5              # body centre x (slices); depth follows half of the width fit
 FIT = {"z": None, "k": None}
+BOT_K = float(os.environ.get("BOT_K", 1.0)); BOT_Z = float(os.environ.get("BOT_Z", 5.0))
 # straightened base landmarks; the deformed ones are set in setup_landmarks()
 FRONT_Y0, NECK_Z0 = FRONT_Y, NECK_Z
 HEAD_TOP0, NECK_C0, NOSE_C0, EYES0, ARMS0 = HEAD_TOP, NECK_C, NOSE_C, EYES, ARMS
@@ -89,6 +90,7 @@ def body_fit(v):
     if FIT["z"] is None: return v
     k = float(np.interp(v.z, FIT["z"], FIT["k"]))
     k = 1 + (k - 1) * (1 - _ss(6.6, 7.3, v.z))
+    k *= BOT_K + (1 - BOT_K) * _ss(3.7, BOT_Z, v.z)    # v6: Santa front ref bottom is narrower (band 9 +14 px)
     return Vector((CX + (v.x - CX) * (1 + (k - 1) * KX), CY + (v.y - CY) * k, v.z))
 
 
@@ -116,7 +118,7 @@ def fit_profile(obj, labels):
     zmin = V[:, 2].min(); ztop = V[np.unique(E.ravel()), 2].max()
     zs = np.linspace(zmin + 0.03, ztop - 0.03, 90)
     our = mesh_slices(V, E, zs)
-    m = ref_mask(W, "tt_gingerbread_front.png")
+    m = ref_mask(W, os.environ.get("FIT_REF", "tt_gingerbread_front.png"))   # v6: Santa can fit to its own front view
     rows = np.nonzero(m.any(1))[0]; top, bot = rows.min(), rows.max(); sc = (ztop - zmin) / (bot - top)
     k = []
     for z, o in zip(zs, our):
@@ -342,6 +344,9 @@ def hat_curve(base, height, flop, steps=7):
     # v4: rises ~half, then folds over to the side and hangs (turnaround: pompom/bell beside the brim, not on top)
     ctrl = [base, base + up * height * 0.45 + Vector((0.03, 0, 0)), base + up * height * 0.78 + SIDE * flop * 0.25 + Vector((0.08, 0, 0)),
             base + up * height * 0.78 + SIDE * flop * 0.72 + Vector((0.12, 0, 0)), base + up * height * 0.5 + SIDE * flop * 1.05 + Vector((0.14, 0, 0))]
+    if os.environ.get("HAT_TIP"):   # v6 front ref: the cone stands up and only the tip leans over, pompom at the top right
+        ctrl = [base, base + up * height * 0.5 + Vector((0.03, 0, 0)), base + up * height * 0.88 + SIDE * flop * 0.2 + Vector((0.06, 0, 0)),
+                base + up * height * 1.0 + SIDE * flop * 0.55 + Vector((0.1, 0, 0)), base + up * height * 0.9 + SIDE * flop * 0.8 + Vector((0.12, 0, 0))]
     return catmull(ctrl, steps)
 
 
@@ -386,13 +391,15 @@ def skin_santa(B, bvh):
         c = c + Vector((0, 0, 0.0))
         B.tube([c + Vector((0, 0, -0.1)), c + Vector((0, 0, 0.12))], 0.25, FUR, segs=12, wobble=0.1)
     # hat: small red cone on the crown, flopping to the rat's left, thick fluffy brim, big pompom (sizes × head)
+    HK = float(os.environ.get("HAT_K", 1.0))     # v6: hat radius factor (front ref: brim 45 px vs our 57 px)
     base = HEAD_TOP + Vector((0.05, 0, 0.04 * HS))
-    curve = hat_curve(base, 0.85 * HS, 0.7 * HS)
+    curve = hat_curve(base, 0.85 * HS * float(os.environ.get("HAT_H", 1.0)), 0.7 * HS)
     n = len(curve)
-    B.tube(curve, [(0.44 * (1 - i / (n - 1)) ** 0.9 + 0.05) * HS for i in range(n)], RED, segs=18)
-    ring = [base + Vector((0.47 * HS * math.cos(a), 0.47 * HS * math.sin(a), 0.02 + 0.04 * math.cos(a))) for a in np.linspace(0, 2 * math.pi, 32, endpoint=False)]
-    B.tube(ring, 0.15 * HS, FUR, segs=10, closed=True, wobble=0.14)
-    B.sphere(curve[-1] + Vector((0.0, -0.06, -0.12)) * HS, 0.2 * HS, FUR, wobble=0.1)
+    B.tube(curve, [(0.44 * (1 - i / (n - 1)) ** 0.9 + 0.05) * HS * HK for i in range(n)], RED, segs=18)
+    ring = [base + Vector((0.47 * HS * HK * math.cos(a), 0.47 * HS * HK * math.sin(a), 0.02 + 0.04 * math.cos(a))) for a in np.linspace(0, 2 * math.pi, 32, endpoint=False)]
+    B.tube(ring, 0.15 * HS * HK, FUR, segs=10, closed=True, wobble=0.14)
+    tip = 0.4 if os.environ.get("HAT_TIP") else 1.0
+    B.sphere(curve[-1] + Vector((0.0, -0.06, -0.12)) * HS * tip, 0.2 * HS * HK, FUR, wobble=0.1)
     return {RED: ("cloth", hexc("C21F1D")), FUR: ("fur", hexc("F7F7F4"))}
 
 
