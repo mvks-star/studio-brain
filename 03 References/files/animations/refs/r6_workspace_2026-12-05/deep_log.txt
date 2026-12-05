@@ -1,0 +1,104 @@
+﻿walk#1 Walk1 [by haynob]     peaks {'Torso': 1.85, 'Head': 1.75, 'Right Arm': 1.733, 'Left Arm': 1.733, 'Right Leg': 2.25, 'Left Leg': 2.783} fast=0.66 pk/mean=1.6 settle=None
+     contact_R_front {'t': 0.5, 'torso_y': -0.03, 'torso_pitch': 2.1, 'torso_yaw': -2.5, 'torso_roll': -1.4, 'head_yaw': -0.0, 'head_pitch': -2.6, 'right_arm_fwd': -10.4, 'left_arm_fwd': 26.0, 'right_arm_out': 4.7, 'left_arm_out': 5.6, 'right_leg_fwd': 22.1, 'left_leg_fwd': -29.5}
+     contact_L_front {'t': 0.0, 'torso_y': -0.03, 'torso_pitch': 2.1, 'torso_yaw': 2.5, 'torso_roll': 1.4, 'head_yaw': -0.0, 'head_pitch': -2.6, 'right_arm_fwd': 26.0, 'left_arm_fwd': -10.4, 'right_arm_out': 5.6, 'left_arm_out': 4.7, 'right_leg_fwd': -29.5, 'left_leg_fwd': 22.1}
+     passing {'t': 1.783, 'torso_y': 0.08, 'torso_pitch': 3.3, 'torso_yaw': 0.4, 'torso_roll': -0.6, 'head_yaw': -0.0, 'head_pitch': -2.6, 'right_arm_fwd': 11.9, 'left_arm_fwd': 4.3, 'right_arm_out': 1.4, 'left_arm_out': 3.8, 'right_leg_fwd': -8.8, 'left_leg_fwd': -8.7}
+     lowest 0.0 highest 0.233
+walk#2 Walk2 [by emm1gar]    peaks {'Torso': 0.267, 'Head': 0.767, 'Right Arm': 0.883, 'Left Arm': 0.167, 'Right Leg': 0.4, 'Left Leg': 0.867} fast=0.89 pk/mean=1.3 settle=None
+     contact_R_front {'t': 0.467, 'torso_y': 0.0, 'torso_pitch': 4.9, 'torso_yaw': -3.2, 'torso_roll': -0.3, 'head_yaw': 0.8, 'head_pitch': -0.0, 'right_arm_fwd': -34.5, 'left_arm_fwd': 34.5, 'right_arm_out': -5.1, 'left_arm_out': -2.5, 'right_leg_fwd': 23.4, 'left_leg_fwd': -50.3}
+     contact_L_front {'t': 0.0, 'torso_y': 0.0, 'torso_pitch': 4.9, 'torso_yaw': 3.2, 'torso_roll': 0.3, 'head_yaw': -3.8, 'head_pitch': 0.0, 'right_arm_fwd': 32.0, 'left_arm_fwd': -38.3, 'right_arm_out': -8.5, 'left_arm_out': 1.1, 'right_leg_fwd': -50.3, 'left_leg_fwd': 23.4}
+     passing {'t': 0.3, 'torso_y': 0.11, 'torso_pitch': 4.9, 'torso_yaw': -3.2, 'torso_roll': -0.1, 'head_yaw': 2.6, 'head_pitch': -0.0, 'right_arm_fwd': -23.7, 'left_arm_fwd': 18.2, 'right_arm_out': 4.2, 'left_arm_out': 4.7, 'right_leg_fwd': -17.4, 'left_leg_fwd': -17.2}
+     lowest 0.0 highest 0.233
+walk#3 Walk3 [by Gusthavuo77 peaks {'Torso': 0.583, 'Head': 0.15, 'Right Arm': 0.717, 'Left Arm': 0.283, 'Right Leg': 0.8, 'Left Leg': 0.367} fast=0.83 pk/mean=1.4 settle=None
+     contact_R_front {'t': 0.05, 'torso_y': -0.16, 'torso_pitch': 6.9, 'torso_yaw': -3.4, 'torso_roll': -0.1, 'head_yaw': 2.9, 'head_pitch': 3.0, 'right_arm_fwd': -24.4, 'left_arm_fwd': 10.6, 'right_arm_out': 8.1, 'left_arm_out': 3.4, 'right_leg_fwd': 22.4, 'left_leg_fwd': -33.9}
+     contact_L_front {'t': 0.483, 'torso_y': -0.16, 'torso_pitch': 6.9, 'torso_yaw': 3.4, 'torso_roll': 0.1, 'head_yaw': -1.9, 'head_pitch': 3.0, 'right_arm_fwd': 10.6, 'left_arm_fwd': -24.4, 'right_arm_out': 3.4, 'left_arm_out': 8.1, 'right_leg_fwd': -33.9, 'left_leg_fwd': 22.4}
+     passing {'t': 0.7, 'torso_y': -0.08, 'torso_pitch': 5.8, 'torso_yaw': -1.1, 'torso_roll': -0.0, 'head_yaw': 1.3, 'head_pitch': 4.1, 'right_arm_fwd': -0.8, 'left_arm_fwd': -9.8, 'right_arm_out': 9.6, 'left_arm_out': 9.6, 'right_leg_fwd': -16.7, 'left_leg_fwd': -15.0}
+     lowest 0.05 highest 0.233
+walk#4 Walk4 [by roblox_boi8 peaks {'Torso': 0.717, 'Head': 0.717, 'Right Arm': 0.417, 'Left Arm': 0.033, 'Right Leg': 0.433, 'Left Leg': 0.05} fast=0.63 pk/mean=1.9 settle=None
+     contact_R_front {'t': 0.567, 'torso_y': -0.31, 'torso_pitch': 8.3, 'torso_yaw': -4.4, 'torso_roll': 0.6, 'head_yaw': 4.3, 'head_pitch': -5.7, 'right_arm_fwd': -55.2, 'left_arm_fwd': 54.2, 'right_arm_out': 10.7, 'left_arm_out': 10.7, 'right_leg_fwd': 42.9, 'left_leg_fwd': -48.7}
+     contact_L_front {'t': 0.183, 'torso_y': -0.31, 'torso_pitch': 8.2, 'torso_yaw': 4.4, 'torso_roll': -0.6, 'head_yaw': -4.2, 'head_pitch': -5.5, 'right_arm_fwd': 54.2, 'left_arm_fwd': -55.1, 'right_arm_out': 10.7, 'left_arm_out': 10.7, 'right_leg_fwd': -48.5, 'left_leg_fwd': 43.0}
+     passing {'t': 0.017, 'torso_y': -0.18, 'torso_pitch': 4.9, 'torso_yaw': -2.3, 'torso_roll': -0.9, 'head_yaw': 2.2, 'head_pitch': -0.6, 'right_arm_fwd': 5.1, 'left_arm_fwd': -9.2, 'right_arm_out': 4.8, 'left_arm_out': 4.9, 'right_leg_fwd': -13.1, 'left_leg_fwd': -11.5}
+     lowest 0.2 highest 0.0
+combat#1 BlockingHitReaction peaks {'Torso': 0.067, 'Head': 0.033, 'Right Arm': 0.017, 'Left Arm': 0.067, 'Right Leg': 0.05, 'Left Leg': 0.017} fast=1.0 pk/mean=1.1 settle=None
+combat#2 Grip Victim         peaks {'Torso': 2.017, 'Head': 2.017, 'Right Arm': 2.017, 'Left Arm': 2.017, 'Right Leg': 2.017, 'Left Leg': 2.017} fast=0.02 pk/mean=19.7 settle=0.05
+combat#3 Dash D              peaks {'Torso': 0.017, 'Head': 0.017, 'Right Arm': 0.05, 'Left Arm': 0.05, 'Right Leg': 0.05, 'Left Leg': 0.05} fast=0.29 pk/mean=2.8 settle=0.133
+combat#4 Dash S              peaks {'Torso': 0.033, 'Head': 0.033, 'Right Arm': 0.05, 'Left Arm': 0.067, 'Right Leg': 0.05, 'Left Leg': 0.05} fast=0.35 pk/mean=2.5 settle=0.117
+combat#5 Dash W              peaks {'Torso': 0.033, 'Head': 0.033, 'Right Arm': 0.05, 'Left Arm': 0.05, 'Right Leg': 0.05, 'Left Leg': 0.05} fast=0.35 pk/mean=2.8 settle=0.1
+combat#6 Dash A              peaks {'Torso': 0.017, 'Head': 0.017, 'Right Arm': 0.05, 'Left Arm': 0.05, 'Right Leg': 0.05, 'Left Leg': 0.05} fast=0.29 pk/mean=2.8 settle=0.133
+combat#7 KnockedDownFlat     peaks {'Torso': 0.05, 'Head': 0.1, 'Right Arm': 0.117, 'Left Arm': 0.1, 'Right Leg': 0.117, 'Left Leg': 0.117} fast=0.03 pk/mean=13.6 settle=0.1
+combat#8 Walk                peaks {'Torso': 1.033, 'Head': 0.25, 'Right Arm': 0.233, 'Left Arm': 0.25, 'Right Leg': 0.45, 'Left Leg': 1.183} fast=0.79 pk/mean=1.4 settle=None
+     contact_R_front {'t': 0.667, 'torso_y': -0.07, 'torso_pitch': 4.3, 'torso_yaw': -12.5, 'torso_roll': -0.9, 'head_yaw': 12.1, 'head_pitch': 2.7, 'right_arm_fwd': -23.9, 'left_arm_fwd': 0.6, 'right_arm_out': 9.0, 'left_arm_out': -9.7, 'right_leg_fwd': 18.8, 'left_leg_fwd': -26.1}
+     contact_L_front {'t': 0.017, 'torso_y': -0.07, 'torso_pitch': 4.3, 'torso_yaw': 12.6, 'torso_roll': -0.5, 'head_yaw': -12.8, 'head_pitch': 2.9, 'right_arm_fwd': 24.9, 'left_arm_fwd': 7.4, 'right_arm_out': 2.6, 'left_arm_out': -7.0, 'right_leg_fwd': -26.2, 'left_leg_fwd': 18.8}
+     passing {'t': 0.417, 'torso_y': -0.08, 'torso_pitch': 6.4, 'torso_yaw': -4.8, 'torso_roll': -1.1, 'head_yaw': 5.9, 'head_pitch': 8.6, 'right_arm_fwd': -16.3, 'left_arm_fwd': 2.4, 'right_arm_out': 1.7, 'left_arm_out': -8.9, 'right_leg_fwd': -19.9, 'left_leg_fwd': -18.7}
+     lowest 0.883 highest 0.567
+combat#9 Unequip             peaks {'Torso': 0.0, 'Head': 0.0, 'Right Arm': 0.017, 'Left Arm': 0.017, 'Right Leg': 0.0, 'Left Leg': 0.0} fast=1.0 pk/mean=1.1 settle=None
+combat#10 DownSlam           peaks {'Torso': 0.083, 'Head': 0.117, 'Right Arm': 0.217, 'Left Arm': 0.233, 'Right Leg': 0.217, 'Left Leg': 0.283} fast=0.44 pk/mean=2.0 settle=0.6
+combat#12 Parryed            peaks {'Torso': 0.95, 'Head': 0.05, 'Right Arm': 0.083, 'Left Arm': 0.15, 'Right Leg': 0.05, 'Left Leg': 0.05} fast=0.35 pk/mean=3.0 settle=0.433
+combat#13 HitReaction1       peaks {'Torso': 0.1, 'Head': 0.117, 'Right Arm': 0.133, 'Left Arm': 0.083, 'Right Leg': 0.1, 'Left Leg': 0.1} fast=0.19 pk/mean=3.0 settle=0.267
+combat#16 HitReaction2       peaks {'Torso': 0.1, 'Head': 0.117, 'Right Arm': 0.083, 'Left Arm': 0.133, 'Right Leg': 0.1, 'Left Leg': 0.1} fast=0.17 pk/mean=3.3 settle=0.267
+combat#18 Blockbroken        peaks {'Torso': 0.883, 'Head': 0.217, 'Right Arm': 1.217, 'Left Arm': 1.733, 'Right Leg': 1.717, 'Left Leg': 2.183} fast=0.75 pk/mean=1.4 settle=None
+     contact_R_front {'t': 1.6, 'torso_y': -0.52, 'torso_pitch': 17.6, 'torso_yaw': -1.5, 'torso_roll': -2.4, 'head_yaw': -0.9, 'head_pitch': 0.1, 'right_arm_fwd': 4.9, 'left_arm_fwd': 9.8, 'right_arm_out': 1.3, 'left_arm_out': 1.3, 'right_leg_fwd': -5.7, 'left_leg_fwd': -14.8}
+     contact_L_front {'t': 0.317, 'torso_y': -0.47, 'torso_pitch': -13.0, 'torso_yaw': -6.2, 'torso_roll': -2.4, 'head_yaw': -0.9, 'head_pitch': 0.1, 'right_arm_fwd': -2.2, 'left_arm_fwd': 0.4, 'right_arm_out': 3.8, 'left_arm_out': 5.6, 'right_leg_fwd': -0.9, 'left_leg_fwd': 4.9}
+     passing {'t': 0.767, 'torso_y': -0.52, 'torso_pitch': -7.7, 'torso_yaw': -4.0, 'torso_roll': 3.9, 'head_yaw': -0.9, 'head_pitch': 0.1, 'right_arm_fwd': -7.7, 'left_arm_fwd': 3.5, 'right_arm_out': 4.7, 'left_arm_out': 3.2, 'right_leg_fwd': 3.8, 'left_leg_fwd': 3.9}
+     lowest 0.533 highest 0.0
+combat#19 Block              peaks {'Torso': 0.0, 'Head': 0.067, 'Right Arm': 0.0, 'Left Arm': 0.0, 'Right Leg': 0.0, 'Left Leg': 0.067} fast=0.73 pk/mean=1.4 settle=None
+     contact_R_front {'t': 0.0, 'torso_y': -0.02, 'torso_pitch': 0.8, 'torso_yaw': 0.0, 'torso_roll': -0.0, 'head_yaw': 0.0, 'head_pitch': 10.1, 'right_arm_fwd': -179.5, 'left_arm_fwd': -177.3, 'right_arm_out': -169.4, 'left_arm_out': -164.9, 'right_leg_fwd': -0.8, 'left_leg_fwd': -0.8}
+     contact_L_front {'t': 0.033, 'torso_y': -0.02, 'torso_pitch': 0.8, 'torso_yaw': 0.0, 'torso_roll': 0.0, 'head_yaw': 0.0, 'head_pitch': 10.1, 'right_arm_fwd': -179.5, 'left_arm_fwd': -177.3, 'right_arm_out': -169.4, 'left_arm_out': -164.9, 'right_leg_fwd': -0.8, 'left_leg_fwd': -0.8}
+     passing {'t': 0.033, 'torso_y': -0.02, 'torso_pitch': 0.8, 'torso_yaw': 0.0, 'torso_roll': 0.0, 'head_yaw': 0.0, 'head_pitch': 10.1, 'right_arm_fwd': -179.5, 'left_arm_fwd': -177.3, 'right_arm_out': -169.4, 'left_arm_out': -164.9, 'right_leg_fwd': -0.8, 'left_leg_fwd': -0.8}
+     lowest 0.0 highest 0.0
+combat#20 Uptilt             peaks {'Torso': 0.383, 'Head': 0.367, 'Right Arm': 0.05, 'Left Arm': 0.617, 'Right Leg': 0.433, 'Left Leg': 0.4} fast=0.15 pk/mean=3.2 settle=0.567
+combat#21 Combat5            peaks {'Torso': 0.083, 'Head': 0.083, 'Right Arm': 0.1, 'Left Arm': 0.083, 'Right Leg': 0.117, 'Left Leg': 0.167} fast=0.16 pk/mean=3.0 settle=0.65
+combat#22 Combat4            peaks {'Torso': 0.017, 'Head': 0.017, 'Right Arm': 0.017, 'Left Arm': 0.233, 'Right Leg': 0.2, 'Left Leg': 0.017} fast=0.32 pk/mean=3.5 settle=0.317
+combat#23 Combat1            peaks {'Torso': 0.2, 'Head': 0.2, 'Right Arm': 0.133, 'Left Arm': 0.117, 'Right Leg': 0.2, 'Left Leg': 0.183} fast=0.31 pk/mean=3.8 settle=0.083
+combat#24 Combat2            peaks {'Torso': 0.267, 'Head': 0.283, 'Right Arm': 0.15, 'Left Arm': 0.283, 'Right Leg': 0.267, 'Left Leg': 0.267} fast=0.15 pk/mean=4.7 settle=0.1
+combat#25 Combat3            peaks {'Torso': 0.25, 'Head': 0.25, 'Right Arm': 0.083, 'Left Arm': 0.083, 'Right Leg': 0.25, 'Left Leg': 0.233} fast=0.14 pk/mean=5.1 settle=0.1
+combat#30 Run                peaks {'Torso': 0.4, 'Head': 0.4, 'Right Arm': 0.133, 'Left Arm': 0.1, 'Right Leg': 0.4, 'Left Leg': 0.1} fast=0.72 pk/mean=1.4 settle=None
+     contact_R_front {'t': 0.0, 'torso_y': -0.37, 'torso_pitch': 27.9, 'torso_yaw': -26.5, 'torso_roll': -2.0, 'head_yaw': 23.9, 'head_pitch': -9.6, 'right_arm_fwd': -77.1, 'left_arm_fwd': 107.5, 'right_arm_out': 41.5, 'left_arm_out': -104.6, 'right_leg_fwd': 31.9, 'left_leg_fwd': -97.9}
+     contact_L_front {'t': 0.267, 'torso_y': -0.37, 'torso_pitch': 27.9, 'torso_yaw': 26.5, 'torso_roll': 2.0, 'head_yaw': -23.9, 'head_pitch': -9.6, 'right_arm_fwd': 120.8, 'left_arm_fwd': -87.3, 'right_arm_out': -110.3, 'left_arm_out': -74.9, 'right_leg_fwd': -103.1, 'left_leg_fwd': 27.6}
+     passing {'t': 0.15, 'torso_y': -0.32, 'torso_pitch': 26.2, 'torso_yaw': 4.9, 'torso_roll': 0.3, 'head_yaw': -4.4, 'head_pitch': -4.1, 'right_arm_fwd': 25.2, 'left_arm_fwd': 10.7, 'right_arm_out': 14.8, 'left_arm_out': 34.8, 'right_leg_fwd': -35.2, 'left_leg_fwd': -36.7}
+     lowest 0.333 highest 0.2
+combat#31 Knocked Walk       peaks {'Torso': 0.767, 'Head': 1.0, 'Right Arm': 0.9, 'Left Arm': 0.617, 'Right Leg': 0.083, 'Left Leg': 0.1} fast=0.54 pk/mean=1.9 settle=None
+     contact_R_front {'t': 0.183, 'torso_y': -2.14, 'torso_pitch': -75.2, 'torso_yaw': 61.6, 'torso_roll': -10.1, 'head_yaw': -15.9, 'head_pitch': 63.4, 'right_arm_fwd': 52.5, 'left_arm_fwd': 121.7, 'right_arm_out': 61.2, 'left_arm_out': 105.9, 'right_leg_fwd': 66.5, 'left_leg_fwd': 79.7}
+     contact_L_front {'t': 0.917, 'torso_y': -2.05, 'torso_pitch': -72.1, 'torso_yaw': 60.5, 'torso_roll': -2.8, 'head_yaw': -9.5, 'head_pitch': 67.0, 'right_arm_fwd': 38.7, 'left_arm_fwd': 34.2, 'right_arm_out': 64.3, 'left_arm_out': 79.7, 'right_leg_fwd': 34.9, 'left_leg_fwd': 74.1}
+     passing {'t': 0.183, 'torso_y': -2.14, 'torso_pitch': -75.2, 'torso_yaw': 61.6, 'torso_roll': -10.1, 'head_yaw': -15.9, 'head_pitch': 63.4, 'right_arm_fwd': 52.5, 'left_arm_fwd': 121.7, 'right_arm_out': 61.2, 'left_arm_out': 105.9, 'right_leg_fwd': 66.5, 'left_leg_fwd': 79.7}
+     lowest 0.383 highest 0.933
+combat#32 Knocked idle       peaks {'Torso': 0.667, 'Head': 1.933, 'Right Arm': 0.433, 'Left Arm': 1.583, 'Right Leg': 0.683, 'Left Leg': 0.633} fast=0.74 pk/mean=1.4 settle=None
+     contact_R_front {'t': 0.1, 'torso_y': -2.08, 'torso_pitch': -76.7, 'torso_yaw': 63.9, 'torso_roll': -10.9, 'head_yaw': -17.8, 'head_pitch': 61.5, 'right_arm_fwd': 58.5, 'left_arm_fwd': 98.7, 'right_arm_out': 61.8, 'left_arm_out': 92.9, 'right_leg_fwd': 45.8, 'left_leg_fwd': 74.5}
+     contact_L_front {'t': 1.067, 'torso_y': -2.08, 'torso_pitch': -71.2, 'torso_yaw': 54.9, 'torso_roll': -7.8, 'head_yaw': -17.8, 'head_pitch': 60.6, 'right_arm_fwd': 55.0, 'left_arm_fwd': 91.1, 'right_arm_out': 58.2, 'left_arm_out': 90.3, 'right_leg_fwd': 48.3, 'left_leg_fwd': 81.0}
+     passing {'t': 0.1, 'torso_y': -2.08, 'torso_pitch': -76.7, 'torso_yaw': 63.9, 'torso_roll': -10.9, 'head_yaw': -17.8, 'head_pitch': 61.5, 'right_arm_fwd': 58.5, 'left_arm_fwd': 98.7, 'right_arm_out': 61.8, 'left_arm_out': 92.9, 'right_leg_fwd': 45.8, 'left_leg_fwd': 74.5}
+     lowest 0.6 highest 1.483
+combat#33 Landed             peaks {'Torso': 0.167, 'Head': 0.333, 'Right Arm': 0.067, 'Left Arm': 0.083, 'Right Leg': 0.017, 'Left Leg': 0.083} fast=0.24 pk/mean=2.7 settle=0.133
+combat#34 WallRun Left       peaks {'Torso': 0.533, 'Head': 0.167, 'Right Arm': 0.183, 'Left Arm': 0.083, 'Right Leg': 0.533, 'Left Leg': 0.2} fast=0.59 pk/mean=1.8 settle=None
+     contact_R_front {'t': 0.0, 'torso_y': 0.11, 'torso_pitch': 36.4, 'torso_yaw': 18.8, 'torso_roll': -40.4, 'head_yaw': -2.6, 'head_pitch': -16.1, 'right_arm_fwd': -100.3, 'left_arm_fwd': 137.4, 'right_arm_out': -133.8, 'left_arm_out': 143.4, 'right_leg_fwd': 36.2, 'left_leg_fwd': -83.4}
+     contact_L_front {'t': 0.283, 'torso_y': 0.12, 'torso_pitch': 41.5, 'torso_yaw': 21.2, 'torso_roll': -45.6, 'head_yaw': -5.7, 'head_pitch': -16.9, 'right_arm_fwd': 97.8, 'left_arm_fwd': 141.6, 'right_arm_out': -119.8, 'left_arm_out': 140.4, 'right_leg_fwd': -93.6, 'left_leg_fwd': 38.0}
+     passing {'t': 0.15, 'torso_y': 0.21, 'torso_pitch': 38.1, 'torso_yaw': 21.7, 'torso_roll': -43.2, 'head_yaw': -4.2, 'head_pitch': -16.6, 'right_arm_fwd': -25.4, 'left_arm_fwd': 139.3, 'right_arm_out': -14.9, 'left_arm_out': 139.5, 'right_leg_fwd': -58.3, 'left_leg_fwd': -59.9}
+     lowest 0.0 highest 0.45
+combat#35 Revive             peaks {'Torso': 0.0, 'Head': 0.0, 'Right Arm': 0.0, 'Left Arm': 0.0, 'Right Leg': 0.0, 'Left Leg': 0.0} fast=0.0 pk/mean=0.0 settle=None
+combat#36 Ledge Climb        peaks {'Torso': 0.6, 'Head': 0.583, 'Right Arm': 0.2, 'Left Arm': 0.217, 'Right Leg': 0.917, 'Left Leg': 0.6} fast=0.54 pk/mean=1.7 settle=None
+combat#37 WallRun Right      peaks {'Torso': 0.083, 'Head': 0.467, 'Right Arm': 0.083, 'Left Arm': 0.167, 'Right Leg': 0.533, 'Left Leg': 0.233} fast=0.68 pk/mean=1.5 settle=None
+     contact_R_front {'t': 0.0, 'torso_y': 0.11, 'torso_pitch': 36.4, 'torso_yaw': -18.8, 'torso_roll': 40.4, 'head_yaw': 2.6, 'head_pitch': -16.1, 'right_arm_fwd': 172.6, 'left_arm_fwd': 88.3, 'right_arm_out': 147.3, 'left_arm_out': 21.3, 'right_leg_fwd': 34.0, 'left_leg_fwd': -89.6}
+     contact_L_front {'t': 0.317, 'torso_y': 0.14, 'torso_pitch': 41.6, 'torso_yaw': -21.2, 'torso_roll': 45.7, 'head_yaw': 5.7, 'head_pitch': -16.9, 'right_arm_fwd': 171.0, 'left_arm_fwd': -82.2, 'right_arm_out': 144.1, 'left_arm_out': -55.9, 'right_leg_fwd': -63.7, 'left_leg_fwd': 40.5}
+     passing {'t': 0.2, 'torso_y': 0.16, 'torso_pitch': 43.8, 'torso_yaw': -25.9, 'torso_roll': 43.8, 'head_yaw': 4.8, 'head_pitch': -16.7, 'right_arm_fwd': 174.3, 'left_arm_fwd': -40.7, 'right_arm_out': 141.4, 'left_arm_out': -11.7, 'right_leg_fwd': -41.9, 'left_leg_fwd': -45.6}
+     lowest 0.0 highest 0.467
+combat#38 Ledge Hang         peaks {'Torso': 0.217, 'Head': 0.083, 'Right Arm': 0.217, 'Left Arm': 0.217, 'Right Leg': 0.133, 'Left Leg': 0.133} fast=0.22 pk/mean=4.0 settle=0.433
+combat#39 Grip               peaks {'Torso': 2.017, 'Head': 2.017, 'Right Arm': 2.017, 'Left Arm': 0.267, 'Right Leg': 2.017, 'Left Leg': 2.017} fast=0.03 pk/mean=13.6 settle=0.15
+combat#40 Combat1            peaks {'Torso': 0.283, 'Head': 0.3, 'Right Arm': 0.333, 'Left Arm': 0.3, 'Right Leg': 0.483, 'Left Leg': 0.483} fast=0.16 pk/mean=4.9 settle=0.1
+combat#43 Combat2            peaks {'Torso': 0.267, 'Head': 0.267, 'Right Arm': 0.433, 'Left Arm': 0.367, 'Right Leg': 0.433, 'Left Leg': 0.433} fast=0.25 pk/mean=2.8 settle=None
+combat#45 Combat5            peaks {'Torso': 0.367, 'Head': 0.1, 'Right Arm': 0.15, 'Left Arm': 0.1, 'Right Leg': 0.017, 'Left Leg': 0.017} fast=0.19 pk/mean=3.9 settle=0.133
+combat#52 Block              peaks {'Torso': 0.0, 'Head': 0.0, 'Right Arm': 0.0, 'Left Arm': 0.0, 'Right Leg': 0.0, 'Left Leg': 0.0} fast=0.0 pk/mean=0.0 settle=None
+     contact_R_front {'t': 0.017, 'torso_y': -0.31, 'torso_pitch': -20.0, 'torso_yaw': 0.0, 'torso_roll': 0.0, 'head_yaw': 0.0, 'head_pitch': 28.3, 'right_arm_fwd': 122.8, 'left_arm_fwd': 107.9, 'right_arm_out': 138.9, 'left_arm_out': 141.6, 'right_leg_fwd': -12.3, 'left_leg_fwd': 20.0}
+     contact_L_front {'t': 0.0, 'torso_y': -0.31, 'torso_pitch': -20.0, 'torso_yaw': 0.0, 'torso_roll': -0.0, 'head_yaw': 0.0, 'head_pitch': 28.3, 'right_arm_fwd': 122.8, 'left_arm_fwd': 107.9, 'right_arm_out': 138.9, 'left_arm_out': 141.6, 'right_leg_fwd': -12.3, 'left_leg_fwd': 20.0}
+     passing {'t': 0.017, 'torso_y': -0.31, 'torso_pitch': -20.0, 'torso_yaw': 0.0, 'torso_roll': 0.0, 'head_yaw': 0.0, 'head_pitch': 28.3, 'right_arm_fwd': 122.8, 'left_arm_fwd': 107.9, 'right_arm_out': 138.9, 'left_arm_out': 141.6, 'right_leg_fwd': -12.3, 'left_leg_fwd': 20.0}
+     lowest 0.0 highest 0.0
+combat#58 Clash2             peaks {'Torso': 0.117, 'Head': 0.117, 'Right Arm': 0.067, 'Left Arm': 0.067, 'Right Leg': 0.2, 'Left Leg': 0.2} fast=0.26 pk/mean=3.4 settle=0.25
+combat#59 Clash1             peaks {'Torso': 0.1, 'Head': 0.1, 'Right Arm': 0.067, 'Left Arm': 0.05, 'Right Leg': 0.433, 'Left Leg': 0.433} fast=0.29 pk/mean=3.6 settle=0.167
+combat#60 Run                peaks {'Torso': 0.4, 'Head': 0.4, 'Right Arm': 0.217, 'Left Arm': 0.1, 'Right Leg': 0.4, 'Left Leg': 0.1} fast=0.78 pk/mean=1.4 settle=None
+     contact_R_front {'t': 0.0, 'torso_y': -0.37, 'torso_pitch': 27.9, 'torso_yaw': -26.5, 'torso_roll': -2.0, 'head_yaw': 23.9, 'head_pitch': -9.6, 'right_arm_fwd': -77.3, 'left_arm_fwd': 107.5, 'right_arm_out': 33.1, 'left_arm_out': -104.6, 'right_leg_fwd': 31.9, 'left_leg_fwd': -97.9}
+     contact_L_front {'t': 0.267, 'torso_y': -0.37, 'torso_pitch': 27.9, 'torso_yaw': 26.5, 'torso_roll': 2.0, 'head_yaw': -23.9, 'head_pitch': -9.6, 'right_arm_fwd': -60.2, 'left_arm_fwd': -87.3, 'right_arm_out': 61.9, 'left_arm_out': -74.9, 'right_leg_fwd': -103.1, 'left_leg_fwd': 27.6}
+     passing {'t': 0.15, 'torso_y': -0.32, 'torso_pitch': 26.2, 'torso_yaw': 4.9, 'torso_roll': 0.3, 'head_yaw': -4.4, 'head_pitch': -4.1, 'right_arm_fwd': -68.9, 'left_arm_fwd': 10.7, 'right_arm_out': 57.9, 'left_arm_out': 34.8, 'right_leg_fwd': -35.2, 'left_leg_fwd': -36.7}
+     lowest 0.333 highest 0.2
+combat#61 Idle               peaks {'Torso': 0.383, 'Head': 1.55, 'Right Arm': 1.633, 'Left Arm': 1.517, 'Right Leg': 1.183, 'Left Leg': 1.233} fast=0.83 pk/mean=1.5 settle=None
+     contact_R_front {'t': 0.117, 'torso_y': -0.07, 'torso_pitch': 1.1, 'torso_yaw': 2.1, 'torso_roll': 0.1, 'head_yaw': -3.1, 'head_pitch': 2.2, 'right_arm_fwd': -1.1, 'left_arm_fwd': 6.7, 'right_arm_out': 4.8, 'left_arm_out': -9.4, 'right_leg_fwd': -0.5, 'left_leg_fwd': -0.6}
+     contact_L_front {'t': 0.817, 'torso_y': -0.05, 'torso_pitch': -0.8, 'torso_yaw': 2.1, 'torso_roll': 0.1, 'head_yaw': -2.8, 'head_pitch': 1.5, 'right_arm_fwd': -1.3, 'left_arm_fwd': 9.4, 'right_arm_out': 4.2, 'left_arm_out': -9.2, 'right_leg_fwd': -0.1, 'left_leg_fwd': 0.8}
+     passing {'t': 0.167, 'torso_y': -0.07, 'torso_pitch': 1.1, 'torso_yaw': 2.1, 'torso_roll': 0.1, 'head_yaw': -3.1, 'head_pitch': 2.3, 'right_arm_fwd': -0.8, 'left_arm_fwd': 6.6, 'right_arm_out': 4.6, 'left_arm_out': -9.4, 'right_leg_fwd': -0.6, 'left_leg_fwd': -0.6}
+     lowest 0.0 highest 0.783
+combat#62 Equip              peaks {'Torso': 0.0, 'Head': 0.0, 'Right Arm': 0.2, 'Left Arm': 0.083, 'Right Leg': 0.0, 'Left Leg': 0.0} fast=1.0 pk/mean=1.3 settle=None
