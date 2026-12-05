@@ -81,3 +81,7 @@ Still different:
 - the head is narrower at eye level (band 2: −12 px);
 - the hat/ears area is wider (band 1: +12 px);
 - the coat front: the ref has a white fur strip and red sleeves, ours shows a grey belly. That is paint, not silhouette.
+## Owner verdict 2026-12-05
+"The models come out terrible for a rat. There is some progress, but not what I wanted." The other three skins aren't checked yet.
+- **Conclusion:** deforming the base mesh plus primitive accessories (tubes, spheres) has hit its ceiling. The silhouette gate went up (0.866 → 0.914) but the look did not.
+- **Next time:** a different method, not more rounds. For example, a new rat mesh in Blender (sculpt or LPM) on the base rig, or proper hand-made accessories. Agree on the method with the owner first.
