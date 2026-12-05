@@ -1,0 +1,1 @@
+﻿- regions v2: v1 boxes included background rows and the rounded ends (sky vs game scene), tightened to the bar interior
