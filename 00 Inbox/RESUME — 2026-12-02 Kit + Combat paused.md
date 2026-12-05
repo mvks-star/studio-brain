@@ -25,7 +25,7 @@ updated: 2026-12-02
 - Studio MCP: локальный сервер = каждое окно свой studio_id (сервер datamodel "Server", игроки "Client"). Если окно Studio не на экране — снимки чёрные/таймаут.
 
 ## Бой (пауза) — где что
-- План/разбор: [[Combat Port Plan (SKATER)]]. Код в ките: `Kit/CombatConfig`, `Services/Combat` (+`Damage`, `Ragdoll`), `Modules/Combat`, `Modules/CombatCamera`. Проверено: удар 13, блок спереди/сзади, атакующий манекен, смерть → рэгдолл → респавн, VFX; руки 1-го лица — отдельная модель у камеры (баг SKATER исправлен).
+- План боя удалён владельцем 5.12 (бой убран из плана). Код в ките: `Kit/CombatConfig`, `Services/Combat` (+`Damage`, `Ragdoll`), `Modules/Combat`, `Modules/CombatCamera`. Проверено: удар 13, блок спереди/сзади, атакующий манекен, смерть → рэгдолл → респавн, VFX; руки 1-го лица — отдельная модель у камеры (баг SKATER исправлен).
 - Анимации 3-го лица R15 v1 (перенос по направлениям) — владельцу **не понравились**. Инструмент `roblox-animation/scripts/retarget_r6_r15.luau`, стиль SKATER `roblox-animation/references/skater-fight-style.md`, видео `03 References/files/animations/out/Fist_*`. Пистолет не начат.
 - Анимации для живой игры никогда не публиковались (временные id работают только в Studio).
 

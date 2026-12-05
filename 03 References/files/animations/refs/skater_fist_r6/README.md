@@ -6,7 +6,7 @@ updated: 2026-12-02
 ---
 # SKATER fist combat animations (R6 source keys)
 
-Reference for the kit's R15 fist combat (see [[Combat Port Plan (SKATER)]]). Source: SKATER STUDIOS "First-Person Fist Combat System" (`03 References/files/skater/First-Person Fist Combat System.rbxl`, `workspace.Animations` → `AnimSaves`). Copied into Ragdoll Sledding `ServerStorage.SkaterAnimations` (owner, 2.12).
+Reference for the kit's R15 fist combat (the combat port plan was dropped by the owner on 2026-12-05). Source: SKATER STUDIOS "First-Person Fist Combat System" (`03 References/files/skater/First-Person Fist Combat System.rbxl`, `workspace.Animations` → `AnimSaves`). Copied into Ragdoll Sledding `ServerStorage.SkaterAnimations` (owner, 2.12).
 
 What was looked at: every KeyframeSequence read through Studio MCP (keys, times, markers, easing, pose rotations). Style and numbers: skill `roblox-animation/references/skater-fight-style.md`.
 
