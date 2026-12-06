@@ -79,28 +79,62 @@ def insets(el):
     al = el[:, :, 3].astype(np.float32); c = el[:, :, :3].astype(np.float32)
     h, w = al.shape
     prem = c * (al[..., None] / 255.0)
-    # reference profile = median of the middle half (texture/noise averages out); a line is "edge" when it
-    # differs from that profile clearly more than the middle lines do
-    midc = np.median(prem[:, w // 4: 3 * w // 4], axis=1); midr = np.median(prem[h // 4: 3 * h // 4], axis=0)
-    coldiff = np.abs(prem - midc[:, None, :]).mean(axis=(0, 2))  # per column
-    rowdiff = np.abs(prem - midr[None, :, :]).mean(axis=(1, 2))  # per row
-    tc = max(4.0, 1.6 * np.percentile(coldiff[w // 4: 3 * w // 4], 95))
-    tr = max(4.0, 1.6 * np.percentile(rowdiff[h // 4: 3 * h // 4], 95))
-    def last_bad(d, rng, thr):
-        lb = None
-        for i in rng:
-            if d[i] > thr: lb = i
-        return lb
-    lb = last_bad(coldiff, range(0, w // 2), tc); rb = last_bad(coldiff, range(w - 1, w // 2, -1), tc)
-    tb = last_bad(rowdiff, range(0, h // 2), tr); bb = last_bad(rowdiff, range(h - 1, h // 2, -1), tr)
-    L = (lb + 1 if lb is not None else 0) + 2; R = (w - rb if rb is not None else 0) + 2
-    T = (tb + 1 if tb is not None else 0) + 2; B = (h - bb if bb is not None else 0) + 2
-    ok = L + R < w - 2 and T + B < h - 2
-    # border thickness: dark run from the left edge on the middle row
+    # The stretched centre must be uniform: take the LONGEST run of columns that all match the run's first
+    # column (blurred to ignore JPEG noise / fine texture). A diagonal gloss streak then stays in a fixed
+    # side part instead of being smeared. Rows the same way, inside that column run.
+    # border thickness: dark run from the left edge on the middle row (capped: an all-dark element)
     row = c[h // 2]; a_ = al[h // 2]; bt = 0
     for x in range(w):
         if a_[x] > 128 and row[x].max() < 70: bt += 1
         elif bt: break
+    bt = int(min(bt, 0.08 * min(w, h) + 2))
+    # Centre columns: skip the border + bevel, and skip a bright gloss STREAK (diagonal slash) so it stays in a
+    # fixed side part instead of being smeared; the centre = the longest streak-free run.
+    lum = (c * (al[..., None] / 255.0)).mean(axis=2)
+    top = lum[int(h * 0.15): int(h * 0.6)]
+    bcol = top.mean(axis=0)
+    pad = max(2 * bt, int(0.03 * w))
+    inner = np.arange(pad, w - pad)
+    base = np.median(bcol[inner]) if len(inner) else 0
+    streak = bcol > base + 12
+    streak[:pad] = False; streak[w - pad:] = False
+    # a gloss streak is wide; thin bright lines (an inner ring's bevel) are not streaks
+    x = 0
+    while x < w:
+        if streak[x]:
+            e = x
+            while e < w and streak[e]: e += 1
+            if e - x < 0.04 * w: streak[x:e] = False
+            x = e
+        else: x += 1
+    streak = cv2.dilate(streak.astype(np.uint8)[None, :], np.ones((1, 15), np.uint8))[0].astype(bool)
+    best = (pad, pad); s = None
+    for x in list(inner) + [w - pad]:
+        good = x < w - pad and not streak[x]
+        if good and s is None: s = x
+        if not good and s is not None:
+            if x - s > best[1] - best[0]: best = (s, x)
+            s = None
+    cs, ce = best
+    rpad = max(2 * bt, int(0.22 * h))
+    rs, re_ = rpad, h - rpad
+    if not streak[inner].any():
+        # no gloss streak (dark panels, insets, slots with an inner ring): centre = the longest run of columns
+        # that match the run's first column, rows grown from the middle row the same way
+        sm = cv2.GaussianBlur(prem, (0, 0), 1.5)
+        cols = [sm[h // 5: h - h // 5, x] for x in range(w)]
+        bestc = (0, 0); s0 = 0
+        for i in range(1, w + 1):
+            if i == w or np.abs(cols[i] - cols[s0]).mean() > 5.0:
+                if i - s0 > bestc[1] - bestc[0]: bestc = (s0, i)
+                s0 = i
+        cs, ce = bestc
+        rows_ = [sm[y, cs:ce] for y in range(h)]
+        m = h // 2; rs, re_ = m, m + 1
+        while rs > 1 and np.abs(rows_[rs - 1] - rows_[m]).mean() <= 5.0: rs -= 1
+        while re_ < h - 1 and np.abs(rows_[re_] - rows_[m]).mean() <= 5.0: re_ += 1
+    L, R, T, B = cs, w - ce, rs, h - re_
+    ok = (ce - cs) >= max(4, 0.08 * w) and (re_ - rs) >= 2
     return ok, [int(L), int(T), int(w - R), int(h - B)], bt
 
 meta = {}

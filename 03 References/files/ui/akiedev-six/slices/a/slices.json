@@ -1,0 +1,222 @@
+{
+ "panel": {
+  "size": [
+   1024,
+   236
+  ],
+  "slice": true,
+  "SliceCenter": [
+   17,
+   14,
+   1010,
+   223
+  ],
+  "border_px": 7,
+  "box_on_sheet": [
+   439,
+   24,
+   1916,
+   440
+  ]
+ },
+ "header_green": {
+  "size": [
+   658,
+   150
+  ],
+  "slice": true,
+  "SliceCenter": [
+   400,
+   33,
+   636,
+   117
+  ],
+  "border_px": 11,
+  "box_on_sheet": [
+   34,
+   560,
+   654,
+   146
+  ]
+ },
+ "header_orange": {
+  "size": [
+   658,
+   150
+  ],
+  "slice": true,
+  "SliceCenter": [
+   381,
+   33,
+   638,
+   117
+  ],
+  "border_px": 10,
+  "box_on_sheet": [
+   711,
+   560,
+   654,
+   146
+  ]
+ },
+ "header_purple": {
+  "size": [
+   658,
+   150
+  ],
+  "slice": true,
+  "SliceCenter": [
+   380,
+   33,
+   638,
+   117
+  ],
+  "border_px": 10,
+  "box_on_sheet": [
+   1387,
+   560,
+   654,
+   146
+  ]
+ },
+ "header_blue": {
+  "size": [
+   658,
+   150
+  ],
+  "slice": true,
+  "SliceCenter": [
+   382,
+   33,
+   636,
+   117
+  ],
+  "border_px": 11,
+  "box_on_sheet": [
+   2064,
+   560,
+   654,
+   146
+  ]
+ },
+ "close_x": {
+  "size": [
+   304,
+   303
+  ],
+  "slice": true,
+  "SliceCenter": [
+   205,
+   66,
+   280,
+   237
+  ],
+  "border_px": 12,
+  "box_on_sheet": [
+   34,
+   797,
+   300,
+   299
+  ]
+ },
+ "inset_wide": {
+  "size": [
+   1024,
+   156
+  ],
+  "slice": true,
+  "SliceCenter": [
+   54,
+   42,
+   981,
+   113
+  ],
+  "border_px": 6,
+  "box_on_sheet": [
+   390,
+   797,
+   1973,
+   299
+  ]
+ },
+ "slot": {
+  "size": [
+   315,
+   303
+  ],
+  "slice": true,
+  "SliceCenter": [
+   53,
+   46,
+   263,
+   256
+  ],
+  "border_px": 12,
+  "box_on_sheet": [
+   2407,
+   797,
+   311,
+   299
+  ]
+ },
+ "bar_track": {
+  "size": [
+   1024,
+   108
+  ],
+  "slice": true,
+  "SliceCenter": [
+   30,
+   27,
+   995,
+   80
+  ],
+  "border_px": 10,
+  "box_on_sheet": [
+   35,
+   1186,
+   1342,
+   138
+  ]
+ },
+ "input": {
+  "size": [
+   1024,
+   241
+  ],
+  "slice": true,
+  "SliceCenter": [
+   42,
+   43,
+   977,
+   196
+  ],
+  "border_px": 9,
+  "box_on_sheet": [
+   1401,
+   1186,
+   1300,
+   303
+  ]
+ },
+ "bar_fill": {
+  "size": [
+   1024,
+   105
+  ],
+  "slice": true,
+  "SliceCenter": [
+   585,
+   23,
+   994,
+   82
+  ],
+  "border_px": 10,
+  "box_on_sheet": [
+   35,
+   1353,
+   1341,
+   135
+  ]
+ }
+}
