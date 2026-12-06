@@ -2,7 +2,7 @@
 type: workflow
 tags: [workflow, team, roles]
 status: active
-updated: 2026-11-19
+updated: 2026-12-06
 ---
 # Team (роли → скиллы)
 
@@ -29,5 +29,7 @@ updated: 2026-11-19
 | Маркетолог (тамбнейлы, видео, реклама) | [[Thumbnail Testing]], [[Launch Checklist]] | ⚠️ без скилла |
 
 **Каждый прогон учит скилл** (владелец 26.11): агенты читают скилл + уроки до работы, пишут `LESSONS.md` по ходу, продюсер сразу переносит уроки в скилл (`claude-setup/LEARNING.md`). 3D/Blender — через [[Codex Agent]] (Blender в фоне).
+
+**Гипотеза ❓ (6.12): VFX — на Sonnet.** Пост [[rodesignerai — Frost Lance (Claude Sonnet VFX)]]: «Claude Sonnet + RoDesigner сделали это ледяное копьё с одного промпта» (47.6K просмотров). Не проверено: что такое RoDesigner (поиск не нашёл), сравнение «без RoDesigner» в ответах закрыто логином. Проверка: одна и та же VFX-задача по скиллу [[roblox-vfx]] на Sonnet и на Opus → сравнить листом кадров (video-breakdown) и расходом лимита; если Sonnet не хуже — VFX-рутину отдавать Sonnet.
 
 **Дыры (❌)** закрываем по ходу игр: когда роль впервые понадобится в реальной игре — делаем для неё скилл из готовых практик, а не заранее.

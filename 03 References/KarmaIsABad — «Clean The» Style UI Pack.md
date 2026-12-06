@@ -8,7 +8,7 @@ platform: x
 ---
 # KarmaIsABad — «Clean The» Style UI Pack
 
-«"CLEAN THE" STYLE UI PACK: 10+ frames, 10+ HUD, custom icons, BONUS Upgrade Tree, $19.99 / 4 999 R$». Сделан «под» игру из [[Clean The Ballpit]]. Только референс. Хаб: [[X Posts 2026-12-06]]. Второй пост автора: [[KarmaIsABad — Steal a Pet UI]].
+«"CLEAN THE" STYLE UI PACK: 10+ frames, 10+ HUD, custom icons, BONUS Upgrade Tree, $19.99 / 4 999 R$». Сделан «под» игру из [[Clean The Ballpit]]. Только референс. Хаб: [[X Posts 2026-12-06]]. Второй пост автора: [[KarmaIsABad — Christmas UI Pack]].
 
 **Что смотрели:** видео 57.4 с, 1280×720 — 3 листа 1 fps, 18 окон кропом (≈0.77–1.0 от оригинала), HUD по частям, фазы попапа «PURCHASED!» шагом 50 мс. Файлы: `03 References/files/x-posts-2026-12-06/KarmaIsABad_2127663435412349040/`.
 

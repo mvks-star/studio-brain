@@ -24,3 +24,4 @@ updated: 2026-11-20
 | Дата | Что пришло | Куда легло |
 |---|---|---|
 | 2026-11-21 | 6 Discord-постов: мастер-промпт vault, R6-боёвка/Rovfx, low-poly самолёты (3 фото), low-poly skill enzo (2 фото), 7 GitHub-репо, video-breakdown Daniel | `00 Inbox/Discord — *`, файлы `00 Inbox/files/2026-11-21/`, план [[Next — Discord batch 2026-11-21]] |
+| 2026-12-06 | 31 пост X: UI-паки и окна, анимации GUI, иконки (Gvesster), VFX (miniansoti, Frost Lance, FlipFX), модели и карты | хаб [[X Posts 2026-12-06]], 28 заметок `03 References/` + `05 Sources/miniansoti — …`, файлы `03 References/files/x-posts-2026-12-06/` |
