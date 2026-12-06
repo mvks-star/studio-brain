@@ -34,27 +34,6 @@ source: "https://x.com/0xRhinoX/status/2127816264097636454 ; article https://x.c
 
   Сначала идёт одна глина без цвета, покраска только на этапе PAINT.
 
-## Что говорит сам автор: ответы под постом и его серия постов (факты, `rhino_conversation.json`, `rhino_recent_posts.txt`)
-- **«Статья ниже» — это курс.** Все посты серии (David, Санта, Гринч, снеговик, эльф, конфета) цитируют одну и ту же статью «How to Make Anything in 3D…». Отдельной статьи с промптами Санты нет.
-- Ответы автора под постом:
-  - «prompt one was basically "make santa" and it did exactly that»;
-  - про второй промпт: «mostly details. the shape barely moved, the running was the big jump», то есть промпт 2 добавил детали, промпт 3 — движение;
-  - «the model does have to follow the steps».
-- **Главная мысль серии: описывать, как предмет делают в жизни, шаг за шагом, в его материале.** Хороший результат каждый раз:
-  - конфета: «boiled the syrup, poured it on a slab, pulled it on a hook 3 times, laid the red stripes, twisted it 7.5 turns», пайплайн «boil, pull, stripe, twist, render»;
-  - стеклянный снеговик: «melted the glass with a torch, blew it, pulled the arms with tweezers, silvered it, painted the scarf», пайплайн «melt, blow, silver, paint, render»;
-  - шоколадный Санта: «poured the chocolate, cracked the mould, wrapped it in foil, then printed the beard», пайплайн «pour, set, wrap, print, render»;
-  - щелкунчик: «cut the log, carved the jaw hinge, sanded it, then painted»; «a nutcracker is literally a jaw. only one of them carved it»;
-  - пряник: «pressed a cookie cutter through the dough and trimmed 16 scraps. opus skipped the cookie part».
-- **Плохой результат каждый раз описан как сборка из примитивов:** «square santa robot», «a gingerbread man made of balls», «plastic toy with spike ears and ball hands», «three stacked snowballs», «pile of marble blobs with two pebble eyes».
-- **Хороший результат перечислен по узнаваемым чертам:**
-  - Санта: «rosy cheeks, gold buckle, boots, and he runs»;
-  - эльф: «curly hair, freckles, a fuzzy felt hat, striped socks»;
-  - Давид: «kept the curls, the frown, the straight nose and the tense neck».
-- На видео шкала этапов: `BLOCK-IN → FORMS → DETAIL → PAINT → RENDER`, операции с именами по частям.
-- Про стилизованные игровые модели (ответ автора): «Claude in Blender can lower the polys, simplify textures and match the toon shading to the og style. just keep the og rig and UVs or the models break in animations».
-- Один и тот же промпт на одной и той же модели в разные дни дал разное качество: эльф 4.11 $8 против 3.12 $19. Автор перезапускает одни промпты на каждой модели.
-
 ## Курс (факты, главное)
 1. **Цикл:** ты описываешь → Claude пишет Python → Blender строит и рендерит → Claude сравнивает с референсом, **максимум 3 круга** → ты «ок» → следующая часть.
 2. **Откуда берётся форма:**
@@ -108,10 +87,6 @@ Blender MCP, blender-skills (28 скиллов), build123d, Building Tools, Trip
 - `@el4cteo/blender-skills` ставится из npm. Полезные скрипты: `stress_poses.py`, `bind_mesh.py`, `rig_check.py`, `garment.py`, `groom.py` (hair cards), `toon_setup.py`, `qa_check.py`, `sculpt_ops.py`, `auto_retopo`.
 
 ## Выводы (наши)
-- **Промпт для Эмбер по методу автора — три слоя:**
-  1. «как это делают в жизни», в материале стиля: PSX-аниме персонаж = низкополигональная модель коробкой по рёбрам, волосы — вырезанные и согнутые полосы, текстура 256 px нарисована пикселями, тун-свет;
-  2. список узнаваемых черт, которые обязаны быть видны: сонные веки с толстой чёрной подводкой, острые нижние ресницы, рыжая колючая грива с тёмным низом, чокер с кольцом, полосатый лонгслив, ремень с пряжкой E и люверсами, цепь, широкие рваные штаны с заплатками, бахрома снизу, массивные ботинки;
-  3. движение: «и она двигается» — это и есть большой скачок из ответа автора.
 - Видео с Сантой опровергает тезис «персонаж из кода = робот», если работать **лепкой по этапам**: глина, именованные операции, покраска в конце. Это ближе к нашему [[image-to-sculpt]] и к SDF-сборке Эмбер v7, чем к примитивам.
 - В нашу работу с Эмбер переносим:
   - числа до геометрии (`parts.json`, `joints.json`);
