@@ -2,11 +2,11 @@
 type: code
 tags: [code, json]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/blender-image-to-3d/evals/evals.json"
-lines: 39
+lines: 40
 ---
-> Код из `rstudio-skills/blender-image-to-3d/evals/evals.json` (2026-11-20, 39 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/blender-image-to-3d/evals/evals.json` (2026-12-06, 62ff3a5, 40 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
 
 ```json
 {

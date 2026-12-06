@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Settings.luau"
-lines: 35
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Settings.luau"
+lines: 36
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Settings.luau` (2026-11-20, 35 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Settings.luau` (2026-12-06, 62ff3a5, 36 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 local ReplicatedStorage = game:GetService("ReplicatedStorage")

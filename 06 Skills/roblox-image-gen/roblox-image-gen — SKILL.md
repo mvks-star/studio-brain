@@ -2,11 +2,15 @@
 type: source
 tags: [snapshot, roblox-image-gen]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-image-gen/SKILL.md"
 ---
-> Снимок `rstudio-skills/roblox-image-gen/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-image-gen]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-image-gen/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-image-gen]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: roblox-image-gen
+description: Generate reference and concept images for Roblox work with Google Gemini image models (Nano Banana Pro first) - GUI screens and theme boards, icons, VFX textures, flipbooks and effect key frames, animation key-pose sheets, builds and props (orthographic views), skies, game thumbnails. Claude writes the prompt itself. Routes in order - Google AI Studio API key (switch models by quota), the user's Gemini account in a browser, ChatGPT as the last resort. Use whenever a task needs a picture that doesn't exist yet (a reference, concept, mood board, texture or icon), or the user asks to generate, draw or concept an asset. Pairs with roblox-ui-designer, roblox-vfx, roblox-map-builder, roblox-build-fx and roblox-cutscenes, which turn the image into the real thing.
+---
 
 # Roblox Image Gen (references, concepts, textures)
 
@@ -73,13 +77,38 @@ saturated gradients, stud texture"; Bright = "glossy navy panels, tinted outline
 low-poly = "flat-shaded low-poly, few large faces"; voxel = "voxel art, small cubes"; stud/LEGO-like =
 "toy brick style with round studs"; PSX = "PS1 low-res textures, vertex jitter look".
 
+## Icon style = Gvesster (owner rule, 6.12)
+
+Every generated icon (GPT, Gemini, any route) must look like the **Gvesster Studs Icon Pack** and the
+owner's other icon references, so that nobody can tell whether Gvesster or the AI made it. No own style:
+no other outline, no realism, no glossy photo gradients, no other perspective.
+
+**Style passport** (measured on the v6 sheet, vault note `Gvesster — иконки для генерации`):
+1. Silhouette: simple, chunky, toy proportions; front or slight 3/4; the object tilted a little.
+2. Two variants of each icon: (a) thick dark navy outline `#0d0f32`/`#03042e`, about 7-9 % of the icon width,
+   even, rounded joins; (b) the same icon without the outline. The free pack also has white-outline and flat white (for ImageColor3).
+3. Fill: flat cel shading in 3 tones (base, lighter top-left, darker bottom-right). No noise, no photo
+   gradients. Round or glossy objects get one white oval highlight top-left.
+4. Studs: raised rounded squares on big surfaces (lighter than the base, soft shadow), 3-5 per face,
+   following the shape. This is the signature detail.
+5. Shadow: soft grey semi-transparent drop shadow down-right (about 5 % of the size), no outline.
+6. Faces: yellow "noob" skin, round dark eyes with a white dot, blush, small smile.
+7. Palette: red `#d73850`/`#e0727c`, yellow `#e8c465`, green `#59b659`, blue `#61a6c3`, cream `#e7dba2`,
+   cold white `#e8f1f1` (snow and fur = white with a blue shadow).
+8. No text, centred, transparent background, one size across the set.
+
+**How:** attach 2-3 Gvesster icons of the same kind (`roblox-ui-designer/assets/icons/GvessterFreePack/`)
+as reference images with the prompt, and put the passport words in the Style clause.
+**Check "can't tell":** place the result next to those 2-3 icons. If the outline, fill, studs or shadow
+differ, redo it: never accept "close enough".
+
 ## Recipes
 
 | Need | Ask for | Then |
 |---|---|---|
 | **GUI theme** | A **theme board**, not a full screen: panel, header, 3 button states, tab, pill, progress bar, close button, palette strip, 16:9, front view | Take colours, edges and shapes into UIKit tokens (`roblox-ui-designer`). Text inside generated UI is often wrong: build real text in Studio. Layout still comes from the skill's UX rules |
 | **GUI screen mock** | One screen, flat front view, no device frame, big readable labels | Use as a layout/look reference only, then mock in Figma or build with UIKit |
-| **Icon** | One object, centred, 1:1, 3/4 view, thick dark outline, solid #00FF00 background, no text. For a set keep the same prompt and change only the object | Remove the background, trim, export 256 px, add the 3 variants (dark outline, white outline, white for tinting) like the Gvesster pack, hand the files to the owner to upload (`roblox-ui-designer/assets/icons/README.md`) |
+| **Icon** | One object, centred, 1:1, 3/4 view, **Gvesster style passport (section above) + 2-3 Gvesster icons attached**, solid #00FF00 background, no text. For a set keep the same prompt and change only the object | Remove the background, trim, export 256 px, add the 3 variants (dark outline, white outline, white for tinting) like the Gvesster pack, hand the files to the owner to upload (`roblox-ui-designer/assets/icons/README.md`) |
 | **VFX texture** | White/greyscale shape on pure black, centred, soft edges, no perspective, 1:1 | Check the edges fade to black, then use it in a ParticleEmitter/Beam (`roblox-vfx`) |
 | **VFX flipbook** | "4x4 grid of frames, same size, evenly spaced, <effect> from start to end", black background | Check that frames line up on the grid, then set the emitter's flipbook layout |
 | **Effect or event concept** | 3 key frames (start, peak, end), 16:9 | Turn into emitters, beams, lighting and sky with `roblox-vfx`; time it with `roblox-cutscenes` |
@@ -103,4 +132,4 @@ low-poly = "flat-shaded low-poly, few large faces"; voxel = "voxel art, small cu
 
 Rules from the owner's reviews, format "wrong → right". Add one line per correction.
 
-- (none yet)
+- Icon in the model's own style (realistic, glossy, thin outline) → Gvesster style passport + 2-3 Gvesster icons attached; redo until it can't be told apart (owner, 6.12).

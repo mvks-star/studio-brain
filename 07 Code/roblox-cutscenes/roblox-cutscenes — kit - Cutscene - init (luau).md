@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-cutscenes/kit/Cutscene/init.luau"
-lines: 86
+lines: 87
 ---
-> Код из `rstudio-skills/roblox-cutscenes/kit/Cutscene/init.luau` (2026-11-20, 86 строк). Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-cutscenes/kit/Cutscene/init.luau` (2026-12-06, 62ff3a5, 87 строк). Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[

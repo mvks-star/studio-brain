@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/scripts/i2s/fit.py"
-lines: 470
+lines: 471
 ---
-> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/fit.py` (2026-11-20, 470 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/fit.py` (2026-12-06, 62ff3a5, 471 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """Fit the volume to every map, one recorded pass at a time.

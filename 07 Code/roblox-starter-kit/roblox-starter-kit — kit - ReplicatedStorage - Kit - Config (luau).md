@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ReplicatedStorage/Kit/Config.luau"
-lines: 141
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/ReplicatedStorage/Kit/Config.luau"
+lines: 176
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ReplicatedStorage/Kit/Config.luau` (2026-11-20, 141 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/ReplicatedStorage/Kit/Config.luau` (2026-12-06, 62ff3a5, 176 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 local PLACEHOLDER = "rbxassetid://121789793513013"
@@ -31,6 +31,17 @@ Config.Data = {
 
 Config.FriendBonus = { PerFriend = 0.1, Max = 0.2 }
 
+Config.Admin = {
+	UserIds = {},
+	GroupId = 0,
+	MinRank = 254,
+	StudioAdmins = true,
+	Iris = "Modules.Iris",
+	Key = Enum.KeyCode.F2,
+	Command = "/admin",
+	LogSize = 50,
+}
+
 Config.Shop = {
 	Sword = { Name = "Sword", Currency = "Coins", Price = 100, Icon = PLACEHOLDER, Order = 1 },
 	Shield = { Name = "Shield", Currency = "Coins", Price = 250, Icon = PLACEHOLDER, Order = 2 },
@@ -50,6 +61,7 @@ Config.Products = {
 	Donate = { Id = 0, Name = "Donate", Donation = true },
 	Spins3 = { Id = 0, Name = "3 Spins", Reward = { Spins = 3 } },
 	Spins9 = { Id = 0, Name = "9 Spins", Reward = { Spins = 9 } },
+	QuestsSkip = { Id = 0, Name = "Complete All Quests" },
 }
 
 Config.Spin = {
@@ -96,6 +108,28 @@ Config.Playtime = {
 }
 
 Config.KitHud = true
+
+Config.HudButtons = { "Shop", "Daily", "Gifts", "Codes", "Social" }
+
+Config.Leaderboards = {
+	Folder = "Leaderboards",
+	Version = "v1",
+	Entries = 10,
+	FirstWrite = 30,
+	WriteEvery = 120,
+	RefreshEvery = 60,
+	RigCollisionGroup = nil,
+	Boards = {
+		Coins = { Path = { "Currencies", "Coins" }, Format = "Number" },
+		Wins = { Path = "Wins", Format = "Commas" },
+		Playtime = { Path = "Playtime", Format = "Clock" },
+	},
+	RigAnimations = {
+		Top1 = { "rbxassetid://10713990381", "rbxassetid://10714091938", "rbxassetid://10714362852" },
+		Top2 = { "rbxassetid://10714340543", "rbxassetid://10714347256", "rbxassetid://10714388352" },
+		Top3 = { "rbxassetid://10714349037", "rbxassetid://10714352626", "rbxassetid://10714089137" },
+	},
+}
 
 Config.Settings = {
 	{ Id = "Music", Name = "Music", Default = true },

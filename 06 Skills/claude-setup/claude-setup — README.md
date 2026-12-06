@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, claude-setup]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/claude-setup/README.md"
 ---
-> Снимок `rstudio-skills/claude-setup/README.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/claude-setup/README.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
 
 # claude-setup (not a skill)
 
@@ -13,7 +13,7 @@ Model and subagent setup for working on these skills and the games. Copy `agents
 `~/.claude/agents/` on every computer. Don't copy this folder into the skills directory.
 
 **Hard rule:** never upload or publish assets to Roblox through the owner's account (ban risk). Read
-[[claude-setup — NO-UPLOADS|`NO-UPLOADS.md`]].
+[`NO-UPLOADS.md`](NO-UPLOADS.md).
 
 ## Install
 
@@ -55,6 +55,9 @@ the list with `/agents`.
 ### C. Cheap mode (notes, small fixes, git, docs, reading X posts)
 - Main: `/model sonnet` + `/advisor opus`. Claude consults Opus before a plan locks, after the same error twice and before calling it done ([docs](https://code.claude.com/docs/en/advisor)). Advisor calls count toward the plan's limits.
 - Haiku as the main model is enough for data chores: downloading media, contact sheets, renames.
+
+## Every run teaches the skill (owner rule 2026-11-26)
+Every agent reads the skill + its lessons file before a job, keeps a running LESSONS log, and the lead folds new lessons into the skill right after. Details: [LEARNING.md](LEARNING.md).
 
 ## Rules that save limits
 - One big, fully specified task per session. Prompt template: Goal / Context / Reference / Constraints / Done when. Plan mode first for anything new.

@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/blender-image-to-3d/scripts/export_delivery.py"
-lines: 234
+lines: 235
 ---
-> Код из `rstudio-skills/blender-image-to-3d/scripts/export_delivery.py` (2026-11-20, 234 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/blender-image-to-3d/scripts/export_delivery.py` (2026-12-06, 62ff3a5, 235 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """

@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/scripts/i2s/hull.py"
-lines: 280
+lines: 281
 ---
-> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/hull.py` (2026-11-20, 280 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/hull.py` (2026-12-06, 62ff3a5, 281 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """The first volume: a visual hull carved from every view, with each cut recorded as a build step.

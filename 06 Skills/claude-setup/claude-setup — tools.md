@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, claude-setup]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/claude-setup/tools.md"
 ---
-> Снимок `rstudio-skills/claude-setup/tools.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/claude-setup/tools.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
 
 # Roblox Studio MCP + Open Cloud: tools reference
 
@@ -57,7 +57,7 @@ the owner's account or change live data. Do not call them, not even to test.
 No API key is needed: the tool signs requests with the scopes the owner granted in
 **Studio → Assistant → MCP Permissions**. Never put keys in files or chat. Endpoint is a path
 under `https://apis.roblox.com`. Pass `scopes` so a missing grant gives a clear error.
-Only GET was tested. Ids below are placeholders.
+Only GET was tested. Ids below are placeholders. POST /assets/v1/assets with creator groupId → 403 "User not authenticated" even with asset:write granted (2026-12-02): the Assistant token cannot upload for a group → hand files to the owner.
 
 | Endpoint (GET) | Scope | Works | Error |
 |---|---|---|---|

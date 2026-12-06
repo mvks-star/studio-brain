@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-ui-designer]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-designer/reference/reference-gallery.md"
 ---
-> Снимок `rstudio-skills/roblox-ui-designer/reference/reference-gallery.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-ui-designer/reference/reference-gallery.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
 
 # Reference gallery (18 analysed screens)
 

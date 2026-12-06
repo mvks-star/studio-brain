@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/scripts/i2s/case.py"
-lines: 229
+lines: 230
 ---
-> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/case.py` (2026-11-20, 229 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/case.py` (2026-12-06, 62ff3a5, 230 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """A case: one input image and everything derived from it, in one folder.

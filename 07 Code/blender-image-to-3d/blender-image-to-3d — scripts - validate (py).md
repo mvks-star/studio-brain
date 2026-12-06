@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/blender-image-to-3d/scripts/validate.py"
-lines: 259
+lines: 260
 ---
-> Код из `rstudio-skills/blender-image-to-3d/scripts/validate.py` (2026-11-20, 259 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/blender-image-to-3d/scripts/validate.py` (2026-12-06, 62ff3a5, 260 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """

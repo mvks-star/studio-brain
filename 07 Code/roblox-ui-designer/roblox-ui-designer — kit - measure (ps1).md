@@ -2,11 +2,11 @@
 type: code
 tags: [code, ps1]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-designer/kit/measure.ps1"
-lines: 41
+lines: 42
 ---
-> Код из `rstudio-skills/roblox-ui-designer/kit/measure.ps1` (2026-11-20, 41 строк). Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-designer/kit/measure.ps1` (2026-12-06, 62ff3a5, 42 строк). Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
 
 ```powershell
 # Reference measuring tool (no Python needed). Windows PowerShell 5.1 + System.Drawing.

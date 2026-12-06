@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-map-builder]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-map-builder/reference/workflow.md"
 ---
-> Снимок `rstudio-skills/roblox-map-builder/reference/workflow.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-map-builder/reference/workflow.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
 
 # From a reference picture to a finished map
 

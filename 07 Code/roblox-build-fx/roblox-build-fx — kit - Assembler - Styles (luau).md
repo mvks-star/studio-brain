@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-build-fx/kit/Assembler/Styles.luau"
-lines: 125
+lines: 126
 ---
-> Код из `rstudio-skills/roblox-build-fx/kit/Assembler/Styles.luau` (2026-11-20, 125 строк). Карточка: [[roblox-build-fx]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-build-fx/kit/Assembler/Styles.luau` (2026-12-06, 62ff3a5, 126 строк). Карточка: [[roblox-build-fx]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[

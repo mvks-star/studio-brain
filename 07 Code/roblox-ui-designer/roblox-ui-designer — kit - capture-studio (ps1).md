@@ -2,14 +2,14 @@
 type: code
 tags: [code, ps1]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-designer/kit/capture-studio.ps1"
-lines: 35
+lines: 36
 ---
-> Код из `rstudio-skills/roblox-ui-designer/kit/capture-studio.ps1` (2026-11-20, 35 строк). Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-designer/kit/capture-studio.ps1` (2026-12-06, 62ff3a5, 36 строк). Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
 
 ```powershell
-﻿# Capture the Roblox Studio window to a PNG even when other windows cover it (PrintWindow, full content).
+# Capture the Roblox Studio window to a PNG even when other windows cover it (PrintWindow, full content).
 # screen_capture (MCP) returns an image but saves no file; use this when you need a file (composites).
 # Usage: powershell -File capture-studio.ps1 -Out C:\path\shot.png [-Crop "x,y,w,h"]   (crop in window px)
 # Never use CopyFromScreen: if Studio is not in front it captures whatever the owner has open.

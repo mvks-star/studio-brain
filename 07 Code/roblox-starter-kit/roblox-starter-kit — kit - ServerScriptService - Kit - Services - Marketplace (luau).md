@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Marketplace.luau"
-lines: 183
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Marketplace.luau"
+lines: 184
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Marketplace.luau` (2026-11-20, 183 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Marketplace.luau` (2026-12-06, 62ff3a5, 184 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 local MarketplaceService = game:GetService("MarketplaceService")

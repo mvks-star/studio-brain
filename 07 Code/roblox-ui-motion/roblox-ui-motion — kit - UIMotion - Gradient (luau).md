@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-motion/kit/UIMotion/Gradient.luau"
-lines: 416
+lines: 417
 ---
-> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Gradient.luau` (2026-11-20, 416 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Gradient.luau` (2026-12-06, 62ff3a5, 417 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[

@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-game-growth]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-game-growth/market-research/idea-validation.md"
 ---
-> Снимок `rstudio-skills/roblox-game-growth/market-research/idea-validation.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-game-growth]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-game-growth/market-research/idea-validation.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-game-growth]] · Репозиторий: [[rstudio-skills]]
 
 # Idea validation and launch prediction
 
@@ -14,8 +14,8 @@ Two jobs:
 - **§3** Predict whether a **fresh game** (days 1–30) will take off.
 
 Every threshold here is a rule of thumb from public trackers, not Roblox data. Say so in the
-report and give ranges, not single numbers. Site guides: [[roblox-game-growth — market-research - roterminal|roterminal.md]],
-[[roblox-game-growth — market-research - rowatcher|rowatcher.md]], [[roblox-game-growth — market-research - ccucheck|ccucheck.md]].
+report and give ranges, not single numbers. Site guides: [roterminal.md](roterminal.md),
+[rowatcher.md](rowatcher.md), [ccucheck.md](ccucheck.md).
 
 ## 1. Pin the idea down first
 

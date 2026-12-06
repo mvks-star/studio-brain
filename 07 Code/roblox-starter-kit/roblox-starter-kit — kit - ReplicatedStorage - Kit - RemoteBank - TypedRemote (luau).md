@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ReplicatedStorage/Kit/RemoteBank/TypedRemote.luau"
-lines: 83
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/ReplicatedStorage/Kit/RemoteBank/TypedRemote.luau"
+lines: 84
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ReplicatedStorage/Kit/RemoteBank/TypedRemote.luau` (2026-11-20, 83 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/ReplicatedStorage/Kit/RemoteBank/TypedRemote.luau` (2026-12-06, 62ff3a5, 84 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 type Signal<T...> = {

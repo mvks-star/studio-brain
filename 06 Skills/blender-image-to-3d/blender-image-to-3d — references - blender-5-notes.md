@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, blender-image-to-3d]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/blender-image-to-3d/references/blender-5-notes.md"
 ---
-> Снимок `rstudio-skills/blender-image-to-3d/references/blender-5-notes.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/blender-image-to-3d/references/blender-5-notes.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
 
 # Blender 5.x notes
 

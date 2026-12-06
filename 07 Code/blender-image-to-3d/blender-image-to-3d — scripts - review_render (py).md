@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/blender-image-to-3d/scripts/review_render.py"
-lines: 376
+lines: 377
 ---
-> Код из `rstudio-skills/blender-image-to-3d/scripts/review_render.py` (2026-11-20, 376 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/blender-image-to-3d/scripts/review_render.py` (2026-12-06, 62ff3a5, 377 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """

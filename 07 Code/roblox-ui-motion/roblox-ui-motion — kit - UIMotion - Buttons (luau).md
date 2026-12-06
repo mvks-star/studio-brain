@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-motion/kit/UIMotion/Buttons.luau"
-lines: 341
+lines: 342
 ---
-> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Buttons.luau` (2026-11-20, 341 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Buttons.luau` (2026-12-06, 62ff3a5, 342 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[
@@ -349,5 +349,4 @@ function Buttons.WatchPlayerGui()
 end
 
 return Buttons
-
 ```

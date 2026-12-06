@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Codes/init.luau"
-lines: 95
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Codes/init.luau"
+lines: 96
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Codes/init.luau` (2026-11-20, 95 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Codes/init.luau` (2026-12-06, 62ff3a5, 96 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 local Players = game:GetService("Players")

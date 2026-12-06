@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-cutscenes/kit/Cutscene/ScreenFX.luau"
-lines: 130
+lines: 131
 ---
-> Код из `rstudio-skills/roblox-cutscenes/kit/Cutscene/ScreenFX.luau` (2026-11-20, 130 строк). Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-cutscenes/kit/Cutscene/ScreenFX.luau` (2026-12-06, 62ff3a5, 131 строк). Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[

@@ -2,11 +2,15 @@
 type: source
 tags: [snapshot, roblox-game-growth]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-game-growth/SKILL.md"
 ---
-> Снимок `rstudio-skills/roblox-game-growth/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-game-growth]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-game-growth/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-game-growth]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: roblox-game-growth
+description: Roblox game growth analyst & live-ops producer - diagnoses why a game is stuck at low CCU and writes a prioritized, hypothesis-driven update plan. Reads Creator Hub analytics CSV exports (DAU, D1/D7, session time, first-session curve, traffic sources, funnels, payer conversion, ARPDAU), pulls public stats and competitors from Roblox web APIs, audits the place in Studio/code for growth-killing bugs (broken saves, purchases that charge without granting, client-trusted rewards, services that fail to Init, mislabeled funnels), and applies the Roblox masterclass rules (20% rule, tension, first 90 seconds, contextual tutorials, consumables, purchase pathways, weekly live-ops cadence). Use when the user asks why their game has few players, how to reach X CCU, what to add/fix next, to analyse analytics, plan weekly updates, review monetization or retention, research a niche/competitors, analyse trends and seasonality, judge a new game idea or predict whether a fresh game will take off (RoTerminal, RoWatcher, CCUCheck, RoMonitor Stats, RoLearn), or turn a design doc/masterclass into a plan. Pairs with roblox-ui-designer and roblox-ui-motion for the UI work the plan produces.
+---
 
 # Roblox Game Growth
 
@@ -35,6 +39,7 @@ References (read the ones the task needs before writing conclusions):
 | `reference/plan-template.md` | The output format for the task list |
 | `reference/creator-playbook-2026.md` | 2026 YouTube synthesis (rasdev > Tap > MoseyTube): algorithm facts, first-minute stopwatch, V1 build order, two monetization models, D1/D7/CTR/ad benchmarks |
 | `reference/case-study-cheese.md` | A full worked example (Cheese Escape-style horror game, Oct 2026) |
+| `reference/case-study-boats-go-boom.md` | Tizzy post-mortem ($20K, 6 months, 6k CCU → D7 dead): audience mismatch via "People Also Joined", 5 failure modes, **Rule of One** (one persona, one mechanic, one emotion), AI persona simulation |
 | `market-research/README.md` | Third-party trackers (RoTerminal, RoWatcher, CCUCheck, RoMonitor Stats, RoLearn): which to open, APIs, accuracy, badges funnel |
 | `market-research/idea-validation.md` | Idea scorecard before building, and launch prediction for a fresh game (days 1–30) |
 | `market-research/trends.md` | Trend analysis: which page (RoTerminal, RoWatcher, CCUCheck, RoMonitor, RoLearn) answers which trend question, how to judge a trend's stage |
@@ -71,6 +76,11 @@ References (read the ones the task needs before writing conclusions):
 
 3. **Audit the build** with `reference/code-audit.md`. Anything that loses data, takes Robux
    without granting, or breaks a core service is **P0** and goes before every feature.
+
+3b. **Rule of One check** (`reference/case-study-boats-go-boom.md`): write persona · core mechanic · core emotion;
+   every planned feature must serve one of them or it is cut. For a live game, compare the intended audience with
+   "People Also Joined" and the device split (mobile share → count simultaneous controls). Win condition readable in
+   60 s; PvP first sessions vs bots.
 
 4. **Check the ideas against the masterclass** (`reference/masterclass.md`): 20% rule, tension,
    social flex, first 90 seconds, contextual tutorials, consumables, purchase pathways,

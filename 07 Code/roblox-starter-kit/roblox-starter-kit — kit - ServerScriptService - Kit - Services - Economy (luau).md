@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Economy.luau"
-lines: 134
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Economy.luau"
+lines: 136
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Economy.luau` (2026-11-20, 134 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Economy.luau` (2026-12-06, 62ff3a5, 136 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 local Players = game:GetService("Players")
@@ -109,7 +109,8 @@ end
 
 function Economy:GetMultiplier(player: Player): number
 	local bonus = Config.FriendBonus
-	return 1 + math.min(self:GetFriendCount(player) * bonus.PerFriend, bonus.Max)
+	local boost = tonumber(workspace:GetAttribute("ServerBoost")) or 1
+	return (1 + math.min(self:GetFriendCount(player) * bonus.PerFriend, bonus.Max)) * math.max(boost, 1)
 end
 
 local function onPlayerAdded(player: Player)

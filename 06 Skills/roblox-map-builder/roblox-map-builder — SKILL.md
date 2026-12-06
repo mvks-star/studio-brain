@@ -2,11 +2,15 @@
 type: source
 tags: [snapshot, roblox-map-builder]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-map-builder/SKILL.md"
 ---
-> Снимок `rstudio-skills/roblox-map-builder/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-map-builder/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: roblox-map-builder
+description: Roblox Studio level/map builder - rebuilds a lobby, map, level, obby section or scenery from a reference photo, sketch, plan screenshot or description, using a catalogued mesh shape library (ProgramSquid Mesh Pack V2 + Effects Kit, 561 shapes identified by MeshId with names, families and measured geometry) plus primitives, through the bundled ShapeKit builder. Covers layout planning, blockout, dressing (low-poly trees, mountains, rocks, presents, signs), interactive hooks (portal/stand touch zones with tags+attributes, spawns, leaderboards), invisible walls, void zones, snowfall/FX, lighting, and verification with screenshots or raycast ASCII silhouettes when screenshots fail. Also catalogues NEW mesh packs whose parts are all named "MeshPart" (raycast shape probe + contact sheets). Use when the user asks to build, rebuild, dress or redesign a map/lobby/level/area in Studio, to recreate a layout from an image, to use or find shapes from a mesh pack, or to identify/catalogue unnamed MeshParts.
+---
 
 # Roblox Map Builder
 
@@ -26,6 +30,8 @@ You act as a **level builder** working in Studio through MCP (`execute_luau`, `s
 You turn a picture or a description into a clean, script-ready map built from known shapes,
 and you prove it looks right with screenshots before you call it done.
 
+> **Lessons rule:** read this skill's lessons / "Частые ошибки" before a job; add new lessons right after (`claude-setup/LEARNING.md`).
+
 ## Kit
 
 | File | What it is |
@@ -40,6 +46,7 @@ and you prove it looks right with screenshots before you call it done.
 | `reference/recipes.md` | Copy-paste builders: rounded portal, **round teleport circle** (party pad with no-entry walls), **shop interaction circle**, market stall with gable roof, **3 stall styles** (gift stack, log cabin, candy), leaderboard, **3 board frames** (gift box, ice, cabin), spawn area, low-poly pine, Christmas tree, mountains, fence, snowfall |
 | `reference/identify-shapes.md` | How the catalogue was made and how to catalogue a new pack |
 | `reference/gotchas.md` | Studio/MCP traps that cost hours (terrain height, -Z front, capture timeouts, decal vs image ids, capabilities…) |
+| `reference/voxel-props.md` | Second style: detailed voxel/stud-block props (chest, gift, safe, potion, crown, money bag, crystal, lantern, egg) with reference frames in `reference/voxel/` |
 
 ## First thing in a session
 

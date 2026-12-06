@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/scripts/i2s.py"
-lines: 347
+lines: 348
 ---
-> Код из `rstudio-skills/image-to-sculpt/scripts/i2s.py` (2026-11-20, 347 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/scripts/i2s.py` (2026-12-06, 62ff3a5, 348 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 #!/usr/bin/env python3

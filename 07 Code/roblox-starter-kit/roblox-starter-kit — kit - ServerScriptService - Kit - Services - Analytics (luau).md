@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Analytics.luau"
-lines: 80
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Analytics.luau"
+lines: 81
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ServerScriptService/Kit/Services/Analytics.luau` (2026-11-20, 80 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/ServerScriptService/Kit/Services/Analytics.luau` (2026-12-06, 62ff3a5, 81 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 local AnalyticsService = game:GetService("AnalyticsService")

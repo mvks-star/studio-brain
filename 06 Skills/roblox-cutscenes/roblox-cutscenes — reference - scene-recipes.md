@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-cutscenes]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-cutscenes/reference/scene-recipes.md"
 ---
-> Снимок `rstudio-skills/roblox-cutscenes/reference/scene-recipes.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-cutscenes/reference/scene-recipes.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
 
 # Scene recipes
 

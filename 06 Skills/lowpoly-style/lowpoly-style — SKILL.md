@@ -2,11 +2,23 @@
 type: source
 tags: [snapshot, lowpoly-style]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/lowpoly-style/SKILL.md"
 ---
-> Снимок `rstudio-skills/lowpoly-style/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[lowpoly-style]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/lowpoly-style/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[lowpoly-style]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: lowpoly-style
+description: Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere.
+license: MIT
+metadata:
+  author: https://github.com/arjun988
+  version: "1.0.0"
+  domain: blender
+  role: specialist
+  triggers: lowpoly, low poly, PS1, PS2, retro, Lethal Company, Mouthwashing, minimal polygon, flat shading
+  related-skills: environment-artist, materials, export-pipeline, horror-style
+---
 
 # Low Poly Style Specialist
 
@@ -20,6 +32,8 @@ source: "rstudio-skills/lowpoly-style/SKILL.md"
 > 5. Before finishing, check the "Частые ошибки (никогда)" section at the end of this file.
 
 Readable silhouettes. Large shapes. Minimal polygons. Atmosphere over detail.
+
+> **Lessons rule:** read this skill's lessons / "Частые ошибки" before a job; add new lessons right after (`claude-setup/LEARNING.md`).
 
 ## When to Use
 

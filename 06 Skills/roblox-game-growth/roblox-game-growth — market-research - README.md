@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-game-growth]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-game-growth/market-research/README.md"
 ---
-> Снимок `rstudio-skills/roblox-game-growth/market-research/README.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-game-growth]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-game-growth/market-research/README.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-game-growth]] · Репозиторий: [[rstudio-skills]]
 
 # Market research: third-party Roblox trackers
 
@@ -18,15 +18,15 @@ every number you quote.
 
 | Site | Use it first for | Access | Guide |
 |---|---|---|---|
-| **RoTerminal** (roterminal.co) | **One game in depth**: estimated daily players, session length, percentile vs its sub-genre, nearest rivals, store prices, badges, peak hours. Plus fine-grained **game types / themes / searches / words taking off** | Pages are server-rendered: `curl` + grep works. Screener, Robux and returning players need sign-in. No public API | [[roblox-game-growth — market-research - roterminal|roterminal.md]] |
-| **RoWatcher** (rowatcher.com) | **The market**: genre opportunity scores, revenue per 1K CCU, trend tracker, emerging games, breakout score with a published track record, remake candidates | JSON API at `/api/v1`, works without a key (≈500 req/day) | [[roblox-game-growth — market-research - rowatcher|rowatcher.md]] |
-| **CCUCheck** (ccucheck.com) | **Fast lookups and history**: search, hourly CCU history (30 days free), Roblox chart positions, "found early" track record, rising words in new game names | JSON API + `.md` pages + MCP server, no key (60 req/h) | [[roblox-game-growth — market-research - ccucheck|ccucheck.md]] |
-| **RoMonitor Stats** (romonitorstats.com) | **Big competitors over time**: 14-day session length, daily visits, last release date, Roblox charts, platform-wide average session | Browser only (JS pages). Small games aren't tracked unless someone requests them | [[roblox-game-growth — market-research - romonitor|romonitor.md]] |
-| **RoLearn** (rolearn.dev) | **Trend reports**: per-genre write-ups (sub-genres, D7, monetization), seasonality, quarterly genre shifts, search and content trends | Browser only. Editorial: use for direction, verify numbers elsewhere | [[roblox-game-growth — market-research - rolearn|rolearn.md]] |
+| **RoTerminal** (roterminal.co) | **One game in depth**: estimated daily players, session length, percentile vs its sub-genre, nearest rivals, store prices, badges, peak hours. Plus fine-grained **game types / themes / searches / words taking off** | Pages are server-rendered: `curl` + grep works. Screener, Robux and returning players need sign-in. No public API | [roterminal.md](roterminal.md) |
+| **RoWatcher** (rowatcher.com) | **The market**: genre opportunity scores, revenue per 1K CCU, trend tracker, emerging games, breakout score with a published track record, remake candidates | JSON API at `/api/v1`, works without a key (≈500 req/day) | [rowatcher.md](rowatcher.md) |
+| **CCUCheck** (ccucheck.com) | **Fast lookups and history**: search, hourly CCU history (30 days free), Roblox chart positions, "found early" track record, rising words in new game names | JSON API + `.md` pages + MCP server, no key (60 req/h) | [ccucheck.md](ccucheck.md) |
+| **RoMonitor Stats** (romonitorstats.com) | **Big competitors over time**: 14-day session length, daily visits, last release date, Roblox charts, platform-wide average session | Browser only (JS pages). Small games aren't tracked unless someone requests them | [romonitor.md](romonitor.md) |
+| **RoLearn** (rolearn.dev) | **Trend reports**: per-genre write-ups (sub-genres, D7, monetization), seasonality, quarterly genre shifts, search and content trends | Browser only. Editorial: use for direction, verify numbers elsewhere | [rolearn.md](rolearn.md) |
 
 The methods that use them:
-- [[roblox-game-growth — market-research - idea-validation|idea-validation.md]]: idea scorecard and launch prediction.
-- [[roblox-game-growth — market-research - trends|trends.md]]: trend analysis, which page answers which question.
+- [idea-validation.md](idea-validation.md): idea scorecard and launch prediction.
+- [trends.md](trends.md): trend analysis, which page answers which question.
 
 ## Which one to open
 
@@ -38,7 +38,7 @@ The methods that use them:
 - "Who are our competitors and how do they do?" → CCUCheck `search`, then each one on RoTerminal
   (session, benchmarks, store) and the badges API (completion rate, see below).
 - "What is trending this week?" → RoTerminal Rising / New / Words taking off, CCUCheck name trends
-  and movers, RoWatcher emerging and breakout lab. Full map: [[roblox-game-growth — market-research - trends|trends.md]].
+  and movers, RoWatcher emerging and breakout lab. Full map: [trends.md](trends.md).
 - "When should we launch or run an event?" → RoLearn seasonal and genre reports, then
   RoTerminal "When people play".
 

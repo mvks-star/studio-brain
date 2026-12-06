@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-ui-designer]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-designer/reference/ux-patterns.md"
 ---
-> Снимок `rstudio-skills/roblox-ui-designer/reference/ux-patterns.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-ui-designer/reference/ux-patterns.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
 
 # UX patterns & screen recipes
 
@@ -35,6 +35,34 @@ Sections in a vertical ScrollingFrame: banner offers (gradient inset, title in c
 row), then grids of products. Each product: card + price button. Limited offers: timer text in
 gradient + "LIMITED TIME ONLY" multi-colour word art.
 
+**Robux shop layout (owner reference, 2026-11-24 — studio-brain `03 References/Shop UI Reference (2026-11-24).md`):**
+- **One ScrollingFrame with every section**, each section has a star + title header and padding between
+  cards; **navigation tabs on top** (Featured · Items · Passes · Cash · Limiteds) jump to the section
+  instead of scrolling. Variant: the same tabs as a vertical column on the left.
+- **Order:** Featured (juiciest bundles/packs, crossed price) → Items → Passes → Cash → Limiteds → **Codes last**.
+- **Gift button** (small gold square with a gift icon) next to the price on every product.
+- **Active tab is highlighted and follows the scroll** (owner rule, TDS reference 2026-11-24): the tab
+  of the section currently on screen gets the accent background/gradient, the rest are grey; while
+  the player scrolls, the highlight moves to the next section's tab by itself.
+- **Owned** passes/items: the price button turns into a grey "OWNED" button (gift stays, so friends
+  can still be gifted). Minimal card: dark plate, art, name + type line (Bundle / Gamepass / Tower).
+- **Bundles**: header ribbon with the name, items joined with "+", "+ MORE", value line
+  ("1,300+ OF LOOT"), crossed price → real price on a green button.
+- **Cash ladder**: small packs in a row of three, the two biggest as wide cards below with a chest
+  art — bigger packs must be the better deal (Robux per cash).
+- **Limiteds**: card per item + Robux price + gift + countdown timer under each (`3d 0h 38m`).
+- **Codes section at the very bottom of the shop**, never inside Settings (few players open Settings).
+  Players scroll past every offer to reach it = free ad. One short line where to get codes
+  ("JOIN GROUP + LIKE THE GAME TO USE CODES · USE CODE 350KLIKES"), input box + green Redeem button.
+- Crossed price: the fake "was" price below, **or for Roblox Plus subscribers the real base price**
+  from `GetProductInfoAsync` (`UserBasePriceInRobux` crossed, `PriceInRobux` shown) — studio-brain
+  `04 Workflow/Monetization Tricks.md`. Untested idea.
+
+### Inventory — loadout variant (one item per slot, non-simulator)
+For games where the player equips ONE item per category (one vehicle, one trail, one skin): category tabs, card grid,
+details with preview, stat bars and ONE action (EQUIP → EQUIPPED, disabled). No Equip Best, Unequip All, Delete or slot
+counters. Optional loadout strip showing what is equipped per category. Built as static frames in StarterGui.
+
 ### Inventory (standard 1.61 panel, Rust header)
 TabBar (one tab per category, each its own colour) → left: "Collected X / Y" + 4–5 column
 ScrollGrid; right: Details inset (rarity word, name, big preview card, level pips, description,
@@ -62,6 +90,9 @@ x1/x3/x5 buttons with total cost subtext, grey when unaffordable.
 ### Rewards / Daily / Playtime (standard panel)
 Grid of day cards; claimed = Grey + check, today = highlighted outline + pulse, future = dim.
 Big Claim button (Green) bottom; countdown text when nothing to claim.
+- **Claimed state (owner rule 2026-11-25, X-15)**: the card is darkened (dark overlay over the gift)
+  + a big green checkmark on top + "Claimed" instead of the timer. The owner will supply the check icon.
+- Playtime grid example: 4×2 gift tiles on a blue sunray, amount "+5" bottom-right, timer "7m 25s" under it.
 
 ### Season / Battle pass (APPROVED master template — 1.667 panel, Violet header)
 Built with the game's own theme (`K.Panel{Color="Violet", Aspect=1.667, HeaderHeight=0.139}`,
@@ -96,8 +127,23 @@ window 0.62 × 0.66 of screen). All numbers are scale; Body = the panel's padded
   **CLAIM ALL (n)** Green primary bottom-right (w 0.226).
 - Spacing at a 722 px wide test window: 10–12 px between every block, 7 px card↔node (≈17 px at
   1080p). Icons: lock rbxassetid://127840518509577, check rbxassetid://113622468789402.
+- **Owner reference 2026-11-25 (X-03 Throw For Style)** — must-haves in any pass layout:
+  - top row = always **FREE**, bottom row = always **PREMIUM** (paid);
+  - the FREE / PREMIUM lane tiles stay fixed on screen; only the reward track scrolls left↔right;
+  - a header plate above each column with the tier number ("Lvl." label at the left), scrolling with the track;
+  - claimed = reward semi-transparent + green checkmark;
+  - footer: "Lvl 100" + XP bar with "130548 / 1252785 XP" (shows how the tier fills), **SKIP** (buy the
+    next tier) and **CLAIM** (take everything available) side by side; "Premium Pass" buy button in the header.
 
-### Quests (APPROVED master template — standard 1.61 panel, themed header)
+### Custom ProximityPrompt (owner reference 2026-11-25, X-03)
+For a themed prompt (game style or a special function), `Style = Custom` + own BillboardGui:
+- Green square key button with the keybind letter in the middle (E / gamepad / tap icon per input).
+- If the prompt has `ObjectText` / `ActionText`, a dark plate slides out of the button to the right:
+  ObjectText small in **yellow** (extra info) above, ActionText in **white** (main action).
+- No texts → only the green key button, no plate.
+- Hold prompts: fill the button/plate with progress during `HoldDuration`.
+
+### Quests (SUPERSEDED 29.11 by the Catch the Artist frame — see SKILL.md; kept for history)
 Approved Nov 2026 ("everything else is perfect"; Figma mock "Scene / Quests"). Example theme: header `Ocean`, accent
 `Cyan` (selected tab + GO), Robux button `Yellow`. Panel 0.5375 × 0.593, `HeaderHeight 0.139`.
 Content box = padded Body; all numbers are fractions of it.
@@ -250,9 +296,152 @@ auto-dismiss 3–4 s.
 Left/right column of square icon buttons (dark tile, coloured outline, icon, caps label below,
 red "!" badge for attention). Currency box bottom-left: dark inset, green gradient number,
 green "+" button. Never cover the centre during gameplay; hide menus during rounds.
+- **Secondary windows in the topbar (TopbarPlus)**: dark pill buttons with an icon + short word
+  (Emotes, Settings, Daily Rewards) next to Roblox's own buttons, so the left/right HUD columns stay
+  for the main actions (owner reference 2026-11-24).
+- **Friend bonus next to Invite**: above the "Invite Friends" button a two-line label — title in caps
+  ("FRIEND BOOST") and the exact gain in gold ("+5% CASH PER FRIEND"), so the reason to invite is visible.
+- **Spin button with a counter**: one round icon (the wheel itself), caption under it "Spin" + the
+  number of spins left in gold ("Spin 0x"). No frame, no tile — minimal (owner reference 2026-11-25, X-01).
+- **Gamepass side icons**: a column of single icons at the screen edge, each = one gamepass icon on a
+  soft spinning sunray glow (glow colour per pass). Tap → that pass's purchase prompt (owner reference
+  2026-11-25, X-01).
+
+- **Friend Boost, minimal (X-15)**: one dark pill — friend icon (**required**) + "Friend Boost: +15%".
+- **Starter pack on the HUD (X-15)**: small tile "Starter Pack" + pile of reward icons + "Only ⬡29".
+  Shown only for the player's first ~30 min / 1 h / 24 h of playtime (pick per game), then removed from
+  the HUD — stays buyable in the shop.
+- **Simulator only (X-15)**: power/level bar with "195/734", a paid "OP Auto Clicker" (green ON) and a
+  "FREE Auto Clicker" (red OFF) next to it; under the bar 3 Robux packs "+10K / +250K / +10M Power" with the
+  price in a green Robux badge on the corner; very cheap boost passes "Only ⬡2 — 2x Power", "Only ⬡3 —
+  x1.5 Money" (rainbow optional).
+- **Floating "+N" (juice, X-15)**: every gain spawns its own "icon +250K" line; lines stack/overlap and
+  float up, so frequent rewards read as a stream. Uses roblox-ui-motion.
+
+### Rebirth (owner reference 2026-11-25, X-15)
+- Two columns **Before → After** with arrows, one row per multiplier ("x4K Power → x8K Power",
+  "x16 Money → x16 Money"), each row coloured like its currency.
+- A short red warning line saying exactly what resets and what stays
+  ("Rebirthing only resets your Level & Power!") — the player must not be scared or surprised.
+- Progress bar to the next rebirth ("Level 1/20").
+- Buttons: green **Rebirth** + purple **Skip** (Robux price badge) to skip the requirement.
+
+### Button style catalogue (X-13 @sameerpuri, owner 2026-11-25)
+20 button designs, each made in green, blue and orange — so **the design is independent of the colour**;
+pick a design, then recolour. Image: `studio-brain/00 Inbox/files/x-2026-11-23/x13_sameerpuri_buttons.jpg`
+(the .psd is not downloaded — remember the designs only). Text = white caps with black outline unless noted.
+Green set, left column (L) / right column (R), top to bottom:
+1. L — square corners, thick black outline, faint stud/tile pattern inside. R — rounded, vertical gradient (light top), dark outline.
+2. L — glossy: curved white highlight streaks at both ends. R — horizontal gradient cyan → lime, small sparkle star on the top-right corner.
+3. L — soft pill, no outline, pastel, mixed-case "Button", soft glow shadow. R — 3D bevel: white top rim + dark bottom band, sparkle.
+4. L — rounded, black outline, faint stud pattern, mixed-case. R — yellow→green with a light diagonal slash at the top-right.
+5. L — flat dark green, thin lighter border, plain white text (minimal). R — yellow top → green bottom gradient.
+6. L — double outline (black outer + white inner rim), raised glossy. R — flat dark green, green text, no text outline (ghost/inverted).
+7. L — frosted white→green texture, black serif text, no outline. R — italic text, small diamond pattern on the left, glossy diagonal stripe on the right.
+8. L — flat translucent grey-green glass, thin border, light text (disabled look). R — cylinder: glossy light top band + dark bottom band, embossed text.
+9. L — full pill, cyan-green, white "bubble" highlight dots top-right (candy). R — lime gradient, lighter thin-outline text.
+10. L — mint pill with a light centre (radial), black bold text. R — mint-green solid gradient, thick outline.
+Use as a menu of variants when a game needs its own button look; the default theme stays as in X-24.
+
+### Default theme frames (X-24 CfxZidan Stud UI Pack, owner 2026-11-25)
+Owner: "almost ideal" reference for the **default** look of frames this skill builds. Look: dark
+translucent panel, gradient header in the window's own colour, red square X, bold white text with a
+dark outline (shadow offset down), bright rarity-coloured tiles (gold / purple / blue / white-grey),
+green = action, pink/purple = Robux. Screens: `studio-brain/03 References/files/ui/x24-cfxzidan-2026-11-25/`.
+- **HUD**: 3 centre-top tabs (SHOP green / HOME blue / SELL orange); left 2×2 coloured square buttons
+  with "!" badge; top-right starter pack tile on sunrays with red "-50%".
+- **Notifications**: bottom-centre bar, gradient dark in the middle → fully transparent at both ends;
+  error text red ("Not enough Coins!"), success green ("+100 Coins"); stack.
+- **Gamepass cards**: 2×2, each its own colour; name, perk line, picture right, green "99 R$" + gift button.
+- **Daily shop**: bar "New items in 12:00:00" + purple "Refresh 49 R$"; 4×2 item tiles with stock
+  ("2 left", low stock red "1 left"); sold out = grey tile, dark picture, "0 left", red "SOLD OUT".
+- **Playtime rewards**: rainbow "Skip Time" (Robux) in the header; locked tile = "Unlock In" smaller and
+  greyer, timer bigger and whiter; claimed = grey + big green check.
+- **Spin wheel**: sectors are cards (name, picture, amount, chance %); the won sector turns gold;
+  "Free Spin in: 11:59:50"; big "SPIN (5)" shows spins left; side box "Buy Spins" +1/+5/+10 with prices.
+- **Battle pass**: level track (numbered green squares) runs **between** the FREE and PREMIUM rows;
+  "Season 1" + "Ends in 12d 4h" bar + gold "GET PREMIUM".
+- **Quests**: scrolling list, Daily / Weekly tabs with red count badge (completed), "Resets in",
+  card = reward icon "+500", title, description, progress "3/5", Claim right; big "Claim All (n)" at the
+  bottom when 2+ are ready.
+- **Achievements** (new frame): "12/40 Completed" bar; cards with stage icons, task, reward; special/rare
+  ones gold, normal dark grey; states Claim / "Completed!" / progress "70/100".
+- **Inventory** (call it inventory, not pets): header counters "3/5" equipped, "12/100" slots; rarity tiles
+  ("Equipped" / "x1.5"); right detail panel (rarity, picture, name, stats, Equip green, Delete red);
+  bottom "Equip Best" / "Unequip All".
+- **Sell**: left "Sort By" (Stat / Value) + "Select All" (quick sell); selected tiles get a white border;
+  footer "Total Value" of the selection + "SELL (n)".
+- **Upgrades** (simulators): scrolling rows — icon, name, "x1 → x2" (new value green), two prices
+  stacked: game currency (green) and Robux (pink); maxed = grey "MAX".
+- **Worlds**: banner cards with the world picture, "x2 Coins in this world"; states "You are here!" (grey
+  Teleport), open (green Teleport), "Locked!" + price or "Needs Rebirth 5".
+- **Trade**: the local player is **always on the left** ("You"), the other on the right — on both clients;
+  limited slot grid each, value, "Not ready" / green "READY!"; below a searchable scroll of your items
+  ("Added" marks); big READY! (green) / CANCEL (red).
+- **Trade request toast**: small side plate — icon, "Player Name wants to trade!", Accept / Decline, and a
+  shrinking bar **without numbers**; when empty the request auto-declines.
+- **Profile**: left card (avatar, name, @username, gold title); right public stats + "Best" items;
+  bottom buttons only for features the game has (Trade / Gift / Add Friend or none).
+- **Gift players**: search bar + rows (icon, name, @username, green GIFT).
+- **Invite friends**: gold plate "+10% Cash for every friend playing with you!"; reward tiers 1/3/5/10
+  friends (claimed check / Claim / "Invite 2 More"); bar "3 / 10 Friends"; big "INVITE FRIENDS!".
+- **Free reward**: reward card left, two checkbox rows "Like the Game" / "Join the Group", "CLAIM!".
+- **Custom hotbar** (only when a themed one is needed; base on Satchel): row of dark square slots with
+  the slot number top-left and the item icon; the selected/hovered slot sits slightly higher with a light
+  yellowish outline and the tool name above it; a separate red button at the right end opens the full
+  inventory.
+- **Confirm popup — one modular frame**: colour, title, text and buttons adapt to the action — buy
+  (green header "Purchase", "Buy X? It costs 500 Coins.", Cancel / Buy), delete (red "Are you sure?",
+  "This can't be undone." with "can't" red, No / Yes), sell, etc.
+
+### Group rewards — steps variant (X-15, optional)
+Left: gift card "Group Gift" + "Limited!"; right: "FREE REWARD!", one line of what to do, then numbered
+step plates "1. Join the Group!" / "2. Like the Game!" and the claim button ("CLAIMED" when done).
+
+### Group rewards (owner reference 2026-11-25, X-01)
+Minimal two-column window: left — reward picture on sunrays in a dark inset with the amount ("+50")
+under it; right — one short line "Join our **ROBLOX** group to claim this reward!" (keyword in gold)
+and one big green "Claim!" button at the bottom. Nothing else.
+
+### Update log (owner references: TDS 2026-11-24, X-01 2026-11-25)
+Left column = list of update cards (icon, name, "2 days ago" / version), newest on top; right = banner
+with the title + date, "~ What's New? ~", bullet text, all scrolls. Only for released games with
+frequent updates. Optional admin "Edit" / "+ New update" buttons visible to admins only (by UserId).
 
 ## Accessibility & platforms
 - Text never below ~14 px at 1366×768; use `UITextSizeConstraint` max to stop giant text on 4K.
 - Colour is never the only signal: rarity word + colour, lock icon + veil, pill text + colour.
 - Gamepad: keep buttons `Selectable`, give windows a sensible first selection, Space/A skips
   animations. Touch: whole card is the hit area (`Hit` button), not just a small label.
+
+## Icon packs available locally (owner, 2026-11-26)
+Before drawing or generating an icon, check the owner's packs in `D:\Studio\AssetsZIP\Assets\UI\`
+(details and licenses: vault `03 References/UI Icon & Kit Packs.md`):
+- **Keybind hints** (`vector-keyboard-controls`, RhosGFX): keyboard keys + mouse buttons, Black / White /
+  Outline / No Outline — use them to show what to press in complex mechanics, tutorials, prompts.
+- **Emojis** (`vector-emojis`) instead of default emoji; **ranks** (`vector-ranks`: Bronze → Onyx, diamond /
+  hexagon / shield) for levels and leagues; **hats** (`vector-hats`) just in case.
+- **Season events** (`Events Icon Pack v3`, Gvesster): Christmas, Halloween, Valentine's Day.
+- **Stud UI Kit V2 [Bespoke]**: ready stud-style frames for the owner's own games and Catch the Artist (agreed with Bespoke) — never for other
+  commissions / client games (license).
+Uploading: vector icons only, and only to group 924166676 — see `claude-setup/NO-UPLOADS.md`.
+
+### Robux Shop showcase (Studs, 2026-12-03 — built in Ragdoll Sledding `StarterGui.ShopShowcase`, waiting for review)
+Layout from the Bespoke shop in Catch the Artist (sheet `studio-brain/03 References/files/ui/theme-sheets/bespoke-*`),
+look = Studs. `K.Panel{Aspect=1.45, HeaderHeight=0.12, Margin=0.02, Color="Secondary"}`, size 0.6 × 0.82,
+header button "Gift Shop" (Premium, no studs). Body = transparent ScrollingFrame + UIListLayout (scale padding),
+rows sized by width with `UIAspectRatioConstraint` (DominantAxis Width):
+- Section titles: plain `K.Text` Heavy rows (aspect 14).
+- **Starter pack banner** (aspect 3.1): `K.Surface` Info; `FancyText` "STARTER PACK" TextGold top-left; dark
+  Inset tag "EPIC BUNDLE" (TextPurple) top-right; 3 `K.Card` Epic in a horizontal list; right column: clock icon +
+  "Ends in hh:mm:ss", Primary buy button with crossed-out price (`PriceText`), FancyText "ONE TIME ONLY!";
+  footer line "Owned items give Coins instead!".
+- **Gamepass cards** 2 × 2 (row aspect 4.2, cards 0.49 wide, each its own role colour): icon 0.56 RelativeYY at
+  x 0.16 with a Sunray 0.95 behind it, title + perk left-aligned at x 0.34, Primary buy bottom-right (no studs).
+- **Coin tiers** 3 in a row (aspect 3.3): Surface Primary, amount TextGold with brown stroke (green money text
+  on a green card is unreadable), coin icon + Sunray, dark Inset tag "% EXTRA" (best tier = TextRainbow,
+  scrolled by UIMotion), Secondary buy with crossed-out price.
+- Motion (`ShopShowcaseController`): Windows.Open + cards Pop staggered 0.04 s, sunrays `Spin`, rainbow
+  `Gradient.Scroll`, `Pulse` 0.04 + `Effects.Shine` every 2.5 s on the pack's buy button, live countdown.
+  Verified in Play: sunray rotation changes, rainbow keypoints change, window scale 1.0, no errors, all text fits,
+  nothing leaves its card.

@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/scripts/i2s/geom.py"
-lines: 238
+lines: 239
 ---
-> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/geom.py` (2026-11-20, 238 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/geom.py` (2026-12-06, 62ff3a5, 239 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """Cameras, mesh helpers and a numpy z-buffer rasteriser. Pure numpy/scipy, no bpy.

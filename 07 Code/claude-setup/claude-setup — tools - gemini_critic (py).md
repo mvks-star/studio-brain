@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/claude-setup/tools/gemini_critic.py"
-lines: 86
+lines: 87
 ---
-> Код из `rstudio-skills/claude-setup/tools/gemini_critic.py` (2026-11-20, 86 строк). Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/claude-setup/tools/gemini_critic.py` (2026-12-06, 62ff3a5, 87 строк). Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """Gemini render critic (copied from video-skills, branch ccr-db1559b0-uq9a9a). python3 claude-setup/tools/gemini_critic.py --kind ui|character --ref REF.png --render R1.png [R2.png ...] [--focus "face, hair"] [--code src.js] [--effort high] [--out notes.md]

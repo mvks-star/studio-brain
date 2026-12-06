@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-vfx/kit/VFXPresets.luau"
-lines: 343
+lines: 344
 ---
-> Код из `rstudio-skills/roblox-vfx/kit/VFXPresets.luau` (2026-11-20, 343 строк). Карточка: [[roblox-vfx]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-vfx/kit/VFXPresets.luau` (2026-12-06, 62ff3a5, 344 строк). Карточка: [[roblox-vfx]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --!strict

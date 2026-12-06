@@ -2,14 +2,14 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-vfx/kit/VFXTextures.luau"
-lines: 1088
+lines: 1089
 ---
-> Код из `rstudio-skills/roblox-vfx/kit/VFXTextures.luau` (2026-11-20, 1088 строк). Карточка: [[roblox-vfx]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-vfx/kit/VFXTextures.luau` (2026-12-06, 62ff3a5, 1089 строк). Карточка: [[roblox-vfx]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
-﻿--!strict
+--!strict
 -- VFXTextures: catalogue key -> image asset id. Keys and what each texture shows: catalog/textures.tsv + catalog/README.md.
 -- RG rings/vortex, FX fire, TG targets, ST stars, CP circular, GB gunshots/streaks, CC circles+squares, SH shiny glints,
 -- OR bubbles, WS ornaments (black bg), SP spirograph, XO shaded spheres, RS random (538), VX-/WF-/EK = source kit textures.

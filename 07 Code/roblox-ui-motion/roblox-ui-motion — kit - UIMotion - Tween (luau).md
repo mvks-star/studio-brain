@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-motion/kit/UIMotion/Tween.luau"
-lines: 282
+lines: 283
 ---
-> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Tween.luau` (2026-11-20, 282 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Tween.luau` (2026-12-06, 62ff3a5, 283 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[
@@ -290,5 +290,4 @@ function Tween.SetBaseRotation(object: GuiObject, rotation: number)
 end
 
 return Tween
-
 ```

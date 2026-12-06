@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-designer/kit/examples/BrickpopTestController.luau"
-lines: 41
+lines: 42
 ---
-> Код из `rstudio-skills/roblox-ui-designer/kit/examples/BrickpopTestController.luau` (2026-11-20, 41 строк). Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-designer/kit/examples/BrickpopTestController.luau` (2026-12-06, 62ff3a5, 42 строк). Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 -- Test controller for the Brickpop practice frames (StarterPlayerScripts, LocalScript).

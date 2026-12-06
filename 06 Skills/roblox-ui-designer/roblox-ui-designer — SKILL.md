@@ -2,11 +2,15 @@
 type: source
 tags: [snapshot, roblox-ui-designer]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-designer/SKILL.md"
 ---
-> Снимок `rstudio-skills/roblox-ui-designer/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-ui-designer/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: roblox-ui-designer
+description: Act as a Roblox UI/UX designer: design and build windows, HUD pieces, popups, shops, inventories, crates/gacha, rewards, stats, season pass, results and settings screens in Roblox Studio with the bundled UIKit (themes "Studs" = chunky gradient buttons, black bevels, stud texture, translucent dark panels; "Bright" = glossy navy panels, tinted outlines, rounded corners). Use whenever the user asks to make, redesign, restyle, recolour, polish or review any in-game UI/GUI/ScreenGui/Frame in Roblox, or to analyse UI templates / reference screenshots. Works in any game. For animation (hover, open/close, reveals, confetti, counters) also load the roblox-ui-motion skill.
+---
 
 # Roblox UI Designer
 
@@ -39,8 +43,13 @@ Files in this skill:
   notifications, boosts, forever pack, OP deal, spin wheel, update board, overhead tag, HUD tiles)
   with the kit recipe for each.
 
+**Etalons first:** every window goes through the gate in `etalons/README.md` (measure the layout
+etalon → spec card → build in the Studs theme → `ETALON | MINE | OVERLAY` composite → layout diff → owner ok).
+
 Read `design-system.md` + `components.md` before building. Read `ux-patterns.md` and the gallery
 when designing a new screen type.
+
+> **Lessons rule:** read this skill's lessons / "Частые ошибки" before a job; add new lessons right after (`claude-setup/LEARNING.md`).
 
 ## Workflow
 
@@ -84,10 +93,25 @@ when designing a new screen type.
 
 ## Lessons from the user (art-director reviews, Nov 2026)
 
+- **Identify the font before building text** (owner, 2026-12-05, TDS level bar copy). I guessed FredokaOne; the owner saw Montserrat. Run
+  `replicate-mode/scripts/study_tools.py font --box ... --text ... --light` (`--light` for white text on dark). It
+  ranks Roblox's own fonts from Studio's `content/fonts`. Pick the best **Roblox** face; Segoe and Arial don't exist in
+  Roblox. For heavy white HUD numbers with a black stroke, Montserrat Heavy/Black is the usual match, one size smaller
+  than FredokaOne at the same height.
+
 - **Always the game's own theme.** Never invent a new theme or font; the existing kit theme and
   header style are the brand. "Think differently" means better layout and spacing, not new looks.
-- **References = layout only.** Take structure (columns, lanes, where buttons sit, how states read)
-  from reference screenshots; never copy their colours, frame shapes or title treatment 1:1.
+- **References = layout only; look = the one default theme** (owner, confirmed again 2026-12-02).
+  References come from many authors with different styles; take structure (grid, lanes, where buttons
+  sit, which states exist) and build it in the **Studs** theme (from the Bespoke Stud UI Kit). Never copy
+  an author's colours, frame shapes or title treatment. The CTA quests frame is Bespoke too, so its
+  1:1 copy already was this theme. New themes only through an element sheet (`etalons/README.md`).
+- **Etalon gate, first run (Playtime vs X-24, 2026-12-02):** a `UIGridLayout` placed straight in a
+  padded `Body` sizes cells from the unpadded box → wraps to 3 columns; put the grid in an inner
+  `Grid` frame (Size 1,1). Cells + gaps must sum ≤ 1 (4×0.24 + 3×0.0125). A button with
+  `SizeConstraint = RelativeYY` needs X scale = Y scale. A UIStroke `Border` draws outside the frame —
+  for an inner rim shrink the rim frame by the thickness. X-24 headers are smooth (no studs, no
+  slash) — but that was the author's look; we rebuild in Studs. Composite: `kit/etalon-compare.ps1`.
 - **Mock in Figma first when the layout is new.** You cannot see Studio; Figma screenshots let you
   judge composition. Workflow: `create_new_file` → `create_session` → upload the needed icons from
   `assets/icons/` with `upload_assets` (POST each PNG; retry timeouts — check every returned hash is
@@ -145,6 +169,24 @@ when designing a new screen type.
 - Approved screens are master templates — see `reference/ux-patterns.md` (Season / Battle pass,
   Quests, Offer popup / Revive).
 
+### From the X posts review (6.12, vault hub `03 References/X Posts 2026-12-06.md`)
+- **Creative custom frames (owner rule):** a frame is themed from the game's world, not a generic box
+  that pops in (thief's computer = CRT/console/glitch; comic = halftone + slam title; seasonal = decor
+  layer). Choreography and timings: `roblox-ui-motion` → "Creative custom frames".
+- **Screen checklist for a simulator** = the 33 frames of AkieDev's Cartoon UI Pack (vault note
+  `AkieDev — Ultimate Cartoon UI Pack`): we still miss Don't Leave gift, Welcome Back offline earnings
+  (Claim x10 for R$), Summon Weather, Fuse Machine, Friend Rewards, Community Verify, Admin Panel.
+- **Seasonal event = decor layer over the existing window** (garland frame, snow caps on tabs and icons,
+  seasonal icons), layout untouched (KarmaIsABad Christmas pack).
+- **Offer cards:** each pass card in its own colour (gradient + sunray + halftone), icon left, title with
+  "!", 2 lines, green R$ button; wide banners with gold corner brackets for the main offers on top
+  (maryam_uiux). Battle pass: final-tier column always visible + Premium / Elite bundle offers under the
+  grid, leaderboard with a pinned "YOU" row (R9Builds).
+- **Proposal ❓ (not tested here): build a new frame in passes**, each checked with a screenshot (imkenz's
+  AI tool): 0 three layout concepts from a numbered layout library → 1 grey wireframe on a 20 px grid →
+  2-3 palette (header colour + ONE focal colour) → 4 studs overlay 0.3 → 5 effects (stripes, rays,
+  exactly ONE shine, selection ring) → 5 text, every label centred → final.
+
 ## Non-negotiable style rules
 
 - Scale-only sizing (`UDim2.fromScale`) + `UIAspectRatioConstraint` on every window and on rows sized by width in a UIListLayout — nowhere else (no ARC on grid cells or nested plain frames; see `reference/ui-resources-tips.md` §5).
@@ -181,6 +223,16 @@ when designing a new screen type.
   of the notch and Roblox's own buttons; giant readable fonts; check in the device emulator.
 - **Juice every action**: sound, `+1` floating numbers, small camera shake, fast-fading debris; rising
   pitch on repeated pickups; delay reward reveals (shake ×3 → crack → reveal) instead of instant pop.
+- **Player names (owner rule 2026-11-26, very important):**
+  - In every mock/template, any label that will show a player name gets the placeholder
+    **`OnlyTwentyCharacters`** (exactly 20 chars = Roblox maximum for both username and display name).
+    Check it fits. If it doesn't, fix the layout until the 20-char name fits perfectly: widen the box,
+    or `TextScaled = true` + `UITextSizeConstraint` (MaxTextSize = the normal size, MinTextSize ≥ ~12)
+    so long names shrink and short ones stay normal. Never let it overflow, wrap onto two lines or get
+    cut with "…".
+  - **Username** (`Player.Name`) is always shown with **`@`**: `@Bacon`. **Display name**
+    (`Player.DisplayName`) is shown as is, **without `@`**: `Bacon`. When both are shown (profile,
+    trade, gift list): display name big on top, `@username` smaller and greyer under it.
 
 ## Code conventions when wiring
 
@@ -213,3 +265,10 @@ Rules from the owner's reviews, format "wrong → right". Add one line per corre
 - Surfaces without gloss → static gloss ImageLabel `rbxassetid://112589768271794` on every button and header (clipped to the element).
 - Square tile buttons (Rebirth, Stats, Index, Backpack, Teleport, Settings): label TextLabel directly in the button, `Size = {1,0},{0.25,0}`, `Position = {0,0},{0.825,0}` (overlaps the bottom edge like the reference).
 - Card depth `UIShadow`: `Offset = {0,0},{0.06,0}`, `Spread = {0.03,0},{0,0}`, BlurRadius 0, colour = dark border tint (other elements: tune per element).
+- UI built at runtime by a client script (UIKit calls in `Start`) → **frames are pre-made in `StarterGui`** (built once with `execute_luau` in edit mode and saved with the place, `Visible = false`, repeatable cards as an invisible `Template`). The controller only finds them, clones `Template`, fills text and wires buttons. Designers must be able to open and edit the frame in Studio without reading code. Applies even when the game's existing HUD is runtime-built (owner 28.11, inventory v1).
+- Gloss / shine / studs / glow sticking out of a header, button or card → every decoration is clipped to its surface (`ClipsDescendants` on the surface or its BG frame; CanvasGroup only for rounded clipping). Check numerically after building: no descendant's AbsolutePosition/Size may cross its surface's bounds (owner 28.11: header shine crossed the header edge).
+- Header counters without a label or icon ("1/1", "18/100") → no numbers the player cannot read at a glance; a header pill needs an icon or a word and a reason to exist.
+- Simulator controls copied into a non-simulator game (Equip Best, Unequip All, Delete, slot counters) → controls follow the game's genre. One-per-slot loadouts (one sled, one trail) need only EQUIP / EQUIPPED. Deleting owned items is pointless; if items should leave the inventory it is SELL, and only in games with that economy (owner 28.11).
+- UI/UX remarks written only into the game note or memory → **every UI/UX lesson goes into this skill immediately** (this list / ux-patterns), then push.
+- Rounded corners on bars, backgrounds or tiles in a theme whose surfaces are square (quests 29.11: rounded bonus bar + rounded icon tile in a square Studs window) → **keep the theme's shape language everywhere**: square theme = no UICorner on anything (bars, fills, tracks, pills, badges, icon tiles); rounded theme = the theme's radius everywhere. Never add a UICorner by habit; take corners only from the theme (`UIKit.Theme.Corners`). Check before showing: list every UICorner in the frame.
+- Owner-approved frames from live games are the best reference: **Catch the Artist's quest frame (Bespoke kit, bought by the CTA owner) is THE quest window (owner 29.11)** — use the kit builder `roblox-starter-kit/kit/StarterGui/build_quests_frame.luau` (1:1 copy; options: 3 rows / scroll for 5+ / pinned bonus quest). The earlier quest window built from the Figma "Scene / Quests" mock was rejected ("полная хуйня") — do not rebuild it. Rule: when the owner names a live-game frame as the base, copy it 1:1 by serializing the Studio tree, never re-draw it.

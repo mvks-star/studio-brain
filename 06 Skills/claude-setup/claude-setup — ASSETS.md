@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, claude-setup]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/claude-setup/ASSETS.md"
 ---
-> Снимок `rstudio-skills/claude-setup/ASSETS.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/claude-setup/ASSETS.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
 
 # Shared asset ids (owner's picks, all skills)
 

@@ -2,11 +2,15 @@
 type: source
 tags: [snapshot, roblox-build-fx]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-build-fx/SKILL.md"
 ---
-> Снимок `rstudio-skills/roblox-build-fx/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-build-fx]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-build-fx/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-build-fx]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: roblox-build-fx
+description: Roblox "build it piece by piece" effects with the bundled Assembler module - when a player buys/unlocks something (tycoon buttons, plot upgrades, placed furniture, rebuilt structures) its parts assemble like Lego: burst-and-snap, drop from the sky with bounce, rise from the ground, pop/grow, white flash-in, spiral, slide-in, plus finish effects (shake, squash pulse, white flash, dust puff). Optimised (one Heartbeat, BulkMoveTo) and restores every part exactly. Use whenever the user asks for a build/assemble/unlock/purchase reveal animation for 3D models, tycoon build effects, or a replacement for a ButtonService-style scatter tween.
+---
 
 # Roblox Build FX (Assembler)
 

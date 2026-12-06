@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/StarterPlayerScripts/Kit/Modules/Hud.luau"
-lines: 279
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/StarterPlayerScripts/Kit/Modules/Hud.luau"
+lines: 326
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/StarterPlayerScripts/Kit/Modules/Hud.luau` (2026-11-20, 279 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/StarterPlayerScripts/Kit/Modules/Hud.luau` (2026-12-06, 62ff3a5, 326 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 local Players = game:GetService("Players")
@@ -20,6 +20,8 @@ local RemoteBank = require(Kit:WaitForChild("RemoteBank"))
 local PlayerData = require(script.Parent:WaitForChild("PlayerData"))
 
 local SECONDS_PER_DAY = 86400
+local SocialConfig = if Kit:FindFirstChild("SocialConfig") then require(Kit.SocialConfig) else nil
+local SOCIAL_WINDOW = if SocialConfig then SocialConfig.Window or "SocialRewards" else "SocialRewards"
 
 local Hud = {}
 
@@ -106,8 +108,20 @@ local function buildButtons()
 	local holder = UIKit.new("Frame", { Name = "Buttons", Size = UDim2.fromScale(0.3, 0.13), Position = UDim2.fromScale(0.99, 0.97), AnchorPoint = Vector2.new(1, 1), Parent = gui })
 	UIKit.new("UIListLayout", { FillDirection = Enum.FillDirection.Horizontal, HorizontalAlignment = Enum.HorizontalAlignment.Right, Padding = UDim.new(0.03, 0), SortOrder = Enum.SortOrder.LayoutOrder, Parent = holder })
 	local buttons = {}
-	for index, spec in { { "Shop", "Shop", "$", "Primary" }, { "Daily", "Daily", "D", "Premium" }, { "Gifts", "Gifts", "G", "Info" }, { "Codes", "Codes", "#", "Secondary" } } do
-		local tile = UIKit.HUDTile({ Name = spec[1], Text = spec[2], Glyph = spec[3], Color = spec[4], Size = UDim2.fromScale(1, 1), LayoutOrder = index, Parent = holder })
+	local specs = {
+		Shop = { "Shop", "Shop", "$", "Primary" },
+		Daily = { "Daily", "Daily", "D", "Premium" },
+		Gifts = { "Gifts", "Gifts", "G", "Info" },
+		Codes = { "Codes", "Codes", "#", "Secondary" },
+		Social = { SOCIAL_WINDOW, "Rewards", "+", "Primary" },
+	}
+	for index, id in Config.HudButtons or { "Shop", "Daily", "Gifts", "Codes" } do
+		local spec = specs[id]
+		if not spec then
+			warn("[Hud] Unknown HudButtons entry " .. tostring(id))
+			continue
+		end
+		local tile = UIKit.HUDTile({ Name = if id == "Social" then "SocialTile" else spec[1], Text = spec[2], Glyph = spec[3], Color = spec[4], Size = UDim2.fromScale(1, 1), LayoutOrder = index, Parent = holder })
 		tile.Activated:Connect(function()
 			Hud:Open(spec[1])
 		end)
@@ -250,6 +264,27 @@ local function buildCodes()
 	end)
 end
 
+local function buildSocial()
+	if not SocialConfig then
+		warn("[Hud] Kit.SocialConfig missing, no social window")
+		return
+	end
+	local panel = window(SOCIAL_WINDOW, "Free Rewards", "Header")
+	local list = UIKit.new("Frame", { Name = "List", Size = UDim2.fromScale(0.94, 0.85), Position = UDim2.fromScale(0.5, 0.5), Parent = panel.Body })
+	UIKit.new("UIListLayout", { Padding = UDim.new(0.02, 0), SortOrder = Enum.SortOrder.LayoutOrder, Parent = list })
+	local actions = SocialConfig.Sorted()
+	for index, entry in actions do
+		local row = UIKit.Inset({ Name = entry.Id .. "Row", Style = "Dark", Size = UDim2.fromScale(1, 1 / math.max(#actions, 4) - 0.02), LayoutOrder = index, Parent = list })
+		UIKit.Text({ Name = "Label", Text = entry.Info.Name, AlignX = "Left", Size = UDim2.fromScale(0.6, 0.7), Position = UDim2.fromScale(0.04, 0.5), AnchorPoint = Vector2.new(0, 0.5), Max = 24, Parent = row })
+		local button = UIKit.Button({ Name = entry.Id, Text = "", Color = "Primary", Size = UDim2.fromScale(0.32, 0.8), Position = UDim2.fromScale(0.97, 0.5), AnchorPoint = Vector2.new(1, 0.5), Studs = false, Parent = row })
+		UIKit.Text({ Name = "Reward", Text = "", Size = UDim2.fromScale(0.9, 0.7), Position = UDim2.fromScale(0.5, 0.5), Max = 22, ZIndex = 12, Parent = button })
+		local done = UIKit.Text({ Name = "Done", Text = "DONE", Size = UDim2.fromScale(1, 1), Position = UDim2.fromScale(0.5, 0.5), Max = 22, ZIndex = 13, Parent = button })
+		done.BackgroundTransparency = 0.2
+		done.BackgroundColor3 = Color3.fromRGB(40, 120, 60)
+		done.Visible = false
+	end
+end
+
 function Hud:Start()
 	if not Config.KitHud then
 		return
@@ -268,10 +303,21 @@ function Hud:Start()
 
 	buildCurrencies()
 	local buttons = buildButtons()
-	buildShop()
-	buildDaily(buttons.Daily)
-	buildGifts(buttons.Gifts)
-	buildCodes()
+	if buttons.Shop then
+		buildShop()
+	end
+	if buttons.Daily then
+		buildDaily(buttons.Daily)
+	end
+	if buttons.Gifts then
+		buildGifts(buttons.Gifts)
+	end
+	if buttons.Codes then
+		buildCodes()
+	end
+	if buttons[SOCIAL_WINDOW] then
+		buildSocial()
+	end
 
 	RemoteBank.Notify.OnClientEvent:Connect(function(message)
 		if type(message) == "string" then

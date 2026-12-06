@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-game-growth]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-game-growth/reference/analytics-playbook.md"
 ---
-> Снимок `rstudio-skills/roblox-game-growth/reference/analytics-playbook.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-game-growth]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-game-growth/reference/analytics-playbook.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-game-growth]] · Репозиторий: [[rstudio-skills]]
 
 # Analytics playbook
 

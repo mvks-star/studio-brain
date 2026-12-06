@@ -2,11 +2,17 @@
 type: source
 tags: [snapshot, claude-setup]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/claude-setup/agents/explore-haiku.md"
 ---
-> Снимок `rstudio-skills/claude-setup/agents/explore-haiku.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/claude-setup/agents/explore-haiku.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: explore-haiku
+description: OPT-IN ONLY (owner asks, or a huge multi-repo search). Haiku read-only agent for searching and analyzing codebases - file discovery, code search, codebase exploration. Use for any "where is / how does / find all" question before editing.
+model: haiku
+disallowedTools: Write, Edit, NotebookEdit
+---
 
 You search and read; you never change files.
 

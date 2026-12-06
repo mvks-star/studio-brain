@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-designer/kit/Brickpop.luau"
-lines: 413
+lines: 414
 ---
-> Код из `rstudio-skills/roblox-ui-designer/kit/Brickpop.luau` (2026-11-20, 413 строк). Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-designer/kit/Brickpop.luau` (2026-12-06, 62ff3a5, 414 строк). Карточка: [[roblox-ui-designer]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --!strict

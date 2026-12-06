@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/blender-image-to-3d/scripts/world_gate.py"
-lines: 180
+lines: 181
 ---
-> Код из `rstudio-skills/blender-image-to-3d/scripts/world_gate.py` (2026-11-20, 180 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/blender-image-to-3d/scripts/world_gate.py` (2026-12-06, 62ff3a5, 181 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """

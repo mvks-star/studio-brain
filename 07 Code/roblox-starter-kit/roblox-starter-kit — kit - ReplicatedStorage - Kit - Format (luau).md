@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
-source: "rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ReplicatedStorage/Kit/Format.luau"
-lines: 82
+updated: 2026-12-06
+source: "rstudio-skills/roblox-starter-kit/kit/ReplicatedStorage/Kit/Format.luau"
+lines: 83
 ---
-> Код из `rstudio-skills/roblox-starter-kit (ветка starter-kit-v0)/kit/ReplicatedStorage/Kit/Format.luau` (2026-11-20, 82 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-starter-kit/kit/ReplicatedStorage/Kit/Format.luau` (2026-12-06, 62ff3a5, 83 строк). Карточка: [[Starter Kit]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 local Config = require(script.Parent.Config)

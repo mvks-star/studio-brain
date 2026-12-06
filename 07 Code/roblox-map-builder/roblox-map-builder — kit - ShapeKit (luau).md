@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-map-builder/kit/ShapeKit.luau"
-lines: 299
+lines: 300
 ---
-> Код из `rstudio-skills/roblox-map-builder/kit/ShapeKit.luau` (2026-11-20, 299 строк). Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-map-builder/kit/ShapeKit.luau` (2026-12-06, 62ff3a5, 300 строк). Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --!strict

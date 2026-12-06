@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-vfx]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-vfx/reference/gotchas.md"
 ---
-> Снимок `rstudio-skills/roblox-vfx/reference/gotchas.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-vfx]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-vfx/reference/gotchas.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-vfx]] · Репозиторий: [[rstudio-skills]]
 
 # Gotchas
 

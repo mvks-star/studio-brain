@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-map-builder/kit/ShapeProbe.luau"
-lines: 154
+lines: 155
 ---
-> Код из `rstudio-skills/roblox-map-builder/kit/ShapeProbe.luau` (2026-11-20, 154 строк). Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-map-builder/kit/ShapeProbe.luau` (2026-12-06, 62ff3a5, 155 строк). Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 -- ShapeProbe: measure the geometry of any MeshPart with raycasts, in the mesh's LOCAL axes,

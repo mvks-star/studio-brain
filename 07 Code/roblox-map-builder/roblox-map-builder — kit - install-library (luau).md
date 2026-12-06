@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-map-builder/kit/install-library.luau"
-lines: 615
+lines: 616
 ---
-> Код из `rstudio-skills/roblox-map-builder/kit/install-library.luau` (2026-11-20, 615 строк). Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-map-builder/kit/install-library.luau` (2026-12-06, 62ff3a5, 616 строк). Карточка: [[roblox-map-builder]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 -- install-library.luau: build ServerStorage.ShapeLibrary from the mesh packs present in this place.

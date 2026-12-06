@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, roblox-ui-motion]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-motion/reference/motion-guide.md"
 ---
-> Снимок `rstudio-skills/roblox-ui-motion/reference/motion-guide.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-ui-motion/reference/motion-guide.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
 
 # UIMotion guide
 
@@ -118,6 +118,17 @@ Punch the clicked card (0.1); details preview `Pop(preview, 0, 0.75)` + `Tween.L
 Hide all slot parts with `SetLayer(part, "Scale", "Pop", 0)` first, then `Stagger(slots, 0.18, ...)`:
 card Pop (delay .25) + alternating ±14° elastic rotation, pill/category Pop, ring per card, confetti
 + rays only for Epic+. Buttons pop after the last card; refunds float up with `Numbers.Float`.
+
+### Results screen (measured: asurauiux, see SKILL.md timings)
+1. Background wipes over the screen 0-0.2 s (dimmer + themed panel), top/bottom bars slide in.
+2. Title: `Pop` from scale ≈2.5 with a rotation layer `-8 → 0` (Back), ≈0.27 s, settles at the top.
+3. Rows: `Stagger(rows, 0.134, ...)` sliding in from the left with a short blur/fade; values already set.
+4. Pause ≈0.7 s, then the main result (rank / reward) slams in last: scale ≈2 → 1 with tilt, rows shift down.
+5. Continue button slides up ≈0.5 s after the rank. Exit: fade the whole screen ≈0.26 s.
+
+### Egg hatch (measured: RoDepot)
+Eggs in front of the camera wobble with growing amplitude ≈1.7 s (skippable) → squash to ≈0.5 → jump
+to ≈1.3 → white silhouette of the pet (`Flash`) → full colour + rarity ring. Total ≈2.5 s.
 
 ### Currency counter
 `Numbers.Count(label, cash, {Template=..., Prefix="$", Format="Commas", Flash={Loss=red, Gain=green}})`

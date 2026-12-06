@@ -2,11 +2,15 @@
 type: source
 tags: [snapshot, roblox-cutscenes]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-cutscenes/SKILL.md"
 ---
-> Снимок `rstudio-skills/roblox-cutscenes/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-cutscenes/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: roblox-cutscenes
+description: Roblox cutscene director - builds modular, removable client cutscenes in Roblox Studio with the bundled Cutscene kit (scripted camera shots and fly-throughs that follow moving targets, FOV tweens and punches, camera shake module, cinematic letterbox bars, screen shade/blackout, colour flashes, subtitles, props that spawn/drop/rise/charge, auto cleanup, controls and HUD lock/restore) and part-touch triggers. Use whenever the user asks for a cutscene, intro, cinematic, camera sequence, boss/monster reveal, story or explainer scene, onboarding intro, screen shake, letterbox/black bars, fade to black or flash effect in a Roblox game. Pairs with roblox-game-growth (which onboarding format to pick) and roblox-ui-motion.
+---
 
 # Roblox Cutscenes
 

@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-motion/kit/UIMotion/Effects.luau"
-lines: 457
+lines: 458
 ---
-> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Effects.luau` (2026-11-20, 457 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Effects.luau` (2026-12-06, 62ff3a5, 458 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[
@@ -465,5 +465,4 @@ function Effects.WatchPlayerGui()
 end
 
 return Effects
-
 ```

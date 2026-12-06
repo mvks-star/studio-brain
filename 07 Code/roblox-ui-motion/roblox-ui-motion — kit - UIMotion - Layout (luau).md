@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-motion/kit/UIMotion/Layout.luau"
-lines: 99
+lines: 100
 ---
-> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Layout.luau` (2026-11-20, 99 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/Layout.luau` (2026-12-06, 62ff3a5, 100 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[

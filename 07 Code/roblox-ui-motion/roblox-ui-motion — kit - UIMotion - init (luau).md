@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-ui-motion/kit/UIMotion/init.luau"
-lines: 62
+lines: 63
 ---
-> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/init.luau` (2026-11-20, 62 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-ui-motion/kit/UIMotion/init.luau` (2026-12-06, 62ff3a5, 63 строк). Карточка: [[roblox-ui-motion]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[
@@ -70,5 +70,4 @@ UIMotion.Punch = UIMotion.Effects.Punch
 UIMotion.Shake = UIMotion.Effects.Shake
 
 return UIMotion
-
 ```

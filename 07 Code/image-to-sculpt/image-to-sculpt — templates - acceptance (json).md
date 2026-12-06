@@ -2,11 +2,11 @@
 type: code
 tags: [code, json]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/templates/acceptance.json"
-lines: 8
+lines: 9
 ---
-> Код из `rstudio-skills/image-to-sculpt/templates/acceptance.json` (2026-11-20, 8 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/templates/acceptance.json` (2026-12-06, 62ff3a5, 9 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```json
 {

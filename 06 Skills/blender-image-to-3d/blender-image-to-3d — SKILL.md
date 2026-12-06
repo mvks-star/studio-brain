@@ -2,11 +2,16 @@
 type: source
 tags: [snapshot, blender-image-to-3d]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/blender-image-to-3d/SKILL.md"
 ---
-> Снимок `rstudio-skills/blender-image-to-3d/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/blender-image-to-3d/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: blender-image-to-3d
+description: Build a game-ready 3D asset in Blender from reference images (concept art, photos, turnarounds, sketches, screenshots) for any category, including characters, creatures, architecture, vehicles, props, weapons and environment pieces, through gated phases with rendered evidence compared against the reference. Use this whenever a user supplies or mentions a reference image and wants a 3D model or game asset made from it (modelled, blocked out, sculpted, retopologised, textured, rigged, animated or exported for a game engine), even when Blender is not named. Includes bpy scripts for scene calibration, review renders matched to the reference camera, silhouette measurement, validation, baking, GLB/FBX export with manifests, and clean reimport.
+license: MIT
+---
 
 # Blender image to 3D
 
@@ -29,6 +34,45 @@ its silhouette passes.
 `references/delivery-and-acceptance.md` passes, the compare sheets show no measured deviation
 above the phase tolerance, and every dimension or side that the reference did not show is listed
 as inferred. Say so when a single image forces inference; do not present a guessed back as fact.
+
+## Hybrid mode (studio-brain, owner's PC) — read this first
+
+> **Read `references/roblox-lessons.md` first** — lessons from real runs (what failed and what worked). After every run add new lessons there (`claude-setup/LEARNING.md`).
+
+The owner's PC has no system Python (only the Microsoft Store stub) and the work runs through a live Blender MCP
+session, so the skill is used in a hybrid way:
+
+- **Compare inside Blender:** use `scripts/bl_compare.py` (numpy, runs in Blender) instead of `compose_review.py`
+  (needs Pillow). Same gate numbers (IoU after bbox alignment, aspect, 10 band widths) plus **per-part numbers**
+  (`parts={name: rgb}` → bbox and area of every colour part as fractions of the silhouette, ref vs render) and a
+  diff image (grey both, red ref only, blue render only). `world_gate.py` already runs in Blender: use it for
+  orthographic views so scale and axis errors count. Sheets and crops: ffmpeg (installed via winget).
+- **References (owner rule 2026-11-23, saves generations):** three images by default — **hero** (3/4 view),
+  **turnaround** (front, side, back, top on one sheet, 2048 px so each view stays >= 500 px) and **exploded
+  diagram** (the parts pulled apart). Switch to **one view per image** (1024-2048 px, strict orthographic, flat
+  background, ruler) only when the model is complex or the gates stall: a small multi-view sheet is too coarse
+  (1 px ≈ 5 cm on a 280 px view) and AI sheets disagree between views — record conflicts, trust the hero.
+- **Design spec before the build (untested, 2026-11-23):** Gemini (better vision) turns the three images into a numbers-only build spec
+  (proportions in % of length, parts list with exact counts, hex per material and glow, glow parts, moving
+  parts, conflicts). Claude builds **from the spec**, the images only check the result; the spec numbers are
+  what the per-part gates compare. Prompt and example: `references/design-spec.md`.
+- **Paint small repeated detail, don't model it (untested, 2026-11-23):** kernels, rivets, bricks, stitches, tiny windows → a texture,
+  colour bands or a few stepped faces on one simple primitive (corn cob = tapered cylinder with painted rows),
+  not hundreds of little meshes. Model it only if it changes the silhouette. **Exception (27.11): signature details
+  (curls, flames, crystals, rope, handles — the things the object is recognised by) are always geometry**; painting them
+  away is why sleds round 2 failed.
+- **Build** with bpy/bmesh code in a parameter file (rerunnable), never `bpy.ops.object.join` through MCP (times
+  out); merge meshes with bmesh. Export FBX takes < 0.1 s.
+- **Gates:** blockout IoU >= 0.85, forms >= 0.90, proportions 5 % / 2 %, every part delta (x0, x1, y0, y1, area)
+  within 0.03 before details. Write mismatches as numbers.
+- **Owner review of close-ups is a gate too** (numbers miss interior details); the owner's fixes become rules in
+  the vault note `04 Workflow/Low-poly Model Pipeline.md`.
+- **Game-ready delivery (owner rule):** moving parts (propeller, wheels, sails, doors) are separate objects with
+  the origin on the rotation axis; everything static is merged into **one mesh per material** so a colour change
+  in Studio recolours the whole material; all parts stay in place so the FBX imports as one assembled Model.
+  The owner does Import 3D in Studio (no uploads by Claude).
+- Codex: preferred Blender worker (owner 2026-11-26), runs headless Blender from a task .md; see roblox-lessons.md.
+- **Route A+ (LPM, approved 27.11) is the default build method — read `references/lpm-rules.md` before modelling.** Audit table with signature details before code; `scripts/lpm.py` + `scripts/lpm_kit.py` builders (lathe, sweep, grid_box+bend, handle_arc, flame, blob…) instead of boxes; one cause per round, max 3 rounds; held-out 3/4 view; `bl_compare` centroid / band_max / raw; `scripts/bl_qa.py` gates + EEVEE hero and turntable for the owner review; `lpm.finish_roblox` + `export_roblox` for delivery (glow cells → Neon). Generators (Hunyuan, fal) are not used.
 
 ## Runtime
 
@@ -346,4 +390,6 @@ Do not describe the asset as matching the reference where a measurement says oth
 
 Rules from the owner's reviews, format "wrong → right". Add one line per correction.
 
-- (none yet)
+- Model invented without the owner's reference images → always build from references (owner 2026-11-26).
+- Map/props/buildings assembled from Studio Parts → model them in Blender as meshes; Studio only for collision, placement, lighting, scripts (owner 2026-11-26).
+- Blocky primitives for curved cartoony shapes → trace the reference silhouettes and extrude/bevel (see roblox-lessons.md).

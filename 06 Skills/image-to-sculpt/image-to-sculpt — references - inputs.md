@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, image-to-sculpt]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/references/inputs.md"
 ---
-> Снимок `rstudio-skills/image-to-sculpt/references/inputs.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/image-to-sculpt/references/inputs.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 # Inputs
 

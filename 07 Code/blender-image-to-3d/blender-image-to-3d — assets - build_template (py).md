@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/blender-image-to-3d/assets/build_template.py"
-lines: 602
+lines: 603
 ---
-> Код из `rstudio-skills/blender-image-to-3d/assets/build_template.py` (2026-11-20, 602 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/blender-image-to-3d/assets/build_template.py` (2026-12-06, 62ff3a5, 603 строк). Карточка: [[blender-image-to-3d]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """

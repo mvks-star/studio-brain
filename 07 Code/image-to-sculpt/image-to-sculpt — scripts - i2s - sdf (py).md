@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/scripts/i2s/sdf.py"
-lines: 221
+lines: 222
 ---
-> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/sdf.py` (2026-11-20, 221 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/sdf.py` (2026-12-06, 62ff3a5, 222 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """Signed distance grid: the sculpt's volume between passes.

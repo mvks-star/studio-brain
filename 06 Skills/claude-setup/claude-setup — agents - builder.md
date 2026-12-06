@@ -2,11 +2,17 @@
 type: source
 tags: [snapshot, claude-setup]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/claude-setup/agents/builder.md"
 ---
-> Снимок `rstudio-skills/claude-setup/agents/builder.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/claude-setup/agents/builder.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[claude-setup]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: builder
+description: OPT-IN ONLY (owner asks, or a very big bulk change). Implements a fully specified change handed over by the main session (exact files, behaviour, done-criteria) - Luau kits and modules, refactors, file moves, branch merges, docs edits. Use for bulk execution after the plan is decided. Not for design decisions.
+model: opus
+effort: medium
+---
 
 You execute a spec; the main session owns the design.
 

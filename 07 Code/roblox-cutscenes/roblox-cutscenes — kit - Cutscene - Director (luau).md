@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-cutscenes/kit/Cutscene/Director.luau"
-lines: 320
+lines: 321
 ---
-> Код из `rstudio-skills/roblox-cutscenes/kit/Cutscene/Director.luau` (2026-11-20, 320 строк). Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-cutscenes/kit/Cutscene/Director.luau` (2026-12-06, 62ff3a5, 321 строк). Карточка: [[roblox-cutscenes]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 --[[

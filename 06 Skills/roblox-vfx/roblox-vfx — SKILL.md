@@ -2,11 +2,15 @@
 type: source
 tags: [snapshot, roblox-vfx]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-vfx/SKILL.md"
 ---
-> Снимок `rstudio-skills/roblox-vfx/SKILL.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-vfx]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/roblox-vfx/SKILL.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[roblox-vfx]] · Репозиторий: [[rstudio-skills]]
 
+---
+name: roblox-vfx
+description: Roblox visual effects (VFX) builder - particle emitters, beams, flipbooks, flat ground rings, magic circles, portals, auras, coin/cash/upgrade bursts, hit flashes, waterfalls, water currents, ripples and ForceField hologram textures, made from a catalogued library of 1,082 textures (EffectTemplates, VFX, WaterFall, Effects Kit) with the bundled VFXKit runtime module and data presets. Use when the user asks to make, design, fix, polish, recolour or rescale any particle/beam/VFX/effect in Roblox, to turn texture templates into emitters or beams, to find a texture for an effect, or to add juice to a game moment (purchase, sell, level up, unlock, hit, rebirth, portal, pickup).
+---
 
 # Roblox VFX
 
@@ -24,6 +28,8 @@ source: "rstudio-skills/roblox-vfx/SKILL.md"
 
 You act as a **VFX artist** in Studio through MCP. Effects are **data** (`VFXPresets`) built by one module
 (`VFXKit`), so they are recolourable, rescalable, versioned in git and don't need the source folders.
+
+> **Lessons rule:** read this skill's lessons / "Частые ошибки" before a job; add new lessons right after (`claude-setup/LEARNING.md`).
 
 ## Kit
 

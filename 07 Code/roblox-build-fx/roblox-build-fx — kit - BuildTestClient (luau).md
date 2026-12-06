@@ -2,11 +2,11 @@
 type: code
 tags: [code, luau]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/roblox-build-fx/kit/BuildTestClient.luau"
-lines: 57
+lines: 58
 ---
-> Код из `rstudio-skills/roblox-build-fx/kit/BuildTestClient.luau` (2026-11-20, 57 строк). Карточка: [[roblox-build-fx]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/roblox-build-fx/kit/BuildTestClient.luau` (2026-12-06, 62ff3a5, 58 строк). Карточка: [[roblox-build-fx]] · Репозиторий: [[rstudio-skills]]
 
 ```lua
 -- TEST ONLY: step on a pad in Workspace.BuildTest -> builds a local copy of

@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/scripts/i2s/report.py"
-lines: 282
+lines: 283
 ---
-> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/report.py` (2026-11-20, 282 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/report.py` (2026-12-06, 62ff3a5, 283 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """REPORT.md, the per-pass chart and a static review page.

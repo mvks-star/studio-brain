@@ -2,11 +2,11 @@
 type: code
 tags: [code, py]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/image-to-sculpt/scripts/i2s/inputs.py"
-lines: 412
+lines: 413
 ---
-> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/inputs.py` (2026-11-20, 412 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
+> Код из `rstudio-skills/image-to-sculpt/scripts/i2s/inputs.py` (2026-12-06, 62ff3a5, 413 строк). Карточка: [[image-to-sculpt]] · Репозиторий: [[rstudio-skills]]
 
 ```python
 """Front maps, generated or imported views, part masks, and text-to-image for idea-only inputs.

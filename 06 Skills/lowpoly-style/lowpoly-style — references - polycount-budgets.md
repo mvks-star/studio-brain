@@ -2,10 +2,10 @@
 type: source
 tags: [snapshot, lowpoly-style]
 status: snapshot
-updated: 2026-11-20
+updated: 2026-12-06
 source: "rstudio-skills/lowpoly-style/references/polycount-budgets.md"
 ---
-> Снимок `rstudio-skills/lowpoly-style/references/polycount-budgets.md` (2026-11-20). Правки — в репозитории, сюда только переснимать. Карточка: [[lowpoly-style]] · Репозиторий: [[rstudio-skills]]
+> Снимок `rstudio-skills/lowpoly-style/references/polycount-budgets.md` (2026-12-06, 62ff3a5). Правки — в репозитории, сюда только переснимать. Карточка: [[lowpoly-style]] · Репозиторий: [[rstudio-skills]]
 
 # Polycount Budgets
 
