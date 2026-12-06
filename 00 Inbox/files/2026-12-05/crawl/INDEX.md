@@ -1,2 +1,0 @@
-- d0 @MengTo 2121498420997419510  — This is such an insane workflow. 5% Tripo3D, Blender, and Claude Opus 5.5.  The workflow i
-- d1 @arafune 2118582485412131107  — Blender × Claude Opus 5.5テスト かなり素晴らしいクオリティ tripoも使用許可したけど、5%くらいしか使ってなくて、ほぼ自分でモデリングしてた 文字など
