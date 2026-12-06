@@ -144,5 +144,5 @@ source: "Обход постов X от поста Rhino (01.12) на глуби
   - для игровых моделей: «lower the polys, simplify textures, match the toon shading to the og style, keep the og rig and UVs».
 
 ## Выводы (наши)
-- Наш SDF-путь v7 совпадает с методом Amir (surface nets + Ньютон). Не хватает дисциплины вокруг него: рефов-пластин, чисел, проверки в цифрах, стресс-поз, повторного импорта, планового второго прохода. Это и есть новый вариант скилла скилла `ember-craft` (`video-skills/.claude/skills/ember-craft/SKILL.md`); тест Эмбер v8 — `video-skills/character/ember/v8_blender/` (IoU 0.925/0.934, GLB 7.7k тр., 18 костей).
+- Наш SDF-путь v7 совпадает с методом Amir (surface nets + Ньютон). Не хватает дисциплины вокруг него: рефов-пластин, чисел, проверки в цифрах, стресс-поз, повторного импорта, планового второго прохода. Это и есть новый вариант скилла [[ember-craft]] (в `video-skills/.claude/skills/ember-craft/`).
 - Генераторы (Tripo/Meshy/Hunyuan), fal и note.com из облака закрыты. Решение за владельцем: ключ Tripo (около $0.6 за модель) или разрешение хостов.
