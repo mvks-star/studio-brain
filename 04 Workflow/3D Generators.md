@@ -27,3 +27,8 @@ updated: 2026-12-03
 ## Тест (план)
 Один референс (Sleigh) → TRELLIS.2 (HF) + Hunyuan (HF) + TripoSR/SPAR3D (ПК) → в Blender → сравнить с Codex.
 Связано: [[Blender Quality Analysis 2026-11-26]], [[blender-image-to-3d]]
+
+## Решение (07.12) — локальная модель на ПК (GTX 1080 Ti 11 ГБ)
+- **Основная: Hunyuan3D-2mv** (multi-view, ~6 ГБ, только форма) — принимает наши 4 орто-вида, путь уже проверен у ozanzeng (`hy3d_local_mv.py` → `gen_to_lowpoly.py` → `project_views_bake.py`). Для своих игр.
+- **Для проектов Catch the Artist (UK-лицензия Hunyuan):** TripoSG (MIT, ~10 ГБ) локально или TRELLIS.2 в браузере HF.
+- Первый вечер — тест обеих на Sleigh; если 1080 Ti не тянет (Pascal) — TRELLIS.2 в браузере как основной. ❓ RAM ПК уточнить (нужно 16 ГБ+).
