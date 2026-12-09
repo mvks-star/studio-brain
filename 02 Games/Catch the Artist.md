@@ -25,6 +25,7 @@ updated: 2026-11-22
 - Sonnet заново собрал загрузку/проверку рисунков, но окна были самодельные. Пересобрал по скиллу `roblox-ui-designer` из своих Bespoke-деталей игры (окно подтверждения CTA). Кнопка SUBMIT, «Finish drawing?», подсказка у окна Roblox и карточка статуса с мини-играми. Цифры проверены на телефоне 844×390 и 667×375, планшете и ПК: ничего не вылезает.
 - Сборщик: `ServerStorage.UIBuilders.BuildUploadUI` (плейс матча «Game»). Скрины до/после: `03 References/files/catch-the-artist/upload-ui/`.
 - Прошлые окна v3 (по эталону Speed Draw) остались только в лобби-плейсе: `StarterGui.DrawModeration`, спека `CatchTheArtist/etalons/moderation-spec.md`.
+- Владелец 9.12: «верни» прошлые окна v3. Вернул в плейс матча: UIKit, `ModerationView`, `StarterGui.DrawModeration` (сборщик `BuildModerationFrames` v4). Без фиолетовой иконки сверху. Flappy Bird убран, Paint Pop: под окном Roblox в загрузке и в карточке по кнопке «Play game». «Try again» под окном Roblox. Кнопка SUBMIT и «Finish drawing?» остались в Bespoke. Скрины `v4-*.png`.
 - Плейс не сохранён, ждёт «ок» владельца.
 
 ## План (идеи на будущее, владелец 23.11)
