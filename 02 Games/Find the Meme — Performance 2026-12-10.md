@@ -40,3 +40,17 @@ Creator Hub: средний клиентский FPS **45**, crash 0.17%, пам
 
 ## Как проверить после правок
 Creator Hub → Performance: Client frame rate (сейчас 45), Client memory, Crash rate (0.17%). В Studio: тот же замер `GetTriangleCompositionAsync` у спавна (draw calls 187 → цель < 120) и `Stats.DataSendKbps` на сервере (65 → цель < 35).
+
+## Сделано 2026-12-10 (не протестировано, плейс не сохранён)
+- Тени выключены у 1985 мелких деталей (атрибут `PerfShadowOff`).
+- `MaxDistance = 120`: 109 BillboardGui в мире, 9 в шаблонах спавна (`BossGui` у боссов не трогали), 110 SurfaceGui на клавишах обби. Старое значение в атрибуте `PerfOrigMaxDistance`.
+- Покачивание витрин пассов (9× `Rotation`) и NyanCat перенесено на клиент: `StarterPlayerScripts.WorldMotion`, теги `FloatBob` / `SwingX`; оригиналы лежат в `ServerStorage.UIBackups.ServerMotionScripts_20261210`.
+- `StreamingTargetRadius` 1024 → 400; в `LocationTeleports`, `ShailushaiTeleport` и `SpawnTeleportClient` добавлен `RequestStreamAroundAsync` перед телепортом.
+- Раньше: 19 одинаковых UI-скриптов (радужный градиент и блик) заменены на `StarterPlayerScripts.UIAnimations`.
+- Пункт 5 (CanTouch / CanCollide) — **владелец решил не делать**. Пункт 6 (склейка деталей) — нет.
+
+## TODO (решения владельца 2026-12-10)
+- [ ] **Убивалки → телепорт на спавн.** Детали, которые убивают (лава, кислота, обби и т.п.), не убивают, а переносят игрока на спавн; скрипты убивалок свести в один (тег + один серверный обработчик), без смерти и респавна. Не будет лишней пересборки персонажа, лагов респавна и потери прогресса.
+- [ ] **Переделать некоторые локации** (какие — уточнить у владельца; кандидаты по весу: Shop 828 деталей, Cinema 806, Caverna 1506, TpParts 2623).
+- [ ] **Почистить пустые инстансы:** пустые Folder и Model и прочий мусор. Перед удалением убедиться, что их никто не использует: поиск имени по всем скриптам (`WaitForChild`/`FindFirstChild`/путь), теги, ObjectValue, и только потом удалять. Бэкап удалённого — в `ServerStorage.UIBackups`.
+- [ ] **Следующая неделя: полностью переработать систему лаки-блоков** (`LuckyBlockConfig`, `LuckyBlocksModule`, `LuckyBlockRemotes`, `LuckyBlockAnimation`, `TimerClientScript` ×2; продукты LuckyBlockLuck4x/10x/Skip ещё не созданы, id = 0).
